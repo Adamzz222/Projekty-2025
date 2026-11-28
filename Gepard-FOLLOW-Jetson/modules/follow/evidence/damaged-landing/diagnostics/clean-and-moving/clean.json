@@ -1,0 +1,326 @@
+{
+  "session": "20261024_221152_centered_visible_506670",
+  "label": "clean",
+  "rtl_start_sim_s": 85.86,
+  "all_status_counts": {
+    "MARKER_LOST": 614,
+    "OBSERVED": 1146,
+    "AMBIGUOUS_POSE": 3,
+    "POSE_REJECTED": 1
+  },
+  "status_intervals_near_hold": [
+    {
+      "status": "OBSERVED",
+      "start": 26.836,
+      "end": 58.087,
+      "count": 744
+    },
+    {
+      "status": "POSE_REJECTED",
+      "start": 58.11999999999999,
+      "end": 58.11999999999999,
+      "count": 1
+    },
+    {
+      "status": "MARKER_LOST",
+      "start": 58.153000000000006,
+      "end": 73.663,
+      "count": 359
+    }
+  ],
+  "pose_rejections": [
+    {
+      "time_from_rtl_s": 18.784000000000006,
+      "sim_time_s": "104.644",
+      "capture_mono_ns": "122438986663",
+      "sample_time_ns": "104644000000",
+      "frame_age_s": "0.049631127",
+      "status": "AMBIGUOUS_POSE",
+      "marker_id": "",
+      "forward_m": "",
+      "right_m": "",
+      "down_m": "",
+      "edge_px": "",
+      "reprojection_error_px": "",
+      "processing_ms": "34.24396399999807",
+      "published": "False",
+      "image_masked": "False",
+      "image_bounds_norm": "",
+      "image_margin_fraction": ""
+    },
+    {
+      "time_from_rtl_s": 19.576000000000008,
+      "sim_time_s": "105.436",
+      "capture_mono_ns": "123241826616",
+      "sample_time_ns": "105436000000",
+      "frame_age_s": "0.047878423",
+      "status": "AMBIGUOUS_POSE",
+      "marker_id": "",
+      "forward_m": "",
+      "right_m": "",
+      "down_m": "",
+      "edge_px": "",
+      "reprojection_error_px": "",
+      "processing_ms": "32.65146799999741",
+      "published": "False",
+      "image_masked": "False",
+      "image_bounds_norm": "",
+      "image_margin_fraction": ""
+    },
+    {
+      "time_from_rtl_s": 26.802999999999997,
+      "sim_time_s": "112.663",
+      "capture_mono_ns": "130613220059",
+      "sample_time_ns": "112663000000",
+      "frame_age_s": "0.069388629",
+      "status": "AMBIGUOUS_POSE",
+      "marker_id": "",
+      "forward_m": "",
+      "right_m": "",
+      "down_m": "",
+      "edge_px": "",
+      "reprojection_error_px": "",
+      "processing_ms": "29.41306899998608",
+      "published": "False",
+      "image_masked": "False",
+      "image_bounds_norm": "",
+      "image_margin_fraction": ""
+    },
+    {
+      "time_from_rtl_s": 58.11999999999999,
+      "sim_time_s": "143.98",
+      "capture_mono_ns": "162490301900",
+      "sample_time_ns": "143980000000",
+      "frame_age_s": "0.058340007",
+      "status": "POSE_REJECTED",
+      "marker_id": "",
+      "forward_m": "",
+      "right_m": "",
+      "down_m": "",
+      "edge_px": "",
+      "reprojection_error_px": "",
+      "processing_ms": "27.78739400000063",
+      "published": "False",
+      "image_masked": "False",
+      "image_bounds_norm": "",
+      "image_margin_fraction": ""
+    }
+  ],
+  "mode_changes": [
+    {
+      "t": "0.0",
+      "mode": "6",
+      "drone_z": "30.19821456634868",
+      "error_m": "37.031452249557645"
+    },
+    {
+      "t": "11.700000000000003",
+      "mode": "9",
+      "drone_z": "30.192548468039014",
+      "error_m": "10.189156063135012"
+    },
+    {
+      "t": "46.32000000000001",
+      "mode": "4",
+      "drone_z": "2.782580874013256",
+      "error_m": "0.018372715839916162"
+    },
+    {
+      "t": "58.620999999999995",
+      "mode": "17",
+      "drone_z": "1.760636049450422",
+      "error_m": "0.010015075110980941"
+    }
+  ],
+  "first_hold": {
+    "t": 58.57477869880286,
+    "fc_mode": 4,
+    "bridge_state": "HOLD_REQUESTED",
+    "bridge_reason": "terminal camera observation lost; requesting latched BRAKE",
+    "policy": {
+      "state": "HOLD_REQUESTED",
+      "reason": "terminal camera observation lost; requesting latched BRAKE",
+      "seen": true,
+      "last_capture_mono_ns": 162457389990,
+      "requested_mode": 17,
+      "confirmed_mode": 4,
+      "first_request_ns": 162963724043,
+      "last_request_ns": 162963724043,
+      "attempts": 1,
+      "last_request_sent": true,
+      "last_request_error": null,
+      "terminal_enabled": true,
+      "height_m": 0.893154887741541,
+      "camera_down_m": 0.7431549333876499,
+      "relative_ned_m": [
+        -8.38710435744391e-05,
+        -0.00937769480773365,
+        0.893154887741541
+      ],
+      "platform_velocity_ned_mps": [
+        -0.001764923320963192,
+        0.014635596554497666,
+        0.017567355146947104
+      ],
+      "relative_speed_mps": 0.01546544042583475,
+      "image_center_error_norm": [
+        -0.0044388135274250895,
+        -0.008326009511947619
+      ],
+      "tilt_deg": 0.029288554857262172,
+      "angular_rate_deg_s": 0.3290891330209396,
+      "vertical_speed_mps": 0.2224326448530529,
+      "alignment_height_m": 0.893154887741541,
+      "stable_horizontal": false,
+      "stable_alignment": false,
+      "attitude_deg": [
+        0.029288554857262172,
+        -0.01347113324148522,
+        -48.20428887870219
+      ],
+      "angular_rates_deg_s": [
+        -0.21039632009985298,
+        0.015660509859035145,
+        -0.3290891330209396
+      ],
+      "stable_for_s": 0.0,
+      "commit_stable_for_s": 0.0,
+      "velocity_ned_mps": null,
+      "commit_start_ns": null,
+      "commit_start_fc_boot_ms": null,
+      "last_visual_fc_boot_ms": 143927,
+      "commit_visual_age_s": null,
+      "observed_in_air": true,
+      "stability_gates": {
+        "center": true,
+        "xy": true,
+        "speed": true,
+        "attitude": true,
+        "rates": true,
+        "vertical": false,
+        "height": false
+      }
+    },
+    "observation": null
+  },
+  "last_published_before_hold": {
+    "sim_time_s": "143.947",
+    "capture_mono_ns": "162457389990",
+    "sample_time_ns": "143947000000",
+    "frame_age_s": "0.061747083",
+    "status": "OBSERVED",
+    "marker_id": "0",
+    "forward_m": "0.0070252354229748595",
+    "right_m": "-0.005626361803334686",
+    "down_m": "0.7431587718938741",
+    "edge_px": "825.2685023043753",
+    "reprojection_error_px": "0.6728138479738287",
+    "processing_ms": "26.37357300000076",
+    "published": "True",
+    "image_masked": "False",
+    "image_bounds_norm": "[0.1920932133992513, 0.005014647642771403, 0.7990291595458985, 0.9783333333333334]",
+    "image_margin_fraction": "0.005014647642771403"
+  },
+  "last_published_time_s": 58.087,
+  "frames": [
+    {
+      "avi_index": 423,
+      "time_from_rtl_s": 58.05399999999999,
+      "original_vision_row": {
+        "sim_time_s": "143.914",
+        "capture_mono_ns": "162425070436",
+        "sample_time_ns": "143914000000",
+        "frame_age_s": "0.062418593",
+        "status": "OBSERVED",
+        "marker_id": "0",
+        "forward_m": "0.006553623881674083",
+        "right_m": "-0.004432911569459785",
+        "down_m": "0.737887608350808",
+        "edge_px": "832.2873435163807",
+        "reprojection_error_px": "0.10739102875797243",
+        "processing_ms": "27.103815000003806",
+        "published": "True",
+        "image_masked": "False",
+        "image_bounds_norm": "[0.19094529151916503, 0.003124275803565979, 0.8029795964558919, 0.9822383626302084]",
+        "image_margin_fraction": "0.003124275803565979"
+      },
+      "image": "clean_before_loss.png"
+    },
+    {
+      "avi_index": 425,
+      "time_from_rtl_s": 58.318,
+      "original_vision_row": {
+        "sim_time_s": "144.178",
+        "capture_mono_ns": "162697475337",
+        "sample_time_ns": "144178000000",
+        "frame_age_s": "0.059907594",
+        "status": "MARKER_LOST",
+        "marker_id": "",
+        "forward_m": "",
+        "right_m": "",
+        "down_m": "",
+        "edge_px": "",
+        "reprojection_error_px": "",
+        "processing_ms": "34.08444799998733",
+        "published": "False",
+        "image_masked": "False",
+        "image_bounds_norm": "",
+        "image_margin_fraction": ""
+      },
+      "image": "clean_lost.png"
+    }
+  ],
+  "control_states": [
+    {
+      "t": -1.4354711877044055,
+      "state": "IDLE",
+      "reason": "FC heartbeat unavailable, stale, incompatible or RX not drained"
+    },
+    {
+      "t": -0.010126523763498953,
+      "state": "SEARCHING",
+      "reason": "RTL continues normal descent until a marker is first seen"
+    },
+    {
+      "t": 11.663150582670424,
+      "state": "LAND_REQUESTED",
+      "reason": "first fresh exposure published; requesting precision LAND"
+    },
+    {
+      "t": 11.705946872511808,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat"
+    },
+    {
+      "t": 46.314844085673755,
+      "state": "ALIGN_REQUESTED",
+      "reason": "terminal height reached; requesting GUIDED centring"
+    },
+    {
+      "t": 46.32980909214841,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent"
+    },
+    {
+      "t": 55.17212304522501,
+      "state": "DESCEND",
+      "reason": "centred and stable for the complete dwell; descending"
+    },
+    {
+      "t": 58.49520683288715,
+      "state": "ALIGN",
+      "reason": "waiting for a fresh measured image before GUIDED control"
+    },
+    {
+      "t": 58.57477869880286,
+      "state": "HOLD_REQUESTED",
+      "reason": "terminal camera observation lost; requesting latched BRAKE"
+    },
+    {
+      "t": 58.78287397410454,
+      "state": "HOLD",
+      "reason": "BRAKE confirmed; target reappearance cannot resume descent"
+    }
+  ],
+  "note": "Actual AVI frames, 960x600 preview with HUD applied after detection. The CSV describes the original 1920x1200 exposure. No fresh detector run on resized AVI."
+}

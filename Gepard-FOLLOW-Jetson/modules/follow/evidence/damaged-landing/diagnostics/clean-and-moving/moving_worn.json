@@ -1,0 +1,343 @@
+{
+  "session": "20261024_221946_centered_visible_2904c6",
+  "label": "moving_worn",
+  "rtl_start_sim_s": 87.18,
+  "all_status_counts": {
+    "MARKER_LOST": 599,
+    "OBSERVED": 1631,
+    "AMBIGUOUS_POSE": 6
+  },
+  "status_intervals_near_hold": [
+    {
+      "status": "OBSERVED",
+      "start": 35.18499999999999,
+      "end": 78.21699999999998,
+      "count": 1022
+    },
+    {
+      "status": "MARKER_LOST",
+      "start": 78.25,
+      "end": 78.64599999999999,
+      "count": 10
+    },
+    {
+      "status": "OBSERVED",
+      "start": 78.71199999999999,
+      "end": 79.43799999999999,
+      "count": 16
+    },
+    {
+      "status": "MARKER_LOST",
+      "start": 79.50399999999999,
+      "end": 93.793,
+      "count": 311
+    }
+  ],
+  "pose_rejections": [
+    {
+      "time_from_rtl_s": 25.351,
+      "sim_time_s": "112.531",
+      "capture_mono_ns": "597973698446",
+      "sample_time_ns": "112531000000",
+      "frame_age_s": "0.06481498",
+      "status": "AMBIGUOUS_POSE",
+      "marker_id": "",
+      "forward_m": "",
+      "right_m": "",
+      "down_m": "",
+      "edge_px": "",
+      "reprojection_error_px": "",
+      "processing_ms": "35.19862500002091",
+      "published": "False",
+      "image_masked": "False",
+      "image_bounds_norm": "",
+      "image_margin_fraction": ""
+    },
+    {
+      "time_from_rtl_s": 26.506,
+      "sim_time_s": "113.686",
+      "capture_mono_ns": "599142239281",
+      "sample_time_ns": "113686000000",
+      "frame_age_s": "0.040464625",
+      "status": "AMBIGUOUS_POSE",
+      "marker_id": "",
+      "forward_m": "",
+      "right_m": "",
+      "down_m": "",
+      "edge_px": "",
+      "reprojection_error_px": "",
+      "processing_ms": "24.607618999993974",
+      "published": "False",
+      "image_masked": "False",
+      "image_bounds_norm": "",
+      "image_margin_fraction": ""
+    },
+    {
+      "time_from_rtl_s": 28.354,
+      "sim_time_s": "115.534",
+      "capture_mono_ns": "601029340099",
+      "sample_time_ns": "115534000000",
+      "frame_age_s": "0.049101081",
+      "status": "AMBIGUOUS_POSE",
+      "marker_id": "",
+      "forward_m": "",
+      "right_m": "",
+      "down_m": "",
+      "edge_px": "",
+      "reprojection_error_px": "",
+      "processing_ms": "31.27374600001076",
+      "published": "False",
+      "image_masked": "False",
+      "image_bounds_norm": "",
+      "image_margin_fraction": ""
+    },
+    {
+      "time_from_rtl_s": 28.45299999999999,
+      "sim_time_s": "115.633",
+      "capture_mono_ns": "601129596136",
+      "sample_time_ns": "115633000000",
+      "frame_age_s": "0.074532164",
+      "status": "AMBIGUOUS_POSE",
+      "marker_id": "",
+      "forward_m": "",
+      "right_m": "",
+      "down_m": "",
+      "edge_px": "",
+      "reprojection_error_px": "",
+      "processing_ms": "29.530364999914127",
+      "published": "False",
+      "image_masked": "False",
+      "image_bounds_norm": "",
+      "image_margin_fraction": ""
+    },
+    {
+      "time_from_rtl_s": 32.809,
+      "sim_time_s": "119.989",
+      "capture_mono_ns": "605521077414",
+      "sample_time_ns": "119989000000",
+      "frame_age_s": "0.041051395",
+      "status": "AMBIGUOUS_POSE",
+      "marker_id": "",
+      "forward_m": "",
+      "right_m": "",
+      "down_m": "",
+      "edge_px": "",
+      "reprojection_error_px": "",
+      "processing_ms": "28.97846100006518",
+      "published": "False",
+      "image_masked": "False",
+      "image_bounds_norm": "",
+      "image_margin_fraction": ""
+    },
+    {
+      "time_from_rtl_s": 35.15199999999999,
+      "sim_time_s": "122.332",
+      "capture_mono_ns": "607895027013",
+      "sample_time_ns": "122332000000",
+      "frame_age_s": "0.057507488",
+      "status": "AMBIGUOUS_POSE",
+      "marker_id": "",
+      "forward_m": "",
+      "right_m": "",
+      "down_m": "",
+      "edge_px": "",
+      "reprojection_error_px": "",
+      "processing_ms": "27.84576300007302",
+      "published": "False",
+      "image_masked": "False",
+      "image_bounds_norm": "",
+      "image_margin_fraction": ""
+    }
+  ],
+  "mode_changes": [
+    {
+      "t": "0.01999999999999602",
+      "mode": "6",
+      "drone_z": "30.190237340735322",
+      "error_m": "37.03009150004793"
+    },
+    {
+      "t": "11.639999999999986",
+      "mode": "9",
+      "drone_z": "30.18172920310366",
+      "error_m": "13.711704755626783"
+    },
+    {
+      "t": "78.72",
+      "mode": "17",
+      "drone_z": "2.651232786524411",
+      "error_m": "0.21253163492808583"
+    }
+  ],
+  "first_hold": {
+    "t": 78.70736787578952,
+    "fc_mode": 9,
+    "bridge_state": "HOLD_REQUESTED",
+    "bridge_reason": "previously acquired marker lost; requesting latched BRAKE",
+    "policy": {
+      "state": "HOLD_REQUESTED",
+      "reason": "previously acquired marker lost; requesting latched BRAKE",
+      "seen": true,
+      "last_capture_mono_ns": 651554580424,
+      "requested_mode": 17,
+      "confirmed_mode": 9,
+      "first_request_ns": 652058284257,
+      "last_request_ns": 652058284257,
+      "attempts": 1,
+      "last_request_sent": true,
+      "last_request_error": null,
+      "terminal_enabled": true,
+      "height_m": 1.8065714946662708,
+      "camera_down_m": 1.659652236699641,
+      "relative_ned_m": [
+        -0.18497965752245027,
+        0.1414942448892773,
+        1.8065714946662708
+      ],
+      "platform_velocity_ned_mps": [
+        0.03771891187765672,
+        1.0199663654250364,
+        -0.0005811225195948878
+      ],
+      "relative_speed_mps": 0.5011717171851288,
+      "image_center_error_norm": [
+        -0.0574867089589437,
+        -0.2899243267377217
+      ],
+      "tilt_deg": 11.845953954937247,
+      "angular_rate_deg_s": 18.887308668424698,
+      "vertical_speed_mps": 0.3005811225195949,
+      "alignment_height_m": 1.5,
+      "stable_horizontal": false,
+      "stable_alignment": false,
+      "attitude_deg": [
+        3.4009755167749014,
+        -11.845953954937247,
+        174.4720597060982
+      ],
+      "angular_rates_deg_s": [
+        7.9296959471284785,
+        18.887308668424698,
+        -0.09900267821472908
+      ],
+      "stable_for_s": 0.0,
+      "commit_stable_for_s": 0.0,
+      "velocity_ned_mps": null,
+      "commit_start_ns": null,
+      "commit_start_fc_boot_ms": null,
+      "last_visual_fc_boot_ms": 165401,
+      "commit_visual_age_s": null,
+      "observed_in_air": true,
+      "stability_gates": {
+        "center": false,
+        "xy": false,
+        "speed": false,
+        "attitude": false,
+        "rates": false,
+        "vertical": false,
+        "height": false
+      }
+    },
+    "observation": null
+  },
+  "last_published_before_hold": {
+    "sim_time_s": "165.397",
+    "capture_mono_ns": "651554580424",
+    "sample_time_ns": "165397000000",
+    "frame_age_s": "0.068737664",
+    "status": "OBSERVED",
+    "marker_id": "0",
+    "forward_m": "0.5518970401312696",
+    "right_m": "-0.18889303793186044",
+    "down_m": "1.5755919962986182",
+    "edge_px": "379.41786272584125",
+    "reprojection_error_px": "0.21513324695020639",
+    "processing_ms": "31.61009300004025",
+    "published": "True",
+    "image_masked": "False",
+    "image_bounds_norm": "[0.33101574579874676, 0.019440795580546063, 0.5540108362833659, 0.4007105509440104]",
+    "image_margin_fraction": "0.019440795580546063"
+  },
+  "last_published_time_s": 78.21699999999998,
+  "frames": [
+    {
+      "avi_index": 567,
+      "time_from_rtl_s": 78.15099999999998,
+      "original_vision_row": {
+        "sim_time_s": "165.331",
+        "capture_mono_ns": "651486105519",
+        "sample_time_ns": "165331000000",
+        "frame_age_s": "0.06683973",
+        "status": "OBSERVED",
+        "marker_id": "0",
+        "forward_m": "0.4465512577128759",
+        "right_m": "-0.23228961557444952",
+        "down_m": "1.617721494293711",
+        "edge_px": "374.07777543261926",
+        "reprojection_error_px": "0.10815274558379952",
+        "processing_ms": "31.130773999962003",
+        "published": "True",
+        "image_masked": "False",
+        "image_bounds_norm": "[0.32015104293823243, 0.08860068003336588, 0.5383813222249348, 0.4541282653808594]",
+        "image_margin_fraction": "0.08860068003336588"
+      },
+      "image": "moving_worn_before_loss.png"
+    },
+    {
+      "avi_index": 569,
+      "time_from_rtl_s": 78.44799999999998,
+      "original_vision_row": {
+        "sim_time_s": "165.628",
+        "capture_mono_ns": "651788038683",
+        "sample_time_ns": "165628000000",
+        "frame_age_s": "0.089702894",
+        "status": "MARKER_LOST",
+        "marker_id": "",
+        "forward_m": "",
+        "right_m": "",
+        "down_m": "",
+        "edge_px": "",
+        "reprojection_error_px": "",
+        "processing_ms": "38.51803099996687",
+        "published": "False",
+        "image_masked": "False",
+        "image_bounds_norm": "",
+        "image_margin_fraction": ""
+      },
+      "image": "moving_worn_lost.png"
+    }
+  ],
+  "control_states": [
+    {
+      "t": -1.6854775990458362,
+      "state": "IDLE",
+      "reason": "FC heartbeat unavailable, stale, incompatible or RX not drained"
+    },
+    {
+      "t": 0.10511364234046493,
+      "state": "SEARCHING",
+      "reason": "RTL continues normal descent until a marker is first seen"
+    },
+    {
+      "t": 11.597736276047002,
+      "state": "LAND_REQUESTED",
+      "reason": "first fresh exposure published; requesting precision LAND"
+    },
+    {
+      "t": 11.650456594970693,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat"
+    },
+    {
+      "t": 78.70736787578952,
+      "state": "HOLD_REQUESTED",
+      "reason": "previously acquired marker lost; requesting latched BRAKE"
+    },
+    {
+      "t": 78.89939322019934,
+      "state": "HOLD",
+      "reason": "BRAKE confirmed; target reappearance cannot resume descent"
+    }
+  ],
+  "note": "Actual AVI frames, 960x600 preview with HUD applied after detection. The CSV describes the original 1920x1200 exposure. No fresh detector run on resized AVI."
+}

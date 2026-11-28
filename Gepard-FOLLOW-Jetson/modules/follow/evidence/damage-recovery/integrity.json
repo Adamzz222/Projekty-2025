@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "verified_date": "2026-10-29",
+  "scope": "Offline synthetic image experiment, not used by the flight controller",
+  "artifact_sha256": {
+    "experiment-v1.py": "d78925566f54edb625f2bbf5ae175b6c685fd3c39bb397e30bd83c6c54039823",
+    "frames.csv": "afd023f73c68b3fdf692485d23acd3229afff218130e1eec0e5426af02399d17",
+    "README.md": "60567a12af2c8db36784827a9c20ba5dc138d4c49d3f4dbc07822c61575c6fde",
+    "summary.json": "0c6166763b62dba9e7b1526b98c00849d36ed2968e4e2d8bd110565d6ea1cc71",
+    "v1-frames.csv": "647bce8f6440240034cf0db1d4483ed9cdba763124c0d2dcc4b3960f3a3bc564",
+    "v1-summary.json": "52965babc9ff7938ae6822adf6b7cbd504a4a2392ae642c2519f402a4807c7f7"
+  },
+  "current_source_sha256": {
+    "tools/damage_recovery_experiment.py": "fb5046e7604f61deddbab0969c4f357e1d49aa1d89ab3b5c878953514e65898e",
+    "config/centered-landing-vision.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+    "gepard_landing/vision.py": "e304ad65e828a6b4b31ef6ed46f04b7df6ff48baf9df5a10ae8edc4bbe2227a5",
+    "tools/landing_board_damage.py": "c7e3ee9d2abfa15d81d92f6ad27910d02dcef44086d1acdc761d5d365ccb962c"
+  },
+  "version_one_source_sha256": {
+    "tools/damage_recovery_experiment.py": "d78925566f54edb625f2bbf5ae175b6c685fd3c39bb397e30bd83c6c54039823",
+    "config/centered-landing-vision.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+    "gepard_landing/vision.py": "e304ad65e828a6b4b31ef6ed46f04b7df6ff48baf9df5a10ae8edc4bbe2227a5",
+    "tools/landing_board_damage.py": "c7e3ee9d2abfa15d81d92f6ad27910d02dcef44086d1acdc761d5d365ccb962c"
+  },
+  "version_one_source_override": {
+    "tools/damage_recovery_experiment.py": "experiment-v1.py"
+  },
+  "original_records_byte_identical": [
+    "summary.json",
+    "frames.csv",
+    "v1-summary.json",
+    "v1-frames.csv",
+    "experiment-v1.py"
+  ]
+}

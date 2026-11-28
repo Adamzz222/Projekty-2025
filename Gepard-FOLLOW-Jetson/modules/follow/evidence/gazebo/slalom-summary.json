@@ -1,0 +1,42 @@
+{
+  "kind": "bounded snapshot of running Gazebo slalom; GUI remains active",
+  "session": "20261014_220651_gazebo_a1cbb9",
+  "duration_sim_s": 86.0,
+  "all_follow": true,
+  "min_altitude_m": 7.8,
+  "max_altitude_m": 7.81,
+  "max_error_m": 0.38139456837697877,
+  "final_error_m": 0.027555242047413345,
+  "max_drone_speed_mps": 3.054521239081503,
+  "max_target_age_s": 0.055742219,
+  "max_physics_pose_age_s": 0.08561130799989769,
+  "phase_metrics": {
+    "ROZPEDZANIE": {
+      "max_error_m": 0.26548052633335334,
+      "min_drone_speed_mps": 0.0
+    },
+    "SLALOM": {
+      "max_error_m": 0.38139456837697877,
+      "min_drone_speed_mps": 1.4326548781894402
+    },
+    "HAMOWANIE": {
+      "max_error_m": 0.3016608700561409,
+      "min_drone_speed_mps": 0.05830951894845301
+    },
+    "POSTOJ": {
+      "max_error_m": 0.06301177407668074,
+      "min_drone_speed_mps": 0.0
+    }
+  },
+  "source_sha256": {
+    "tools/run_gazebo.py": "e12316c1d8d4fba72a60360ee508cbd1f949ceaed1bdfd1b9e30c28158d5ae15",
+    "tools/gazebo_path.py": "a96852ea8a54c9d708ec32e75031ad4156bf81f58584a90c2282346577df95ea",
+    "tools/gazebo_world.py": "35b61988f79a4d4e1a667427df3f0b5909a9644e283a4a204319af94c4159431",
+    "tools/gazebo_transport.py": "6b38f8021695868ce0e351730e1886064589a51413e60cc7dfa22d2ef31bf5b9",
+    "tools/gazebo_camera.py": "e9ac156a79825ef75e7fd7430a9ac7d94e164f0494e0115c867a68204cc903b4"
+  },
+  "world_sha256": "93d4e0d989eb1ebf7583f40065bb19ae993d46b3cfee397b225dc5e9f42b0439",
+  "binary_sha256": "011627d41dd95640c3aca02d45283474be48721c8b1bb7a4b234d38b69063482",
+  "scope": "Synthetic ground truth target; physical Gazebo drone. No YOLO or real hardware.",
+  "passed": true
+}

@@ -1,0 +1,37 @@
+{
+  "ar0234-summary.json": {
+    "source": "evidence/ar0234/summary.json",
+    "sha256": "ed1378995a21b45d9fcf1f576eb43e685cb7891cb190ecd1b839bc75ac5ce8df",
+    "scope": "historical Gazebo/SITL trial of modules/follow"
+  },
+  "ar0234-boundary.json": {
+    "source": "evidence/ar0234/boundary-result.json",
+    "sha256": "3fa4134ab85696fb25836c62610ce57f6b1b3fc545a1c381b5948214c4a4415f",
+    "scope": "historical Gazebo/SITL trial of modules/follow"
+  },
+  "20261031_063651_centered_visible_bfd9b6.json": {
+    "source": "evidence/improved-landing/visible/20261031_063651_centered_visible_bfd9b6/result.json",
+    "sha256": "c96b13bf533448963fa133679f686d98c255735240bebcb3062097ed5b7dac1e",
+    "scope": "historical Gazebo/SITL trial of modules/follow"
+  },
+  "20261031_063940_centered_visible_0d6730.json": {
+    "source": "evidence/improved-landing/visible/20261031_063940_centered_visible_0d6730/result.json",
+    "sha256": "65c7f477d4c2d166ef77b957e521e3f4d499d4d169890bdf5073f2bd20d32b6a",
+    "scope": "historical Gazebo/SITL trial of modules/follow"
+  },
+  "20261103_235310_centered_visible_802d5d.json": {
+    "source": "evidence/improved-landing/visible/20261103_235310_centered_visible_802d5d/result.json",
+    "sha256": "c5578ba48d1692f37e5d397041289667b4753df2090bb4fcc7797be1ae37803f",
+    "scope": "historical Gazebo/SITL trial of modules/follow"
+  },
+  "20261103_235623_centered_terminal-loss_b270b5.json": {
+    "source": "evidence/improved-landing/terminal-loss/20261103_235623_centered_terminal-loss_b270b5/result.json",
+    "sha256": "3536294a66574b900b7e0ea138b26a74d0e95139f5299504c56aea9c624a6e0f",
+    "scope": "historical Gazebo/SITL trial of modules/follow"
+  },
+  "20261103_235900_centered_absent_a42d77.json": {
+    "source": "evidence/improved-landing/absent/20261103_235900_centered_absent_a42d77/result.json",
+    "sha256": "1bf9d0c8ec8f03e258eb68469685c66dd0ad3bfb78510eeff25a51d4ce5803ce",
+    "scope": "historical Gazebo/SITL trial of modules/follow"
+  }
+}

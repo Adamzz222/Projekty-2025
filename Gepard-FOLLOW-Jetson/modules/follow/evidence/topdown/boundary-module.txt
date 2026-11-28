@@ -1,0 +1,6 @@
+Target input 127.0.0.1:52385; CSV /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261016_184930_gazebo_2f5a44/logs/follow_20261016T165030.002204Z.csv
+WAITING: FC heartbeat stale
+READY: 
+FOLLOWING: 
+HOLD_REQUESTED: work area: braking reserve at north boundary
+HOLD: work area: braking reserve at north boundary

@@ -1,0 +1,50 @@
+{
+  "braking": [
+    {
+      "distance_m": 2,
+      "min_gap_m": -5.615293413507885,
+      "run_id": "20261012_231208_hard_brake_d4b436",
+      "passed": false
+    },
+    {
+      "distance_m": 10,
+      "min_gap_m": 2.807720651704116,
+      "run_id": "20261012_232612_hard_brake_1e99f2",
+      "passed": true
+    }
+  ],
+  "failsafes": [
+    {
+      "scenario": "loss100",
+      "run_id": "20261012_232116_loss100_aacd24",
+      "passed": true
+    },
+    {
+      "scenario": "loss500",
+      "run_id": "20261012_232116_loss500_671666",
+      "passed": true
+    },
+    {
+      "scenario": "process_crash",
+      "run_id": "20261012_232345_process_crash_6352ec",
+      "passed": true
+    },
+    {
+      "scenario": "link_loss",
+      "run_id": "20261012_232459_link_loss_daa235",
+      "passed": true
+    }
+  ],
+  "turns": [
+    {
+      "scenario": "turn90",
+      "run_id": "20261012_232002_turn90_f392e4",
+      "passed": true
+    },
+    {
+      "scenario": "uturn",
+      "run_id": "20261012_232002_uturn_115c95",
+      "passed": true
+    }
+  ]
+}

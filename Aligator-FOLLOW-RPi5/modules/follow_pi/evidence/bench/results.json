@@ -1,0 +1,60 @@
+{
+  "source": "synthetic RGB using bundled print SVG",
+  "opencv": "4.11.0",
+  "cases": [
+    {
+      "scene": "center",
+      "expected_detection": true,
+      "reason": "OBSERVED",
+      "pass_test": true,
+      "position_body_m": [
+        -3.368689181209855e-08,
+        3.054125183273891e-23,
+        2.0094567672164305
+      ]
+    },
+    {
+      "scene": "right",
+      "expected_detection": true,
+      "reason": "OBSERVED",
+      "pass_test": true,
+      "position_body_m": [
+        -3.368972585638926e-08,
+        0.8037827282256528,
+        2.0094568459268385
+      ]
+    },
+    {
+      "scene": "scratch",
+      "expected_detection": true,
+      "reason": "OBSERVED",
+      "pass_test": true,
+      "position_body_m": [
+        -3.368689181209855e-08,
+        3.054125183273891e-23,
+        2.0094567672164305
+      ]
+    },
+    {
+      "scene": "duplicate",
+      "expected_detection": false,
+      "reason": "AMBIGUOUS_ID",
+      "pass_test": true,
+      "position_body_m": null
+    },
+    {
+      "scene": "clipped",
+      "expected_detection": false,
+      "reason": "MARKER_LOST",
+      "pass_test": true,
+      "position_body_m": null
+    },
+    {
+      "scene": "stale",
+      "expected_detection": false,
+      "reason": "STALE_FRAME",
+      "pass_test": true,
+      "position_body_m": null
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+# Raspberry Pi FOLLOW profile: 30 m above target, 6 m behind its measured heading.
+# Opis pomiarów i jednostek znajduje się w KALIBRACJA.md.
+[mavlink]
+# Osobna odnoga routera MAVLink. Dopasuj do rzeczywistego połączenia z FC.
+endpoint = "udpin:127.0.0.1:14551"
+# Baud dotyczy połączenia szeregowego. Przy endpoint UDP nie ustawia prędkości routera.
+baud = 115200
+# Adres nadawcy musi być odrębny od FC, a source_system zgodny z FOLL_SYSID.
+source_system = 42
+source_component = 191
+fc_system = 1
+fc_component = 1
+
+[source]
+# Producent i odbiornik JSON współdzielą lokalny zegar monotoniczny.
+bind_host = "127.0.0.1"
+bind_port = 15151
+target_id = "car-1"
+# Camera age <=250 ms + one missed exposure + 100 ms publication scheduling.
+max_age_s = 0.5
+# Tolerancja odbiornika dla nieznacznie wyprzedzającego czasu w sekundach.
+# Publikacja do FC nadal czeka, aż rzeczywisty czas ekspozycji nadejdzie.
+max_future_skew_s = 0.02
+# Limity wejściowej prędkości i przyspieszenia celu, również używane przez filtr.
+# Dobierz do pomiarów ruchu auta. Nie są to ograniczenia prędkości lotu FC.
+max_speed_mps = 13.0
+max_acceleration_mps2 = 4.0
+
+[safety]
+# Maksymalny wiek heartbeat i pozycji własnej FC, w sekundach.
+heartbeat_timeout_s = 2.5
+telemetry_timeout_s = 1.0
+# Odstęp ponawiania żądania LOITER i budżet pierwszej gotowości, w sekundach.
+hold_retry_s = 0.5
+startup_timeout_s = 20.0
+
+[runtime]
+# Częstotliwość publikacji celu i sprawdzania warunków sterowania, w Hz.
+# Wyższy control_hz nie tworzy dodatkowych ekspozycji kamery.
+publish_hz = 10.0
+control_hz = 50.0
+log_dir = "logs/follow"
+
+# Read-only expectations: enter and verify these parameters separately on the FC.
+[fc_parameters]
+FOLL_ENABLE = 1
+FOLL_SYSID = 42
+# 1 oznacza obrót odstępu zgodnie z azymutem celu. X/Y/Z są w metrach.
+# X ujemne daje pozycję za przodem auta, Z ujemne daje wysokość nad celem.
+FOLL_OFS_TYPE = 1
+FOLL_OFS_X = -6.0
+FOLL_OFS_Y = 0.0
+FOLL_OFS_Z = -30.0
+# Kontrakt tego źródła używa wysokości AMSL, stąd FOLL_ALT_TYPE = 0.
+FOLL_ALT_TYPE = 0
+# Sekundy od ostatniego celu. Sprawdź razem z publish_hz i zmierz utratę danych.
+FOLL_TIMEOUT = 0.5
+FOLL_YAW_BEHAVE = 2
+# Parametry wygładzania estymaty ArduCopter. Oceń je na danym płatowcu.
+# Sufiks NE dotyczy ruchu poziomego. Jednostki to m/s² i m/s³.
+FOLL_ACCEL_NE = 3.0
+FOLL_JERK_NE = 3.0
+# Sufiks H dotyczy azymutu celu. Jednostki to stopnie/s² i stopnie/s³.
+FOLL_ACCEL_H = 40.0
+FOLL_JERK_H = 80.0
+
+# Before live FOLLOW, define the surveyed WGS84 origin and all four site bounds
+# in metres N/E. Confirm braking performance on your airframe. The live bridge
+# requires this guard to be enabled. The default permits offline dry-runs.
+[work_area]
+enabled = false
+# origin_lat_deg = ...    # latitude of your surveyed site, decimal degrees
+# origin_lon_deg = ...    # longitude of your surveyed site, decimal degrees
+# north_min_m = ...       # most southerly bound relative to the origin
+# north_max_m = ...       # most northerly bound
+# east_min_m = ...        # most westerly bound
+# east_max_m = ...        # most easterly bound
+# Stały zapas od granicy [m], opóźnienie reakcji [s] i skuteczne hamowanie [m/s²].
+# Mniejsza zmierzona zdolność hamowania wymaga mniejszej wartości ostatniego pola,
+# co powiększa obliczony dystans zatrzymania. Wiek telemetrii jest doliczany osobno.
+margin_m = 5.0
+reaction_time_s = 0.7
+braking_deceleration_mps2 = 1.5

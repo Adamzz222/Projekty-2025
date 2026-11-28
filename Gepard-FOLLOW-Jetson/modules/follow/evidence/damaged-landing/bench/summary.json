@@ -1,0 +1,751 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-10-24T20:12:05.143210+00:00",
+  "kind": "image_only_synthetic_benchmark",
+  "seed": 17,
+  "samples_per_profile_per_height": 8,
+  "camera": {
+    "width": 1920,
+    "height": 1200,
+    "model": "Arducam B0429 / AR0234",
+    "update_rate_hz": 30.0,
+    "horizontal_fov_rad": 1.5707963267948966,
+    "pitch_down_rad": 1.5707963267948966,
+    "offset_frd_m": [
+      0.0,
+      0.0,
+      0.15
+    ],
+    "max_frame_age_s": 0.25,
+    "max_pose_gap_s": 0.15
+  },
+  "marker": {
+    "dictionary": "DICT_5X5_1000",
+    "id": 0,
+    "board_size_m": 0.8,
+    "code_size_m": 0.64,
+    "surface_height_m": 1.004
+  },
+  "image_effects": {
+    "enabled": true,
+    "noise_stddev": 3.0,
+    "blur_sigma_px": 0.35,
+    "haze_strength": 0.1,
+    "seed": 17
+  },
+  "opencv_version": "4.11.0",
+  "numpy_version": "2.5.4",
+  "method": [
+    "4 stałe plansze × 6 wysokości × 8 geometrii = 192 zdjęć. Rozkłady brudu seed 17; te same pozycje, orientacje i szum dla wszystkich profili.",
+    "Plansza 80 × 80 cm, jeden kod ID 0 DICT_5X5_1000 o boku 64 cm. Brak małego pomocniczego ArUco.",
+    "Kamera skierowana pionowo w dół względem kadłuba: 1920 × 1200, idealny pinhole HFOV 90°. Wysokość to pionowa odległość optyki od płaskiej planszy.",
+    "Przesunięcie poziome do ±6% wysokości w obu osiach, roll/pitch do ±5°, obrót planszy ±180°. Każda wysokość ma własne deterministyczne losowania.",
+    "Tekstura projektowana homografią, obszar planszy rasteryzowany 3× i uśredniany do piksela sensora. Następnie istniejący ImageEffects: blur 0,35 px, szum 3 DN, zasłona kontrastu 10%.",
+    "Nie zmieniono progów RelativeLandingVision. detect() dostaje wyłącznie RGB oraz zgodne znaczniki czasu; idealne rogi i pozycja służą jedynie do generacji i oceny.",
+    "Zliczane są ID ze wszystkich rzeczywistych wywołań ArUco, również wygładzania i powiększonych kandydatów. Błędne ID nie jest automatycznie uznawane za zaakceptowaną obserwację.",
+    "XY oznacza błąd osi przód/prawo BODY_FRD wektora od optyki; głębokość oznacza oś Z kamery. Brak pomiaru nie daje błędu zero — mediany i P95 liczone tylko dla wykrytych.",
+    "Świeżość i czas wykonania nie są wynikiem tego benchmarku. To test pojedynczych obrazów, bez regulatora, dynamiki lotu, rolling shutter czy kalibracji konkretnego obiektywu."
+  ],
+  "totals": {
+    "frames": 192,
+    "detections": 110,
+    "rejected": 82,
+    "raw_wrong_id_frames": 0,
+    "accepted_wrong_id_frames": 0
+  },
+  "groups": [
+    {
+      "profile": "clean",
+      "camera_height_m": 30.0,
+      "samples": 8,
+      "detected": 8,
+      "detection_rate": 1.0,
+      "rejected": 0,
+      "reasons": {
+        "OBSERVED": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": 0.017638328887109922,
+      "xy_error_p95_m": 0.04638809258111496,
+      "absolute_depth_error_median_m": 0.336486410042653,
+      "absolute_depth_error_p95_m": 0.4150887357627754,
+      "projected_code_min_edge_median_px": 20.481837960722444
+    },
+    {
+      "profile": "clean",
+      "camera_height_m": 20.0,
+      "samples": 8,
+      "detected": 8,
+      "detection_rate": 1.0,
+      "rejected": 0,
+      "reasons": {
+        "OBSERVED": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": 0.013673356906897367,
+      "xy_error_p95_m": 0.023703827440017856,
+      "absolute_depth_error_median_m": 0.1838629297801102,
+      "absolute_depth_error_p95_m": 0.3244239449014518,
+      "projected_code_min_edge_median_px": 30.789611493801054
+    },
+    {
+      "profile": "clean",
+      "camera_height_m": 10.0,
+      "samples": 8,
+      "detected": 8,
+      "detection_rate": 1.0,
+      "rejected": 0,
+      "reasons": {
+        "OBSERVED": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": 0.0023468856124050624,
+      "xy_error_p95_m": 0.003313830642587609,
+      "absolute_depth_error_median_m": 0.03354421246618333,
+      "absolute_depth_error_p95_m": 0.05273598999091247,
+      "projected_code_min_edge_median_px": 61.29447240335044
+    },
+    {
+      "profile": "clean",
+      "camera_height_m": 5.0,
+      "samples": 8,
+      "detected": 8,
+      "detection_rate": 1.0,
+      "rejected": 0,
+      "reasons": {
+        "OBSERVED": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": 0.0005193921792929742,
+      "xy_error_p95_m": 0.001104608459014211,
+      "absolute_depth_error_median_m": 0.00921638223753618,
+      "absolute_depth_error_p95_m": 0.010669307857681387,
+      "projected_code_min_edge_median_px": 122.74427681080579
+    },
+    {
+      "profile": "clean",
+      "camera_height_m": 2.0,
+      "samples": 8,
+      "detected": 8,
+      "detection_rate": 1.0,
+      "rejected": 0,
+      "reasons": {
+        "OBSERVED": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": 0.00017205434287627147,
+      "xy_error_p95_m": 0.00024146511581434098,
+      "absolute_depth_error_median_m": 0.0010006508155927518,
+      "absolute_depth_error_p95_m": 0.001490274437997785,
+      "projected_code_min_edge_median_px": 304.54823112189763
+    },
+    {
+      "profile": "clean",
+      "camera_height_m": 1.0,
+      "samples": 8,
+      "detected": 8,
+      "detection_rate": 1.0,
+      "rejected": 0,
+      "reasons": {
+        "OBSERVED": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": 4.7295117990304823e-05,
+      "xy_error_p95_m": 7.863841297696572e-05,
+      "absolute_depth_error_median_m": 0.00037879156399323044,
+      "absolute_depth_error_p95_m": 0.0004497195413435129,
+      "projected_code_min_edge_median_px": 603.6803436136224
+    },
+    {
+      "profile": "worn",
+      "camera_height_m": 30.0,
+      "samples": 8,
+      "detected": 8,
+      "detection_rate": 1.0,
+      "rejected": 0,
+      "reasons": {
+        "OBSERVED": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": 0.023676107715255423,
+      "xy_error_p95_m": 0.04761197515869353,
+      "absolute_depth_error_median_m": 0.34392248729844077,
+      "absolute_depth_error_p95_m": 0.6315685517854871,
+      "projected_code_min_edge_median_px": 20.481837960722444
+    },
+    {
+      "profile": "worn",
+      "camera_height_m": 20.0,
+      "samples": 8,
+      "detected": 8,
+      "detection_rate": 1.0,
+      "rejected": 0,
+      "reasons": {
+        "OBSERVED": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": 0.012481402408511415,
+      "xy_error_p95_m": 0.023704917615681647,
+      "absolute_depth_error_median_m": 0.16423708508170165,
+      "absolute_depth_error_p95_m": 0.32442508598968317,
+      "projected_code_min_edge_median_px": 30.789611493801054
+    },
+    {
+      "profile": "worn",
+      "camera_height_m": 10.0,
+      "samples": 8,
+      "detected": 8,
+      "detection_rate": 1.0,
+      "rejected": 0,
+      "reasons": {
+        "OBSERVED": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": 0.0023468856124050624,
+      "xy_error_p95_m": 0.003313830642587609,
+      "absolute_depth_error_median_m": 0.03354421246618333,
+      "absolute_depth_error_p95_m": 0.05273598999091247,
+      "projected_code_min_edge_median_px": 61.29447240335044
+    },
+    {
+      "profile": "worn",
+      "camera_height_m": 5.0,
+      "samples": 8,
+      "detected": 8,
+      "detection_rate": 1.0,
+      "rejected": 0,
+      "reasons": {
+        "OBSERVED": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": 0.0005193921792929742,
+      "xy_error_p95_m": 0.001104608459014211,
+      "absolute_depth_error_median_m": 0.00921638223753618,
+      "absolute_depth_error_p95_m": 0.010669307857681387,
+      "projected_code_min_edge_median_px": 122.74427681080579
+    },
+    {
+      "profile": "worn",
+      "camera_height_m": 2.0,
+      "samples": 8,
+      "detected": 8,
+      "detection_rate": 1.0,
+      "rejected": 0,
+      "reasons": {
+        "OBSERVED": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": 0.00017205434287627147,
+      "xy_error_p95_m": 0.00024146511581434098,
+      "absolute_depth_error_median_m": 0.0010006508155927518,
+      "absolute_depth_error_p95_m": 0.001490274437997785,
+      "projected_code_min_edge_median_px": 304.54823112189763
+    },
+    {
+      "profile": "worn",
+      "camera_height_m": 1.0,
+      "samples": 8,
+      "detected": 8,
+      "detection_rate": 1.0,
+      "rejected": 0,
+      "reasons": {
+        "OBSERVED": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": 4.7295117990304823e-05,
+      "xy_error_p95_m": 7.863841297696572e-05,
+      "absolute_depth_error_median_m": 0.00037879156399323044,
+      "absolute_depth_error_p95_m": 0.0004497195413435129,
+      "projected_code_min_edge_median_px": 603.6803436136224
+    },
+    {
+      "profile": "cut",
+      "camera_height_m": 30.0,
+      "samples": 8,
+      "detected": 8,
+      "detection_rate": 1.0,
+      "rejected": 0,
+      "reasons": {
+        "OBSERVED": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": 0.025499520900590905,
+      "xy_error_p95_m": 0.04743308760790117,
+      "absolute_depth_error_median_m": 0.41830265149436485,
+      "absolute_depth_error_p95_m": 0.6309765260807025,
+      "projected_code_min_edge_median_px": 20.481837960722444
+    },
+    {
+      "profile": "cut",
+      "camera_height_m": 20.0,
+      "samples": 8,
+      "detected": 6,
+      "detection_rate": 0.75,
+      "rejected": 2,
+      "reasons": {
+        "OBSERVED": 6,
+        "MARKER_LOST": 2
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": 0.011441024563172085,
+      "xy_error_p95_m": 0.02414425284118351,
+      "absolute_depth_error_median_m": 0.12439034683667138,
+      "absolute_depth_error_p95_m": 0.33582128240901543,
+      "projected_code_min_edge_median_px": 30.789611493801054
+    },
+    {
+      "profile": "cut",
+      "camera_height_m": 10.0,
+      "samples": 8,
+      "detected": 0,
+      "detection_rate": 0.0,
+      "rejected": 8,
+      "reasons": {
+        "MARKER_LOST": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": null,
+      "xy_error_p95_m": null,
+      "absolute_depth_error_median_m": null,
+      "absolute_depth_error_p95_m": null,
+      "projected_code_min_edge_median_px": 61.29447240335044
+    },
+    {
+      "profile": "cut",
+      "camera_height_m": 5.0,
+      "samples": 8,
+      "detected": 0,
+      "detection_rate": 0.0,
+      "rejected": 8,
+      "reasons": {
+        "MARKER_LOST": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": null,
+      "xy_error_p95_m": null,
+      "absolute_depth_error_median_m": null,
+      "absolute_depth_error_p95_m": null,
+      "projected_code_min_edge_median_px": 122.74427681080579
+    },
+    {
+      "profile": "cut",
+      "camera_height_m": 2.0,
+      "samples": 8,
+      "detected": 0,
+      "detection_rate": 0.0,
+      "rejected": 8,
+      "reasons": {
+        "MARKER_LOST": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": null,
+      "xy_error_p95_m": null,
+      "absolute_depth_error_median_m": null,
+      "absolute_depth_error_p95_m": null,
+      "projected_code_min_edge_median_px": 304.54823112189763
+    },
+    {
+      "profile": "cut",
+      "camera_height_m": 1.0,
+      "samples": 8,
+      "detected": 0,
+      "detection_rate": 0.0,
+      "rejected": 8,
+      "reasons": {
+        "MARKER_LOST": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": null,
+      "xy_error_p95_m": null,
+      "absolute_depth_error_median_m": null,
+      "absolute_depth_error_p95_m": null,
+      "projected_code_min_edge_median_px": 603.6803436136224
+    },
+    {
+      "profile": "severe",
+      "camera_height_m": 30.0,
+      "samples": 8,
+      "detected": 0,
+      "detection_rate": 0.0,
+      "rejected": 8,
+      "reasons": {
+        "MARKER_LOST": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": null,
+      "xy_error_p95_m": null,
+      "absolute_depth_error_median_m": null,
+      "absolute_depth_error_p95_m": null,
+      "projected_code_min_edge_median_px": 20.481837960722444
+    },
+    {
+      "profile": "severe",
+      "camera_height_m": 20.0,
+      "samples": 8,
+      "detected": 0,
+      "detection_rate": 0.0,
+      "rejected": 8,
+      "reasons": {
+        "MARKER_LOST": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": null,
+      "xy_error_p95_m": null,
+      "absolute_depth_error_median_m": null,
+      "absolute_depth_error_p95_m": null,
+      "projected_code_min_edge_median_px": 30.789611493801054
+    },
+    {
+      "profile": "severe",
+      "camera_height_m": 10.0,
+      "samples": 8,
+      "detected": 0,
+      "detection_rate": 0.0,
+      "rejected": 8,
+      "reasons": {
+        "MARKER_LOST": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": null,
+      "xy_error_p95_m": null,
+      "absolute_depth_error_median_m": null,
+      "absolute_depth_error_p95_m": null,
+      "projected_code_min_edge_median_px": 61.29447240335044
+    },
+    {
+      "profile": "severe",
+      "camera_height_m": 5.0,
+      "samples": 8,
+      "detected": 0,
+      "detection_rate": 0.0,
+      "rejected": 8,
+      "reasons": {
+        "MARKER_LOST": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": null,
+      "xy_error_p95_m": null,
+      "absolute_depth_error_median_m": null,
+      "absolute_depth_error_p95_m": null,
+      "projected_code_min_edge_median_px": 122.74427681080579
+    },
+    {
+      "profile": "severe",
+      "camera_height_m": 2.0,
+      "samples": 8,
+      "detected": 0,
+      "detection_rate": 0.0,
+      "rejected": 8,
+      "reasons": {
+        "MARKER_LOST": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": null,
+      "xy_error_p95_m": null,
+      "absolute_depth_error_median_m": null,
+      "absolute_depth_error_p95_m": null,
+      "projected_code_min_edge_median_px": 304.54823112189763
+    },
+    {
+      "profile": "severe",
+      "camera_height_m": 1.0,
+      "samples": 8,
+      "detected": 0,
+      "detection_rate": 0.0,
+      "rejected": 8,
+      "reasons": {
+        "MARKER_LOST": 8
+      },
+      "raw_wrong_id_frames": 0,
+      "accepted_wrong_id_frames": 0,
+      "expected_clipped_frames": 0,
+      "xy_error_median_m": null,
+      "xy_error_p95_m": null,
+      "absolute_depth_error_median_m": null,
+      "absolute_depth_error_p95_m": null,
+      "projected_code_min_edge_median_px": 603.6803436136224
+    }
+  ],
+  "samples_shown": [
+    {
+      "profile": "clean",
+      "height": 30.0,
+      "image": "frames/clean-30m.png",
+      "reason": "OBSERVED",
+      "detected": true,
+      "edge_px": 20.486104528414838
+    },
+    {
+      "profile": "clean",
+      "height": 20.0,
+      "image": "frames/clean-20m.png",
+      "reason": "OBSERVED",
+      "detected": true,
+      "edge_px": 30.82299278506495
+    },
+    {
+      "profile": "clean",
+      "height": 10.0,
+      "image": "frames/clean-10m.png",
+      "reason": "OBSERVED",
+      "detected": true,
+      "edge_px": 61.72379190931212
+    },
+    {
+      "profile": "clean",
+      "height": 5.0,
+      "image": "frames/clean-5m.png",
+      "reason": "OBSERVED",
+      "detected": true,
+      "edge_px": 122.36347675086357
+    },
+    {
+      "profile": "clean",
+      "height": 2.0,
+      "image": "frames/clean-2m.png",
+      "reason": "OBSERVED",
+      "detected": true,
+      "edge_px": 307.07305215946394
+    },
+    {
+      "profile": "clean",
+      "height": 1.0,
+      "image": "frames/clean-1m.png",
+      "reason": "OBSERVED",
+      "detected": true,
+      "edge_px": 600.4013151159268
+    },
+    {
+      "profile": "worn",
+      "height": 30.0,
+      "image": "frames/worn-30m.png",
+      "reason": "OBSERVED",
+      "detected": true,
+      "edge_px": 20.486104528414838
+    },
+    {
+      "profile": "worn",
+      "height": 20.0,
+      "image": "frames/worn-20m.png",
+      "reason": "OBSERVED",
+      "detected": true,
+      "edge_px": 30.82299278506495
+    },
+    {
+      "profile": "worn",
+      "height": 10.0,
+      "image": "frames/worn-10m.png",
+      "reason": "OBSERVED",
+      "detected": true,
+      "edge_px": 61.72379190931212
+    },
+    {
+      "profile": "worn",
+      "height": 5.0,
+      "image": "frames/worn-5m.png",
+      "reason": "OBSERVED",
+      "detected": true,
+      "edge_px": 122.36347675086357
+    },
+    {
+      "profile": "worn",
+      "height": 2.0,
+      "image": "frames/worn-2m.png",
+      "reason": "OBSERVED",
+      "detected": true,
+      "edge_px": 307.07305215946394
+    },
+    {
+      "profile": "worn",
+      "height": 1.0,
+      "image": "frames/worn-1m.png",
+      "reason": "OBSERVED",
+      "detected": true,
+      "edge_px": 600.4013151159268
+    },
+    {
+      "profile": "cut",
+      "height": 30.0,
+      "image": "frames/cut-30m.png",
+      "reason": "OBSERVED",
+      "detected": true,
+      "edge_px": 20.486104528414838
+    },
+    {
+      "profile": "cut",
+      "height": 20.0,
+      "image": "frames/cut-20m.png",
+      "reason": "OBSERVED",
+      "detected": true,
+      "edge_px": 30.82299278506495
+    },
+    {
+      "profile": "cut",
+      "height": 10.0,
+      "image": "frames/cut-10m.png",
+      "reason": "MARKER_LOST",
+      "detected": false,
+      "edge_px": 61.72379190931212
+    },
+    {
+      "profile": "cut",
+      "height": 5.0,
+      "image": "frames/cut-5m.png",
+      "reason": "MARKER_LOST",
+      "detected": false,
+      "edge_px": 122.36347675086357
+    },
+    {
+      "profile": "cut",
+      "height": 2.0,
+      "image": "frames/cut-2m.png",
+      "reason": "MARKER_LOST",
+      "detected": false,
+      "edge_px": 307.07305215946394
+    },
+    {
+      "profile": "cut",
+      "height": 1.0,
+      "image": "frames/cut-1m.png",
+      "reason": "MARKER_LOST",
+      "detected": false,
+      "edge_px": 600.4013151159268
+    },
+    {
+      "profile": "severe",
+      "height": 30.0,
+      "image": "frames/severe-30m.png",
+      "reason": "MARKER_LOST",
+      "detected": false,
+      "edge_px": 20.486104528414838
+    },
+    {
+      "profile": "severe",
+      "height": 20.0,
+      "image": "frames/severe-20m.png",
+      "reason": "MARKER_LOST",
+      "detected": false,
+      "edge_px": 30.82299278506495
+    },
+    {
+      "profile": "severe",
+      "height": 10.0,
+      "image": "frames/severe-10m.png",
+      "reason": "MARKER_LOST",
+      "detected": false,
+      "edge_px": 61.72379190931212
+    },
+    {
+      "profile": "severe",
+      "height": 5.0,
+      "image": "frames/severe-5m.png",
+      "reason": "MARKER_LOST",
+      "detected": false,
+      "edge_px": 122.36347675086357
+    },
+    {
+      "profile": "severe",
+      "height": 2.0,
+      "image": "frames/severe-2m.png",
+      "reason": "MARKER_LOST",
+      "detected": false,
+      "edge_px": 307.07305215946394
+    },
+    {
+      "profile": "severe",
+      "height": 1.0,
+      "image": "frames/severe-1m.png",
+      "reason": "MARKER_LOST",
+      "detected": false,
+      "edge_px": 600.4013151159268
+    }
+  ],
+  "source_sha256": {
+    "tools/benchmark_landing_damage.py": "29a33b97ac62fabf65863d37982f54171651d65505d1e3e81a6a1dca8e4c6198",
+    "tools/landing_board_damage.py": "c7e3ee9d2abfa15d81d92f6ad27910d02dcef44086d1acdc761d5d365ccb962c",
+    "gepard_landing/vision.py": "e304ad65e828a6b4b31ef6ed46f04b7df6ff48baf9df5a10ae8edc4bbe2227a5",
+    "gepard_vision/image_effects.py": "d2e52597badc020c374dc772a248408d3d70a5f84263211d1ee07399635c2a43",
+    "gepard_vision/geolocation.py": "02610179d063a0ec6d8ac0caa42e53ce244fdf33f829711a454651bc186c7774",
+    "config/centered-landing-vision.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b"
+  },
+  "artifact_sha256": {
+    "board-clean.png": "661a1ee3f6b60aa7b74e6a717374e6bc75257121a1f3f9a958a93212a425de71",
+    "board-cut.png": "9f2f2d302e14b968823a94d7538501eaaf61ea7861a8c6ebdf1dc18023fea8e3",
+    "board-severe.png": "beec5d51657db78b3b46238503b513ddc65c282e046afc33f1717a706de05cf0",
+    "board-worn.png": "b0544bf5c4aa8d19db51e54d256ddf9308752a1965c7cf66ba8463e475245633",
+    "contactsheet.png": "42607790dd89ea1d125dfb9592d456cd782345f754fcedb3d4c4d8aa74e5df1b",
+    "frames/clean-10m.png": "9dc8c64d8d8a1d6f647a34cb75ea05498bdffb863bb172e7529a44b4ff0f382c",
+    "frames/clean-1m.png": "1457955852207fac9494522d6811d140e598bf415acac55d99b252367e49993d",
+    "frames/clean-20m.png": "783f14a90bbcaaa37319de7a3e922e92ec94ae03d40780f604b2ee38db1f06e6",
+    "frames/clean-2m.png": "449b2ad18c85b2c020cd0ad947ceea71d7ab34f70c0319ce47863fa8a61fd3f5",
+    "frames/clean-30m.png": "9cecdb158ab6e264c30e85d2b09ccf32c305443283c2badc48b8f661390e5807",
+    "frames/clean-5m.png": "4b37638de05d9d34127a91bc9a9c31b382a21fb856758718cf14f92ed54d2f9f",
+    "frames/cut-10m.png": "473cf5dec701a5bf906d3dd92ecdfad0bea352f467b2527f6614861c24320ac8",
+    "frames/cut-1m.png": "b98b4178d2347fa3eebf5b243cf54c57cf91386dad3ce625bd606f584f956939",
+    "frames/cut-20m.png": "da4b577e0bcde6b3364f15296cbed8a91e93fba91769e3a42028842baff8a41f",
+    "frames/cut-2m.png": "a89e4a896ac764d0ce0266f4c18c0301f0d344baee38b6768bd636c35812847f",
+    "frames/cut-30m.png": "afc618374beb428033a448b643ce796aee0d766b6626d0079befb50781e45ce5",
+    "frames/cut-5m.png": "b3245f84ec0ed2d5bcff5e086f6decd510294dc86fa86efe8d4efb36f1f90f73",
+    "frames/severe-10m.png": "8024459f0d7eb43b590374db1ed22bed4ebf94e72f5b5d878baff9f73fddabdb",
+    "frames/severe-1m.png": "85373b6178d7f3c8f7dfffd3e70ae257eb84fc1032ced65e63340f29fb996458",
+    "frames/severe-20m.png": "fd55b6b045c499308822e055deb629894dc83ed0473023c5afe03a952c46aac2",
+    "frames/severe-2m.png": "08b8d7566e95728448d9f5da0c93d09a21c501742f50dc3f7a08c7f1859341ef",
+    "frames/severe-30m.png": "30696c9296fb5b18dd77c1ac04d0fe081ff4dd033c55716be3831f517c8f7adc",
+    "frames/severe-5m.png": "100503150217aadaac6e7b123a3af420ef13161bf45958502bd46e468d047c1e",
+    "frames/worn-10m.png": "1071cfd1ac6b73ff30c224c905a4470151fa5dcdba57ebf5c9d7ab9e42cdf0d4",
+    "frames/worn-1m.png": "6c7076874982a72592e889966bc5096cd9e079dd0f8d02798ca25f67329dab5d",
+    "frames/worn-20m.png": "b8387a7884cc279859ee9b021cf08d5f47eae81a4c244d9e415ea2ec9d076dd8",
+    "frames/worn-2m.png": "3a906c10aac836453986457c2bf279493df424373d18bf06f05532dd627a3f55",
+    "frames/worn-30m.png": "964de63413c2cb82c3b635820f5f0760f1836639897a6efecafd9b944b9880ed",
+    "frames/worn-5m.png": "2d4ef378a4195a0ef8013eb6a7c6103a8808baaa5211cfba4abad91863cea14c",
+    "frames.csv": "8c2deb2a0f18b87a69101cf3e7f7607c4b8ffebbb5353fc2814cd625b8aa0aaa",
+    "index.html": "ee48500a0a85cdac196ca2fd3be4729cdf716f48d97d63f895f44a2d0c4acab6",
+    "summary.png": "0f4d19a45aea7b532d0ad71d67fc4a83252e2dd7c3f04b5f3085ec035b05549f"
+  }
+}

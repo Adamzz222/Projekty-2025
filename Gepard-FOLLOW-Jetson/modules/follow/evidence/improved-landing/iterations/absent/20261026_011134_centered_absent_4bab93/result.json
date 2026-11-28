@@ -1,0 +1,153 @@
+{
+  "passed": true,
+  "scenario": "absent",
+  "entry": "RTL",
+  "platform_speed_mps": 0,
+  "gps_bias_north_m": 7.0,
+  "height_m": 30,
+  "touchdown_tolerance_m": 0.2,
+  "source": "RGB ArUco PnP -> camera-relative BODY_FRD -> LAND approach -> GUIDED centering -> final LAND",
+  "physics": "Gazebo Harmonic; dynamic velocity-controlled collision deck, contact sensor",
+  "vision_fault": {
+    "reveal_at_s": null,
+    "drop_after_land_s": null,
+    "drop_after_guided_s": null,
+    "drop_duration_s": 0
+  },
+  "expect_hold": false,
+  "result_dir": "/mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261026_011134_centered_absent_4bab93",
+  "binary_sha256": "011627d41dd95640c3aca02d45283474be48721c8b1bb7a4b234d38b69063482",
+  "source_sha256": {
+    "gepard_landing/bridge.py": "b2363d7d2f092a32b583424b1b3ee2f7a37dcc90f5faf8b9b69c54d80d231846",
+    "gepard_landing/rtl_policy.py": "dec9f426ee1d9f89d0fd55bdd7dc66cdb82e4b2f92654e067f80bcc373e08a88",
+    "gepard_landing/terminal.py": "3c6bcdcc3bb3c9ff93b27ef6f5455b753f58743463b1946424afb65189853759",
+    "gepard_landing/vision.py": "e304ad65e828a6b4b31ef6ed46f04b7df6ff48baf9df5a10ae8edc4bbe2227a5",
+    "gepard_landing/__init__.py": "a4bc793a21e7f30aeec8fdef5030c5b4c1b6542f183d6a2409d89ca5bd611fea",
+    "tools/run_centered_landing.py": "6581764b0bf442a083d9cb1b5bf2b159caa21c6fb91cbbe063e5171e71c96114",
+    "tools/gazebo_landing.py": "6ea2c8ef463e6b1eca2df158af57b6a1b0173edcba25c26ca2c76d37f8cbf891",
+    "tools/run_landing_vision.py": "ff2619286f8774418bd05149855862f48381689d00de21098a7e38d42c9749db",
+    "tools/centered_landing_metrics.py": "b74f824890a547f7008648df28b8138c74ea5010640339cabd27757c63cb3a0d",
+    "tools/landing_metrics.py": "f6f89c5a997d0bbc3767a743048c890888bc39ec96c25bc9eb1f95af96517456",
+    "tools/rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6",
+    "gepard_follow/mavlink_link.py": "18fbc08d82ca47d2311403ba96721af94914ab0ff09ab233ccddc1bc26e718db",
+    "tools/gazebo_fpv.py": "5f57a72e9d0cac2b31d395a722efe5a797f1c3f83295b3d47d4a09f5b2d38bbe",
+    "config/centered-landing-vision.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+    "config/centered-landing.toml": "470be338864863db1bddd189259599ce301f1947e65c486739e2462de929258e",
+    "simulation/gazebo/centered-iris.parm": "4ab8dfd691fec6be7a4dfa977f0b9e2a0f1f3b55e92ec00758e1c70b8b647a96"
+  },
+  "firmware": "4.7.1",
+  "fc_messages": [
+    "Barometer 1 calibration complete",
+    "Barometer 2 calibration complete",
+    "ArduPilot Ready",
+    "AHRS: DCM active",
+    "EKF3 IMU0 initialised",
+    "EKF3 IMU1 initialised",
+    "AHRS: EKF3 active",
+    "EKF3 IMU0 tilt alignment complete",
+    "EKF3 IMU1 tilt alignment complete",
+    "EKF3 IMU1 MAG0 initial yaw alignment complete",
+    "EKF3 IMU0 MAG0 initial yaw alignment complete",
+    "GPS 1: probing for u-blox at 230400 baud",
+    "GPS 1: detected u-blox",
+    "EKF3 IMU1 origin set",
+    "Field Elevation Set: 200m",
+    "EKF3 IMU0 origin set",
+    "EKF3 IMU0 is using GPS",
+    "EKF3 IMU1 is using GPS",
+    "Arming motors",
+    "EKF3 IMU0 MAG0 in-flight yaw alignment complete",
+    "EKF3 IMU1 MAG0 in-flight yaw alignment complete",
+    "PrecLand: Failsafe Measures",
+    "Disarming motors"
+  ],
+  "fc_home_ne_m": [
+    6.979732072833909,
+    0.007155479023472728
+  ],
+  "departure_physical_position_ne": [
+    -30.0015075522088,
+    0.03385939123422093
+  ],
+  "autodisarmed": true,
+  "contacts": 0,
+  "last_contact_evaluated_sim_s": null,
+  "raw_contact_sample": null,
+  "first_contact": null,
+  "first_ground_contact": {
+    "sim_time_s": 134.233,
+    "drone": [
+      945.368058716,
+      -0.045799041494389445,
+      0.029813499911608275,
+      0.2076190342052388
+    ],
+    "collision_pairs": [
+      [
+        "ground::ground::ground",
+        "iris::iris_with_standoffs::base_link::front_left_leg_collision"
+      ],
+      [
+        "ground::ground::ground",
+        "iris::iris_with_standoffs::base_link::front_right_leg_collision"
+      ],
+      [
+        "ground::ground::ground",
+        "iris::iris_with_standoffs::base_link::rear_left_leg_collision"
+      ],
+      [
+        "ground::ground::ground",
+        "iris::iris_with_standoffs::base_link::rear_right_leg_collision"
+      ]
+    ]
+  },
+  "ground_contacts": 3755,
+  "final_error_m": 7.045756649827436,
+  "min_height_over_deck_m": -0.8053102170017613,
+  "mean_gps_bias_north_m": 6.8768070827525865,
+  "final_armed": false,
+  "duration_s": 50.91000000000001,
+  "checks": {
+    "scenario_valid": true,
+    "start_sim_time_valid": true,
+    "physical_rows_valid": true,
+    "physical_sample_timestamps_valid": true,
+    "physical_poses_fresh": true,
+    "gps_telemetry_fresh": true,
+    "gps_bias_measured_7m": true,
+    "fc_navigation_really_biased": true,
+    "final_physical_positions_aligned": true,
+    "camera_records_valid": true,
+    "only_single_id0_published": true,
+    "masked_frames_never_published": true,
+    "bridge_policy_log_present": true,
+    "no_policy_error_or_override": true,
+    "never_seen_no_camera_target": true,
+    "never_seen_no_mavlink_target": true,
+    "never_seen_no_mode_request": true,
+    "rtl_mode_entire_trial": true,
+    "physical_leg_ground_contact": true,
+    "ground_contact_in_trial": true,
+    "no_deck_contact": true,
+    "fc_autodisarmed": true,
+    "remains_on_ground": true
+  },
+  "mean_gps_bias_east_m": -0.0016981028065019786,
+  "mean_fc_bias_north_m": 6.995494971712479,
+  "mean_fc_bias_east_m": -0.011892109928379501,
+  "final_physical_time_s": 50.89999999999999,
+  "final_height_over_deck_m": -0.805000809453709,
+  "final_height_over_ground_m": 0.194999190546291,
+  "physical_descent_from_start_m": 29.97515736972129,
+  "camera_published_count": 0,
+  "first_camera_detection_time_s": null,
+  "landing_target_count": 0,
+  "first_acquired_time_s": null,
+  "first_acquired_exposure_matched": false,
+  "mode_sequence": [
+    6.0
+  ],
+  "first_land_confirmed_time_s": null,
+  "touchdown_time_s": 47.18300000000001,
+  "failed_checks": []
+}

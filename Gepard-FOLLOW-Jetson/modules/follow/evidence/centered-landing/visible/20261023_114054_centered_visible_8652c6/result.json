@@ -1,0 +1,69 @@
+{
+  "passed": false,
+  "scenario": "visible",
+  "entry": "RTL",
+  "platform_speed_mps": 0.0,
+  "gps_bias_north_m": 7.0,
+  "height_m": 30,
+  "touchdown_tolerance_m": 0.2,
+  "source": "RGB ArUco PnP -> camera-relative BODY_FRD -> native ArduPilot precision LAND",
+  "physics": "Gazebo Harmonic; dynamic velocity-controlled collision deck, contact sensor",
+  "vision_fault": {
+    "reveal_at_s": null,
+    "drop_after_land_s": null,
+    "drop_after_guided_s": null,
+    "drop_duration_s": 0
+  },
+  "expect_hold": false,
+  "result_dir": "/mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261023_114054_centered_visible_8652c6",
+  "binary_sha256": "011627d41dd95640c3aca02d45283474be48721c8b1bb7a4b234d38b69063482",
+  "source_sha256": {
+    "gepard_landing/bridge.py": "9af0451855a3b08b275c7f8a049b6ffb793b96cfa795706a81ed20ef56d52906",
+    "gepard_landing/rtl_policy.py": "dec9f426ee1d9f89d0fd55bdd7dc66cdb82e4b2f92654e067f80bcc373e08a88",
+    "gepard_landing/terminal.py": "4afe85e97d5cda80379e8cf82f7cb5285d2a238a302212edc5faf9040896780c",
+    "gepard_landing/vision.py": "e304ad65e828a6b4b31ef6ed46f04b7df6ff48baf9df5a10ae8edc4bbe2227a5",
+    "gepard_landing/__init__.py": "a4bc793a21e7f30aeec8fdef5030c5b4c1b6542f183d6a2409d89ca5bd611fea",
+    "tools/run_centered_landing.py": "c219dd502368f4e5bfa177bd9f96066de1f0aaff67e61287ab179f9ca732867e",
+    "tools/gazebo_landing.py": "6ea2c8ef463e6b1eca2df158af57b6a1b0173edcba25c26ca2c76d37f8cbf891",
+    "tools/run_landing_vision.py": "c23eff6dd4bb87ae98b22376a8fe607b2becd604572180500976574c9715e608",
+    "tools/centered_landing_metrics.py": "0f51ebb8beff79d89bfdf663a596c9fe3f5b582b7e1de6d70bb285ad175573c3",
+    "tools/landing_metrics.py": "f6f89c5a997d0bbc3767a743048c890888bc39ec96c25bc9eb1f95af96517456",
+    "tools/rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6",
+    "gepard_follow/mavlink_link.py": "8483b1ebfde8efdfc4ccb0f4b4522a2bf4058fa5249648e6e592b0b37d564678",
+    "tools/gazebo_fpv.py": "5f57a72e9d0cac2b31d395a722efe5a797f1c3f83295b3d47d4a09f5b2d38bbe",
+    "config/centered-landing-vision.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b"
+  },
+  "firmware": "4.7.1",
+  "fc_messages": [
+    "Barometer 1 calibration complete",
+    "Barometer 2 calibration complete",
+    "ArduPilot Ready",
+    "AHRS: DCM active",
+    "EKF3 IMU0 initialised",
+    "EKF3 IMU1 initialised",
+    "AHRS: EKF3 active",
+    "EKF3 IMU0 tilt alignment complete",
+    "EKF3 IMU1 tilt alignment complete",
+    "EKF3 IMU1 MAG0 initial yaw alignment complete",
+    "EKF3 IMU0 MAG0 initial yaw alignment complete",
+    "GPS 1: probing for u-blox at 230400 baud",
+    "GPS 1: detected u-blox",
+    "EKF3 IMU1 origin set",
+    "Field Elevation Set: 200m",
+    "EKF3 IMU0 origin set",
+    "EKF3 IMU0 is using GPS",
+    "EKF3 IMU1 is using GPS",
+    "Arming motors",
+    "EKF3 IMU0 MAG0 in-flight yaw alignment complete",
+    "EKF3 IMU1 MAG0 in-flight yaw alignment complete"
+  ],
+  "fc_home_ne_m": [
+    6.979732072833909,
+    0.007155479023472728
+  ],
+  "departure_physical_position_ne": [
+    -29.99765828972823,
+    0.07138879689564377
+  ],
+  "error": "bridge exited: 1; see session logs"
+}

@@ -1,0 +1,59 @@
+# Optional SIM_VISION profile: 30 m height, 6 m horizontal offset, soft motion.
+[mavlink]
+endpoint = "tcp:127.0.0.1:40701"
+baud = 115200
+source_system = 42
+source_component = 191
+fc_system = 1
+fc_component = 1
+
+[source]
+bind_host = "127.0.0.1"
+bind_port = 39946
+target_id = "car-1"
+# Camera age <=250 ms + one missed exposure + 100 ms publication scheduling.
+max_age_s = 0.5
+max_future_skew_s = 0.02
+max_speed_mps = 13.0
+max_acceleration_mps2 = 4.0
+
+[safety]
+heartbeat_timeout_s = 2.5
+telemetry_timeout_s = 1.0
+hold_retry_s = 0.5
+startup_timeout_s = 20.0
+
+[runtime]
+publish_hz = 10.0
+control_hz = 50.0
+log_dir = "/mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261017_003947_gazebo_9058e9/logs"
+
+# Read and verify only. SITL launcher supplies these to its own simulator.
+[fc_parameters]
+FOLL_ENABLE = 1
+FOLL_SYSID = 42
+FOLL_OFS_TYPE = 1
+FOLL_OFS_X = -6.0
+FOLL_OFS_Y = 0.0
+FOLL_OFS_Z = -30.0
+FOLL_ALT_TYPE = 0
+FOLL_TIMEOUT = 0.5
+FOLL_YAW_BEHAVE = 2
+FOLL_ACCEL_NE = 3.0
+FOLL_JERK_NE = 3.0
+FOLL_ACCEL_H = 40.0
+FOLL_JERK_H = 80.0
+
+# Horizontal operating rectangle in metres north/east of the simulation origin.
+[work_area]
+enabled = true
+origin_lat_deg = 50.0
+origin_lon_deg = 19.0
+# More stopping room for the 40 km/h scenario; original 5 m inset retained.
+north_min_m = -100.0
+north_max_m = 110.0
+east_min_m = -70.0
+east_max_m = 170.0
+margin_m = 5.0
+reaction_time_s = 0.7
+braking_deceleration_mps2 = 1.5

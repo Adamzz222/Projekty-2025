@@ -1,0 +1,14 @@
+{
+  "sim_time_s": 113.389,
+  "capture_mono_ns": 398298256664,
+  "frame_age_s": 0.02582137,
+  "status": "MARKER_LOST",
+  "marker_id": "",
+  "forward_m": "",
+  "right_m": "",
+  "down_m": "",
+  "edge_px": "",
+  "reprojection_error_px": "",
+  "processing_ms": 14.32607399999597,
+  "published": false
+}

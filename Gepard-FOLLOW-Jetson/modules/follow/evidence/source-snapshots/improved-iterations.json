@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "captured_date": "2026-10-26",
+  "purpose": "Immutable intermediate trials with four-second post-commit visual timeout before final settling change.",
+  "reports": {
+    "evidence/improved-landing/iterations/visible/20261026_005818_centered_visible_48a556/result.json": {
+      "report_sha256": "10543a4b42c4d9679bb2de65d7933db8df19916e56c9eabd926630a9aef838f4",
+      "source_sha256": {
+        "gepard_landing/bridge.py": "b2363d7d2f092a32b583424b1b3ee2f7a37dcc90f5faf8b9b69c54d80d231846",
+        "gepard_landing/rtl_policy.py": "dec9f426ee1d9f89d0fd55bdd7dc66cdb82e4b2f92654e067f80bcc373e08a88",
+        "gepard_landing/terminal.py": "3c6bcdcc3bb3c9ff93b27ef6f5455b753f58743463b1946424afb65189853759",
+        "gepard_landing/vision.py": "e304ad65e828a6b4b31ef6ed46f04b7df6ff48baf9df5a10ae8edc4bbe2227a5",
+        "gepard_landing/__init__.py": "a4bc793a21e7f30aeec8fdef5030c5b4c1b6542f183d6a2409d89ca5bd611fea",
+        "tools/run_centered_landing.py": "6581764b0bf442a083d9cb1b5bf2b159caa21c6fb91cbbe063e5171e71c96114",
+        "tools/gazebo_landing.py": "6ea2c8ef463e6b1eca2df158af57b6a1b0173edcba25c26ca2c76d37f8cbf891",
+        "tools/run_landing_vision.py": "ff2619286f8774418bd05149855862f48381689d00de21098a7e38d42c9749db",
+        "tools/centered_landing_metrics.py": "b74f824890a547f7008648df28b8138c74ea5010640339cabd27757c63cb3a0d",
+        "tools/landing_metrics.py": "f6f89c5a997d0bbc3767a743048c890888bc39ec96c25bc9eb1f95af96517456",
+        "tools/rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6",
+        "gepard_follow/mavlink_link.py": "18fbc08d82ca47d2311403ba96721af94914ab0ff09ab233ccddc1bc26e718db",
+        "tools/gazebo_fpv.py": "5f57a72e9d0cac2b31d395a722efe5a797f1c3f83295b3d47d4a09f5b2d38bbe",
+        "config/centered-landing-vision.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+        "config/centered-landing.toml": "470be338864863db1bddd189259599ce301f1947e65c486739e2462de929258e",
+        "simulation/gazebo/centered-iris.parm": "4ab8dfd691fec6be7a4dfa977f0b9e2a0f1f3b55e92ec00758e1c70b8b647a96",
+        "tools/run_damaged_landing.py": "07c5ae9618e7abbe29b9a99f0b9e01a2d73d2770d322d7235d172c8873737a57",
+        "tools/landing_board_damage.py": "c7e3ee9d2abfa15d81d92f6ad27910d02dcef44086d1acdc761d5d365ccb962c"
+      },
+      "snapshot_complete": true,
+      "status": "PASS"
+    },
+    "evidence/improved-landing/iterations/visible/20261026_010137_centered_visible_91e00c/result.json": {
+      "report_sha256": "30f03a36baf82be57400f48a78b8e089fccbd2e8f0ce715d031f1c2151c8f860",
+      "source_sha256": {
+        "gepard_landing/bridge.py": "b2363d7d2f092a32b583424b1b3ee2f7a37dcc90f5faf8b9b69c54d80d231846",
+        "gepard_landing/rtl_policy.py": "dec9f426ee1d9f89d0fd55bdd7dc66cdb82e4b2f92654e067f80bcc373e08a88",
+        "gepard_landing/terminal.py": "3c6bcdcc3bb3c9ff93b27ef6f5455b753f58743463b1946424afb65189853759",
+        "gepard_landing/vision.py": "e304ad65e828a6b4b31ef6ed46f04b7df6ff48baf9df5a10ae8edc4bbe2227a5",
+        "gepard_landing/__init__.py": "a4bc793a21e7f30aeec8fdef5030c5b4c1b6542f183d6a2409d89ca5bd611fea",
+        "tools/run_centered_landing.py": "6581764b0bf442a083d9cb1b5bf2b159caa21c6fb91cbbe063e5171e71c96114",
+        "tools/gazebo_landing.py": "6ea2c8ef463e6b1eca2df158af57b6a1b0173edcba25c26ca2c76d37f8cbf891",
+        "tools/run_landing_vision.py": "ff2619286f8774418bd05149855862f48381689d00de21098a7e38d42c9749db",
+        "tools/centered_landing_metrics.py": "b74f824890a547f7008648df28b8138c74ea5010640339cabd27757c63cb3a0d",
+        "tools/landing_metrics.py": "f6f89c5a997d0bbc3767a743048c890888bc39ec96c25bc9eb1f95af96517456",
+        "tools/rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6",
+        "gepard_follow/mavlink_link.py": "18fbc08d82ca47d2311403ba96721af94914ab0ff09ab233ccddc1bc26e718db",
+        "tools/gazebo_fpv.py": "5f57a72e9d0cac2b31d395a722efe5a797f1c3f83295b3d47d4a09f5b2d38bbe",
+        "config/centered-landing-vision.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+        "config/centered-landing.toml": "470be338864863db1bddd189259599ce301f1947e65c486739e2462de929258e",
+        "simulation/gazebo/centered-iris.parm": "4ab8dfd691fec6be7a4dfa977f0b9e2a0f1f3b55e92ec00758e1c70b8b647a96",
+        "tools/run_damaged_landing.py": "07c5ae9618e7abbe29b9a99f0b9e01a2d73d2770d322d7235d172c8873737a57",
+        "tools/landing_board_damage.py": "c7e3ee9d2abfa15d81d92f6ad27910d02dcef44086d1acdc761d5d365ccb962c"
+      },
+      "snapshot_complete": true,
+      "status": "PASS"
+    },
+    "evidence/improved-landing/iterations/visible/20261026_010443_centered_visible_ff85fa/result.json": {
+      "report_sha256": "bc391b474eb49cba1b580e00fd8cb8a8a94674dc0ac973a68aed8d0a226cd245",
+      "source_sha256": {
+        "gepard_landing/bridge.py": "b2363d7d2f092a32b583424b1b3ee2f7a37dcc90f5faf8b9b69c54d80d231846",
+        "gepard_landing/rtl_policy.py": "dec9f426ee1d9f89d0fd55bdd7dc66cdb82e4b2f92654e067f80bcc373e08a88",
+        "gepard_landing/terminal.py": "3c6bcdcc3bb3c9ff93b27ef6f5455b753f58743463b1946424afb65189853759",
+        "gepard_landing/vision.py": "e304ad65e828a6b4b31ef6ed46f04b7df6ff48baf9df5a10ae8edc4bbe2227a5",
+        "gepard_landing/__init__.py": "a4bc793a21e7f30aeec8fdef5030c5b4c1b6542f183d6a2409d89ca5bd611fea",
+        "tools/run_centered_landing.py": "6581764b0bf442a083d9cb1b5bf2b159caa21c6fb91cbbe063e5171e71c96114",
+        "tools/gazebo_landing.py": "6ea2c8ef463e6b1eca2df158af57b6a1b0173edcba25c26ca2c76d37f8cbf891",
+        "tools/run_landing_vision.py": "ff2619286f8774418bd05149855862f48381689d00de21098a7e38d42c9749db",
+        "tools/centered_landing_metrics.py": "b74f824890a547f7008648df28b8138c74ea5010640339cabd27757c63cb3a0d",
+        "tools/landing_metrics.py": "f6f89c5a997d0bbc3767a743048c890888bc39ec96c25bc9eb1f95af96517456",
+        "tools/rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6",
+        "gepard_follow/mavlink_link.py": "18fbc08d82ca47d2311403ba96721af94914ab0ff09ab233ccddc1bc26e718db",
+        "tools/gazebo_fpv.py": "5f57a72e9d0cac2b31d395a722efe5a797f1c3f83295b3d47d4a09f5b2d38bbe",
+        "config/centered-landing-vision.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+        "config/centered-landing.toml": "470be338864863db1bddd189259599ce301f1947e65c486739e2462de929258e",
+        "simulation/gazebo/centered-iris.parm": "4ab8dfd691fec6be7a4dfa977f0b9e2a0f1f3b55e92ec00758e1c70b8b647a96",
+        "tools/run_damaged_landing.py": "07c5ae9618e7abbe29b9a99f0b9e01a2d73d2770d322d7235d172c8873737a57",
+        "tools/landing_board_damage.py": "c7e3ee9d2abfa15d81d92f6ad27910d02dcef44086d1acdc761d5d365ccb962c"
+      },
+      "snapshot_complete": true,
+      "status": "FAIL"
+    },
+    "evidence/improved-landing/iterations/terminal-loss/20261026_010835_centered_terminal-loss_ba444c/result.json": {
+      "report_sha256": "ae49666251313c933264acd0f77ff673ba990d92fb8098ee0c3569a1fc106e89",
+      "source_sha256": {
+        "gepard_landing/bridge.py": "b2363d7d2f092a32b583424b1b3ee2f7a37dcc90f5faf8b9b69c54d80d231846",
+        "gepard_landing/rtl_policy.py": "dec9f426ee1d9f89d0fd55bdd7dc66cdb82e4b2f92654e067f80bcc373e08a88",
+        "gepard_landing/terminal.py": "3c6bcdcc3bb3c9ff93b27ef6f5455b753f58743463b1946424afb65189853759",
+        "gepard_landing/vision.py": "e304ad65e828a6b4b31ef6ed46f04b7df6ff48baf9df5a10ae8edc4bbe2227a5",
+        "gepard_landing/__init__.py": "a4bc793a21e7f30aeec8fdef5030c5b4c1b6542f183d6a2409d89ca5bd611fea",
+        "tools/run_centered_landing.py": "6581764b0bf442a083d9cb1b5bf2b159caa21c6fb91cbbe063e5171e71c96114",
+        "tools/gazebo_landing.py": "6ea2c8ef463e6b1eca2df158af57b6a1b0173edcba25c26ca2c76d37f8cbf891",
+        "tools/run_landing_vision.py": "ff2619286f8774418bd05149855862f48381689d00de21098a7e38d42c9749db",
+        "tools/centered_landing_metrics.py": "b74f824890a547f7008648df28b8138c74ea5010640339cabd27757c63cb3a0d",
+        "tools/landing_metrics.py": "f6f89c5a997d0bbc3767a743048c890888bc39ec96c25bc9eb1f95af96517456",
+        "tools/rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6",
+        "gepard_follow/mavlink_link.py": "18fbc08d82ca47d2311403ba96721af94914ab0ff09ab233ccddc1bc26e718db",
+        "tools/gazebo_fpv.py": "5f57a72e9d0cac2b31d395a722efe5a797f1c3f83295b3d47d4a09f5b2d38bbe",
+        "config/centered-landing-vision.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+        "config/centered-landing.toml": "470be338864863db1bddd189259599ce301f1947e65c486739e2462de929258e",
+        "simulation/gazebo/centered-iris.parm": "4ab8dfd691fec6be7a4dfa977f0b9e2a0f1f3b55e92ec00758e1c70b8b647a96",
+        "tools/run_damaged_landing.py": "07c5ae9618e7abbe29b9a99f0b9e01a2d73d2770d322d7235d172c8873737a57",
+        "tools/landing_board_damage.py": "c7e3ee9d2abfa15d81d92f6ad27910d02dcef44086d1acdc761d5d365ccb962c"
+      },
+      "snapshot_complete": true,
+      "status": "PASS"
+    },
+    "evidence/improved-landing/iterations/absent/20261026_011134_centered_absent_4bab93/result.json": {
+      "report_sha256": "0d18e9a4214ff3a861504a639187b1d983b054e8470e32ae538990c5fb7dd611",
+      "source_sha256": {
+        "gepard_landing/bridge.py": "b2363d7d2f092a32b583424b1b3ee2f7a37dcc90f5faf8b9b69c54d80d231846",
+        "gepard_landing/rtl_policy.py": "dec9f426ee1d9f89d0fd55bdd7dc66cdb82e4b2f92654e067f80bcc373e08a88",
+        "gepard_landing/terminal.py": "3c6bcdcc3bb3c9ff93b27ef6f5455b753f58743463b1946424afb65189853759",
+        "gepard_landing/vision.py": "e304ad65e828a6b4b31ef6ed46f04b7df6ff48baf9df5a10ae8edc4bbe2227a5",
+        "gepard_landing/__init__.py": "a4bc793a21e7f30aeec8fdef5030c5b4c1b6542f183d6a2409d89ca5bd611fea",
+        "tools/run_centered_landing.py": "6581764b0bf442a083d9cb1b5bf2b159caa21c6fb91cbbe063e5171e71c96114",
+        "tools/gazebo_landing.py": "6ea2c8ef463e6b1eca2df158af57b6a1b0173edcba25c26ca2c76d37f8cbf891",
+        "tools/run_landing_vision.py": "ff2619286f8774418bd05149855862f48381689d00de21098a7e38d42c9749db",
+        "tools/centered_landing_metrics.py": "b74f824890a547f7008648df28b8138c74ea5010640339cabd27757c63cb3a0d",
+        "tools/landing_metrics.py": "f6f89c5a997d0bbc3767a743048c890888bc39ec96c25bc9eb1f95af96517456",
+        "tools/rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6",
+        "gepard_follow/mavlink_link.py": "18fbc08d82ca47d2311403ba96721af94914ab0ff09ab233ccddc1bc26e718db",
+        "tools/gazebo_fpv.py": "5f57a72e9d0cac2b31d395a722efe5a797f1c3f83295b3d47d4a09f5b2d38bbe",
+        "config/centered-landing-vision.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+        "config/centered-landing.toml": "470be338864863db1bddd189259599ce301f1947e65c486739e2462de929258e",
+        "simulation/gazebo/centered-iris.parm": "4ab8dfd691fec6be7a4dfa977f0b9e2a0f1f3b55e92ec00758e1c70b8b647a96"
+      },
+      "snapshot_complete": true,
+      "status": "PASS"
+    }
+  }
+}

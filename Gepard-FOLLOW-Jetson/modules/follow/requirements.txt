@@ -1,0 +1,2 @@
+# Installed separately; no third-party source code is copied into this module.
+pymavlink==2.4.50

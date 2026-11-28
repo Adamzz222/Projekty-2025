@@ -1,0 +1,6 @@
+Target input 127.0.0.1:44739; CSV /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261016_000531_gazebo_3840c3/logs/follow_20261015T220613.901850Z.csv
+WAITING: FC heartbeat stale
+READY: 
+FOLLOWING: 
+HOLD_REQUESTED: target missing or stale
+HOLD: target missing or stale

@@ -1,0 +1,55 @@
+Setting SIM_SPEEDUP=1.000000
+Starting SITL: JSON
+Home: 50.000000 19.000000 alt=200.000000m hdg=0.000000
+JSON control interface set to 127.0.0.1:49843
+Starting sketch 'ArduCopter'
+Starting SITL input
+Using Irlock at port : 48475
+bind port 39439 for SERIAL0
+SERIAL0 on TCP port 39439
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+No JSON sensor message received, resending servos
+No JSON sensor message received, resending servos
+
+JSON received:
+	timestamp
+	imu: gyro
+	imu: accel_body
+	position
+	quaternion
+	velocity
+	no_time_sync
+	no_lockstep
+
+Forcing use_time_sync=0
+bind port 57757 for SERIAL1
+SERIAL1 on TCP port 57757
+bind port 45231 for SERIAL2
+SERIAL2 on TCP port 45231
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+New connection on SERIAL0
+validate_structures:538: Validating structures
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+Loaded defaults from /mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_022949_centered_visible_594467/sitl-only.parm
+New connection on SERIAL1
+Closed connection on SERIAL1
+Exitting

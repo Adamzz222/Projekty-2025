@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "verified_date": "2026-11-03",
+  "artifacts": [
+    {
+      "path": "moving-contact/README.md",
+      "source": "test-results/diagnostics-moving-contact/README.md",
+      "sha256": "b31f06eabfcd6f0443dadfafaab921007ce3f28124c256534e93556d194c4ba5",
+      "byte_identical": true
+    },
+    {
+      "path": "moving-contact/summary.json",
+      "source": "test-results/diagnostics-moving-contact/summary.json",
+      "sha256": "df989ccf6cee84a12bc5cfe0e982340c0ab9790e658ab8bfa7c62e24fb887130",
+      "byte_identical": true
+    },
+    {
+      "path": "moving-contact/moving-contact-diagnosis.png",
+      "source": "test-results/diagnostics-moving-contact/moving-contact-diagnosis.png",
+      "sha256": "97ddcf1dcbe752db7cefdf046c8a8767b07b336a9ec8dde6f690c372730dc1db",
+      "byte_identical": true
+    },
+    {
+      "path": "psc12/README.md",
+      "source": "test-results/diagnostics-psc12/README.md",
+      "sha256": "3e6e2f52bb20fc5c95ef77e8ebe2633a92fcab48d3454e958de285c1cea1438d",
+      "byte_identical": true
+    },
+    {
+      "path": "psc12/summary.json",
+      "source": "test-results/diagnostics-psc12/summary.json",
+      "sha256": "f568495dffd3b49afd121004fb442054b4f913a3cbe3b8384557914b129491ca",
+      "byte_identical": true
+    },
+    {
+      "path": "stability/README.md",
+      "source": "test-results/diagnostics-stability/README.md",
+      "sha256": "4068dedb0bb289bdb4a56df4dfb1f796a579975d0274a5793b985af5cf460d0c",
+      "byte_identical": true
+    },
+    {
+      "path": "stability/summary.json",
+      "source": "test-results/diagnostics-stability/summary.json",
+      "sha256": "83d43ee717fcb8c65d549914db4a0afb10743e635a8e522c0886a700d76a69ce",
+      "byte_identical": true
+    },
+    {
+      "path": "stability/journal-excerpt.json",
+      "source": "test-results/diagnostics-stability/journal-excerpt.json",
+      "sha256": "76726baec50c34249efdbc5b57963ed2c1c38ea9152d1a73a502dbcba58fb0ed",
+      "byte_identical": true
+    },
+    {
+      "path": "interrupted-moving/README.md",
+      "sha256": "74d9a1ced0867c69ded57543501ffd195e55fb756e96ef2176270141e0d5e537",
+      "origin": "Diagnostic created directly from the recorded session; original file hashes are preserved in source_records."
+    },
+    {
+      "path": "interrupted-moving/summary.json",
+      "sha256": "cbd6381eca21adbf8c34d206d86afbc6684bbc39c1bb7bc026adcab8a5ba661d",
+      "origin": "Diagnostic created directly from the recorded session; original file hashes are preserved in source_records."
+    },
+    {
+      "path": "interrupted-moving/journal-excerpt.jsonl",
+      "sha256": "2c20f9f82dc1ea59e3cb192c29d76aab65884087ce69abff47076ea9f49b9845",
+      "origin": "Diagnostic created directly from the recorded session; original file hashes are preserved in source_records."
+    }
+  ],
+  "source_records": [
+    {
+      "case": "20261029_111720_centered_visible_599c5a",
+      "bin_sha256": "4eee26e8cc4b1074077a544d2c476b9e7534cf6e62d56f6113df4c157b5258c9",
+      "result_sha256": "e94a963254111a70b72034d103c4b2952ea4d1d111a5cf31f48ef685b1e2ce8c"
+    },
+    {
+      "case": "20261026_010443_centered_visible_ff85fa",
+      "bin_sha256": "64c5b9698da7984390ecd8d7513e0ed4f6265586af7dc374ea046090955e710f",
+      "result_sha256": "bc391b474eb49cba1b580e00fd8cb8a8a94674dc0ac973a68aed8d0a226cd245"
+    },
+    {
+      "case": "20261024_150616_centered_visible_b34f83",
+      "bin_sha256": "b6a87208659a5cb54d68e28fa28f37889b4632b7cd294d552eadbd3111840266",
+      "result_sha256": "7b510a6664f3c1df86b0f3af8800ed2dce7ead3e05efaea7a0d0c44fb432db1d"
+    },
+    {
+      "case": "20261030_220521_centered_visible_07a0a6",
+      "result_sha256": "7672817fbe1ed2133da531c74561c8f18f2d44262909b4458e6542be130f4f46",
+      "journal": "logs/landing_1793394413191482973.jsonl",
+      "journal_sha256": "25810f49fdea41391f5bb7171715289759736a45f57bf05f0b7bd5ed0eadcf55"
+    },
+    {
+      "case": "20261031_064227_centered_visible_c8b878",
+      "original_files": {
+        "test-results/20261031_064227_centered_visible_c8b878/logs/landing_1793425436217264910.jsonl": {
+          "sha256": "d2e30687dce3b59c375475a2fdc397158b7174c4b81a370cbd19d25b85f9e2eb",
+          "bytes": 6208986
+        },
+        "test-results/20261031_064227_centered_visible_c8b878/session.json": {
+          "sha256": "e44c230c68161e4cc080b6c79b18ee6f13f2428f6dc93de7630ffaae8816db05",
+          "bytes": 2444
+        },
+        "test-results/20261031_064227_centered_visible_c8b878/landing-vision.csv": {
+          "sha256": "37b94ce7d1719b7e9a9a9157189d8077c19fd39e5b1da52dcc1a473bd0aac631",
+          "bytes": 668143
+        },
+        "test-results/20261031_064227_centered_visible_c8b878/landing-trajectory.csv": {
+          "sha256": "6e4e2a0b3e239e8473eb3c008ce2831ee8875c4ff96ecea6c190c7ad92b9c451",
+          "bytes": 898275
+        },
+        "test-results/20261031_064227_centered_visible_c8b878/bridge.log": {
+          "sha256": "f7b0edfd2b68e8f502508c04ca6a703b087de5d0d4d0ef719f2b0951fb84f14a",
+          "bytes": 733
+        },
+        "test-results/validated-worn-moving.log": {
+          "sha256": "ed5581b47e4672afc7ae2e2fb5261f6c7f8ca285d18b6646f49350965036282c",
+          "bytes": 2420
+        }
+      },
+      "completed_result_present": false,
+      "status": "INCOMPLETE_NOT_PASSED"
+    }
+  ],
+  "source_records_sha256_verified": true
+}

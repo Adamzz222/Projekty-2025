@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "distribution": "Gepard-FOLLOW-Jetson source folder",
+  "source_archive": "Gepard-follow-module.zip",
+  "source_archive_date": "2026-11-06",
+  "source_archive_sha256": "bb896c734361c54d7b190e8efc20bde61caca4476f7a2e9a985c61fa01e26582",
+  "original_manifest_files": 1254,
+  "included_original_files": 761,
+  "omitted_evidence_files": 493,
+  "omitted_evidence_bytes": 381403916,
+  "omitted_catalog": "evidence/ARCHIWUM.md",
+  "documentation_link_rewrites": {
+    "CENTERED_LANDING.md": {
+      "original_sha256": "ad2a083e9195ad3116930196ba48d54f2172cc3c46425a7219d8282cbfd481b1",
+      "published_sha256": "ac7a5f638af68dee4c82e8636f0672707abbd8e4b424566d7981a0a5396eb402",
+      "rewrites": [
+        {
+          "original_target": "evidence/improved-landing/index.html",
+          "omitted_path": "evidence/improved-landing/index.html"
+        },
+        {
+          "original_target": "evidence/centered-landing/index.html",
+          "omitted_path": "evidence/centered-landing/index.html"
+        }
+      ]
+    },
+    "DAMAGED_LANDING.md": {
+      "original_sha256": "5ddb6420fccaeb5f50e22f43e7d439b5dc9a56937d2709fb54dbd705c63d04ce",
+      "published_sha256": "8e4d3c410b5994397b232f8fd897bee7c58b67c3d957da8ec5193a53f8932ff2",
+      "rewrites": [
+        {
+          "original_target": "evidence/improved-landing/index.html",
+          "omitted_path": "evidence/improved-landing/index.html"
+        },
+        {
+          "original_target": "evidence/damaged-landing/index.html",
+          "omitted_path": "evidence/damaged-landing/index.html"
+        },
+        {
+          "original_target": "evidence/damaged-landing/bench/index.html",
+          "omitted_path": "evidence/damaged-landing/bench/index.html"
+        },
+        {
+          "original_target": "evidence/centered-landing/index.html",
+          "omitted_path": "evidence/centered-landing/index.html"
+        }
+      ]
+    },
+    "HANDOFF.md": {
+      "original_sha256": "d6a5ec375cbc4d311ff2307b56332d30a0e229d3e3271c630030f2d507a6dbd0",
+      "published_sha256": "814c288999fe1699e3d6217e61554c55399be317f148af77a3dcfc1bde125510",
+      "rewrites": [
+        {
+          "original_target": "evidence/improved-landing/index.html",
+          "omitted_path": "evidence/improved-landing/index.html"
+        },
+        {
+          "original_target": "evidence/centered-landing/index.html",
+          "omitted_path": "evidence/centered-landing/index.html"
+        }
+      ]
+    },
+    "IMPROVED_LANDING.md": {
+      "original_sha256": "711503678d401f64041c9233d0c3e33266cf12dfaa57f1750d6cbb21300c029b",
+      "published_sha256": "32c7964ac5d9c882e6d0fd9630d2ce7efd4dcbcf73d7ca1eebd647b16dc2e1f0",
+      "rewrites": [
+        {
+          "original_target": "evidence/improved-landing/index.html",
+          "omitted_path": "evidence/improved-landing/index.html"
+        },
+        {
+          "original_target": "evidence/improved-landing/settling-iterations/index.html",
+          "omitted_path": "evidence/improved-landing/settling-iterations/index.html"
+        },
+        {
+          "original_target": "evidence/improved-landing/iterations/index.html",
+          "omitted_path": "evidence/improved-landing/iterations/index.html"
+        }
+      ]
+    },
+    "LANDING.md": {
+      "original_sha256": "c52bfc117cbc4c043951b34362193cc6aa35666b3cb36808c5cea49ee2153e31",
+      "published_sha256": "b469624a0797e45061fbe2d7b74c2881a56c572233d6241c54eba049968acb6a",
+      "rewrites": [
+        {
+          "original_target": "evidence/landing/index.html",
+          "omitted_path": "evidence/landing/index.html"
+        },
+        {
+          "original_target": "evidence/landing/index.html",
+          "omitted_path": "evidence/landing/index.html"
+        }
+      ]
+    },
+    "README.md": {
+      "original_sha256": "7fabcac2ec6a56fc37cf6fc7a7783ed4f3c3d2d7b42e38abbc6f7f0615bbd895",
+      "published_sha256": "5507fc99a2d4ef87531599b3bfaf8ba488dbf1c40cd845f518282665dd1b64ad",
+      "rewrites": [
+        {
+          "original_target": "evidence/improved-landing/index.html",
+          "omitted_path": "evidence/improved-landing/index.html"
+        },
+        {
+          "original_target": "evidence/damaged-landing/index.html",
+          "omitted_path": "evidence/damaged-landing/index.html"
+        },
+        {
+          "original_target": "evidence/centered-landing/index.html",
+          "omitted_path": "evidence/centered-landing/index.html"
+        },
+        {
+          "original_target": "evidence/plots/01_hamowanie.png",
+          "omitted_path": "evidence/plots/01_hamowanie.png"
+        },
+        {
+          "original_target": "evidence/plots/02_utrata_danych.png",
+          "omitted_path": "evidence/plots/02_utrata_danych.png"
+        },
+        {
+          "original_target": "evidence/plots/03_zakrety.png",
+          "omitted_path": "evidence/plots/03_zakrety.png"
+        },
+        {
+          "original_target": "evidence/plots/index.html",
+          "omitted_path": "evidence/plots/index.html"
+        }
+      ]
+    },
+    "RTL_LANDING.md": {
+      "original_sha256": "17da1d9300ade9765a707baaf21d543ba552c4d1814b944248874c3d137eab9b",
+      "published_sha256": "ce80a9eff0b08fc209dff7869682e6b097d4380615647ddafe3c0a564fc89130",
+      "rewrites": [
+        {
+          "original_target": "evidence/rtl-landing/index.html",
+          "omitted_path": "evidence/rtl-landing/index.html"
+        }
+      ]
+    },
+    "VALIDATION.md": {
+      "original_sha256": "34d1b40653d29cbbd3d96500e95fcaafa34751a4cb49dbbb79dc23ca52b60ff0",
+      "published_sha256": "97e02c62394500f42ebc8138a38a85b3f5f3a30f5e13939cbf15eff98b089e30",
+      "rewrites": [
+        {
+          "original_target": "evidence/improved-landing/index.html",
+          "omitted_path": "evidence/improved-landing/index.html"
+        },
+        {
+          "original_target": "evidence/improved-landing/settling-iterations/index.html",
+          "omitted_path": "evidence/improved-landing/settling-iterations/index.html"
+        },
+        {
+          "original_target": "evidence/improved-landing/iterations/index.html",
+          "omitted_path": "evidence/improved-landing/iterations/index.html"
+        },
+        {
+          "original_target": "evidence/improved-landing/regressions/index.html",
+          "omitted_path": "evidence/improved-landing/regressions/index.html"
+        },
+        {
+          "original_target": "evidence/damaged-landing/index.html",
+          "omitted_path": "evidence/damaged-landing/index.html"
+        },
+        {
+          "original_target": "evidence/centered-landing/index.html",
+          "omitted_path": "evidence/centered-landing/index.html"
+        },
+        {
+          "original_target": "evidence/rtl-landing/index.html",
+          "omitted_path": "evidence/rtl-landing/index.html"
+        },
+        {
+          "original_target": "evidence/landing/index.html",
+          "omitted_path": "evidence/landing/index.html"
+        },
+        {
+          "original_target": "evidence/ar0234/drive-test.png",
+          "omitted_path": "evidence/ar0234/drive-test.png"
+        },
+        {
+          "original_target": "evidence/ar0234/vision-view.png",
+          "omitted_path": "evidence/ar0234/vision-view.png"
+        },
+        {
+          "original_target": "evidence/ar0234/trajectory.csv",
+          "omitted_path": "evidence/ar0234/trajectory.csv"
+        },
+        {
+          "original_target": "evidence/topdown/boundary-test.png",
+          "omitted_path": "evidence/topdown/boundary-test.png"
+        },
+        {
+          "original_target": "evidence/vision/tracking.csv",
+          "omitted_path": "evidence/vision/tracking.csv"
+        },
+        {
+          "original_target": "evidence/vision/camera-measurements.csv",
+          "omitted_path": "evidence/vision/camera-measurements.csv"
+        },
+        {
+          "original_target": "evidence/vision/validation.png",
+          "omitted_path": "evidence/vision/validation.png"
+        },
+        {
+          "original_target": "evidence/vision/vision-view.png",
+          "omitted_path": "evidence/vision/vision-view.png"
+        },
+        {
+          "original_target": "evidence/gazebo/random-fpv.csv",
+          "omitted_path": "evidence/gazebo/random-fpv.csv"
+        },
+        {
+          "original_target": "evidence/gazebo/random-fpv.png",
+          "omitted_path": "evidence/gazebo/random-fpv.png"
+        },
+        {
+          "original_target": "evidence/gazebo/slalom.csv",
+          "omitted_path": "evidence/gazebo/slalom.csv"
+        },
+        {
+          "original_target": "evidence/gazebo/slalom-view.png",
+          "omitted_path": "evidence/gazebo/slalom-view.png"
+        },
+        {
+          "original_target": "evidence/gazebo/maneuvers.csv",
+          "omitted_path": "evidence/gazebo/maneuvers.csv"
+        },
+        {
+          "original_target": "evidence/gazebo/live-view.png",
+          "omitted_path": "evidence/gazebo/live-view.png"
+        },
+        {
+          "original_target": "evidence/plots/01_hamowanie.png",
+          "omitted_path": "evidence/plots/01_hamowanie.png"
+        },
+        {
+          "original_target": "evidence/plots/02_utrata_danych.png",
+          "omitted_path": "evidence/plots/02_utrata_danych.png"
+        },
+        {
+          "original_target": "evidence/plots/03_zakrety.png",
+          "omitted_path": "evidence/plots/03_zakrety.png"
+        },
+        {
+          "original_target": "evidence/plots/index.html",
+          "omitted_path": "evidence/plots/index.html"
+        }
+      ]
+    },
+    "evidence/damage-recovery/README.md": {
+      "original_sha256": "60567a12af2c8db36784827a9c20ba5dc138d4c49d3f4dbc07822c61575c6fde",
+      "published_sha256": "ff1a784cd8ea59f539bbf6543ca6a8b0efc668053f57fe64815ce59542b97d15",
+      "rewrites": [
+        {
+          "original_target": "../damaged-landing/bench/index.html",
+          "omitted_path": "evidence/damaged-landing/bench/index.html"
+        },
+        {
+          "original_target": "frames.csv",
+          "omitted_path": "evidence/damage-recovery/frames.csv"
+        },
+        {
+          "original_target": "v1-frames.csv",
+          "omitted_path": "evidence/damage-recovery/v1-frames.csv"
+        }
+      ]
+    },
+    "evidence/damaged-landing/diagnostics/README.md": {
+      "original_sha256": "7895475d3ad7408938d75849b3a682729001f1c6a675171f0908a741ff24c93e",
+      "published_sha256": "afc8ecc8805a919a22c578302958201260c175f4b2105d26b3df747508d9fa84",
+      "rewrites": [
+        {
+          "original_target": "clean-and-moving/clean_before_loss.png",
+          "omitted_path": "evidence/damaged-landing/diagnostics/clean-and-moving/clean_before_loss.png"
+        },
+        {
+          "original_target": "clean-and-moving/clean_lost.png",
+          "omitted_path": "evidence/damaged-landing/diagnostics/clean-and-moving/clean_lost.png"
+        },
+        {
+          "original_target": "worn-stationary/before_terminal_loss.png",
+          "omitted_path": "evidence/damaged-landing/diagnostics/worn-stationary/before_terminal_loss.png"
+        },
+        {
+          "original_target": "worn-stationary/first_clipped_recorded_frame.png",
+          "omitted_path": "evidence/damaged-landing/diagnostics/worn-stationary/first_clipped_recorded_frame.png"
+        },
+        {
+          "original_target": "clean-and-moving/moving_worn_before_loss.png",
+          "omitted_path": "evidence/damaged-landing/diagnostics/clean-and-moving/moving_worn_before_loss.png"
+        },
+        {
+          "original_target": "clean-and-moving/moving_worn_lost.png",
+          "omitted_path": "evidence/damaged-landing/diagnostics/clean-and-moving/moving_worn_lost.png"
+        },
+        {
+          "original_target": "cut-and-severe/cut-near-last-used-exposure.png",
+          "omitted_path": "evidence/damaged-landing/diagnostics/cut-and-severe/cut-near-last-used-exposure.png"
+        },
+        {
+          "original_target": "cut-and-severe/cut-loss-before-brake.png",
+          "omitted_path": "evidence/damaged-landing/diagnostics/cut-and-severe/cut-loss-before-brake.png"
+        },
+        {
+          "original_target": "cut-and-severe/severe-mid-descent.png",
+          "omitted_path": "evidence/damaged-landing/diagnostics/cut-and-severe/severe-mid-descent.png"
+        }
+      ]
+    },
+    "evidence/diagnostics/README.md": {
+      "original_sha256": "087f0f61c31c0ed294853d475f8a0594a9f88ab60bea3abe290d039a25a22ddb",
+      "published_sha256": "5e1041738734ae200c9233173f5079e95f59e87034d5e8c6454bf189edb8a3ff",
+      "rewrites": [
+        {
+          "original_target": "moving-contact/moving-contact-diagnosis.png",
+          "omitted_path": "evidence/diagnostics/moving-contact/moving-contact-diagnosis.png"
+        }
+      ]
+    },
+    "evidence/diagnostics/interrupted-moving/README.md": {
+      "original_sha256": "74d9a1ced0867c69ded57543501ffd195e55fb756e96ef2176270141e0d5e537",
+      "published_sha256": "603ed071cfcdc73970c307d0f671115bc079406794cd2ce74acdd393c04c116f",
+      "rewrites": [
+        {
+          "original_target": "journal-excerpt.jsonl",
+          "omitted_path": "evidence/diagnostics/interrupted-moving/journal-excerpt.jsonl"
+        }
+      ]
+    },
+    "evidence/rtl-landing/regressions/README.md": {
+      "original_sha256": "803c72bba4a25f60d3fd4728d468e00154011d2ce7f6b9a14471565189ebc97a",
+      "published_sha256": "c4a53aeeb22ab2fae0398c7ff3dfed59b0c399b9c6ec4d0f39e717b566d24d7f",
+      "rewrites": [
+        {
+          "original_target": "index.html",
+          "omitted_path": "evidence/rtl-landing/regressions/index.html"
+        }
+      ]
+    },
+    "simulation/gazebo/README.md": {
+      "original_sha256": "05d6ffc45fe1428803b5a473a3cf726fe55f0a1cc6f1ba75e419f7e8bcf60402",
+      "published_sha256": "59e11285a282ea1251e34fb7f278698f3d3166e5c69abead6fd93827108e4eea",
+      "rewrites": [
+        {
+          "original_target": "../../evidence/damaged-landing/index.html",
+          "omitted_path": "evidence/damaged-landing/index.html"
+        },
+        {
+          "original_target": "../../evidence/centered-landing/index.html",
+          "omitted_path": "evidence/centered-landing/index.html"
+        }
+      ]
+    }
+  },
+  "physical_jetson_tested": false,
+  "physical_ar0234_capture_implemented": false,
+  "source_scope": "Original module source, configurations, tests, simulation assets; light historical reports and source snapshots",
+  "complete_archive_verification_requires_omitted_evidence": true
+}

@@ -1,0 +1,89 @@
+{
+  "scenario": "gazebo_random",
+  "seed": 17,
+  "speed_mps": 6.0,
+  "follow_distance_m": 10,
+  "view": "fpv",
+  "binary_sha256": "011627d41dd95640c3aca02d45283474be48721c8b1bb7a4b234d38b69063482",
+  "source_sha256": {
+    "gepard_follow/__init__.py": "10dfd33fb21bb062dafffadd9c6f469cb72a293f480cbc5c6d070e43161ddc1f",
+    "gepard_follow/app.py": "d1cc14ec544b865fff829d227660c86b26ca4becf334e95e2de19f60075b38d0",
+    "gepard_follow/config.py": "c633b4b993b4eec5beaaa7b1a1be2250ca8c291c3f43d19c2fd325abad69670b",
+    "gepard_follow/mavlink_link.py": "d3fe91b0a4df7a70e97c1a7629dff4f72466f51f73ea3e19b40ae014da6dcfba",
+    "gepard_follow/safety.py": "84f8171a1708186531f58bc2c99887af669e54675b352d0422b7122d3adf2f44",
+    "gepard_follow/target.py": "88f8900c580774c5c9bd7c4a1caf4e8852575ab3b17869b386bfc49ebe7cd506",
+    "gepard_follow/udp_source.py": "493b52781d38498f31c2cc3be5a461a9402b7b5ff4703df4f523348a4cfdf834"
+  },
+  "demo_source_sha256": {
+    "tools/gazebo_camera.py": "e9ac156a79825ef75e7fd7430a9ac7d94e164f0494e0115c867a68204cc903b4",
+    "tools/gazebo_fpv.py": "4f3d8d535cb3e903a46aa2d7c2c602f4abe69ddedaa22f0a1f7ab2d852d51c71",
+    "tools/gazebo_path.py": "3d37f5af0ff2d22a06973faa68895eab6a4d9b6cc40ccd9c05962a209fe89932",
+    "tools/gazebo_transport.py": "6b38f8021695868ce0e351730e1886064589a51413e60cc7dfa22d2ef31bf5b9",
+    "tools/gazebo_unpredictable.py": "b6ded76c06ff66b06cb5752e52f2981a67417607dfbcd6bf412503b58f81d355",
+    "tools/gazebo_world.py": "a1981f10f90fd9c8b7b3305d934c7521ddcf0d949423b1169e5dcd4acc9ea0a2"
+  },
+  "harness_sha256": "761fdfd5c6d9e93fa4cbcaf04834a714171ad9d7858d11aff417126b8c6114a7",
+  "world_sha256": "c57ca9daea2c7172c2823dbda6da78f931dbd6edb5f271c242526d11385412ab",
+  "session": "20261015_114053_gazebo_061662",
+  "kind": "bounded observation of running GUI demo",
+  "duration_sim_s": 90.0,
+  "all_follow": true,
+  "min_altitude_m": 7.8,
+  "max_altitude_m": 7.82,
+  "min_physics_altitude_m": 7.996293072988022,
+  "max_error_m": 2.388724628879691,
+  "final_error_m": 1.6780760607668679,
+  "max_drone_speed_mps": 5.580797434059043,
+  "max_target_speed_mps": 5.622052714876541,
+  "max_target_age_s": 0.05677366,
+  "max_physics_age_s": 0.08611969400000419,
+  "phase_metrics": {
+    "ROZPEDZANIE": {
+      "max_error_m": 2.253325413957928,
+      "min_drone_speed_mps": 0.0
+    },
+    "MANEWRY": {
+      "max_error_m": 2.388724628879691,
+      "min_drone_speed_mps": 3.715979009628553
+    },
+    "HAMOWANIE": {
+      "max_error_m": 1.4463038813457822,
+      "min_drone_speed_mps": 0.0316227766016838
+    },
+    "POSTOJ": {
+      "max_error_m": 0.16757160521964556,
+      "min_drone_speed_mps": 0.0
+    },
+    "WOLNA_JAZDA": {
+      "max_error_m": 0.5130325499321495,
+      "min_drone_speed_mps": 2.0042205467462906
+    }
+  },
+  "camera": {
+    "source": "Gazebo physical drone camera sensor",
+    "topic": "/gepard/drone_camera/image",
+    "width": 960,
+    "height": 540,
+    "frames": 61,
+    "wall_fps": 20.011683107432265,
+    "simulation_fps": 20.0,
+    "last_sim_time_s": 53.9,
+    "image": "random-fpv.png"
+  },
+  "scope": "Gazebo physics and RGB sensor; synthetic car ground truth; no YOLO or hardware.",
+  "criteria": {
+    "max_error_m": 4,
+    "altitude_range_m": [
+      6,
+      10
+    ],
+    "max_data_age_s": 0.3
+  },
+  "passed": true,
+  "evidence_sha256": {
+    "random-fpv.csv": "f31618c5da197e86de7f77532f60436e28363b23827538ee6c246eddd3dfe2fe",
+    "random-fpv.png": "b29a5070a3b23b7e0f54a0ab54fc7b2c076f916bbc68dd1f35fd2f2a45853bb5",
+    "random-scene.png": "353fb6a9edf588b2725b91c561aa4110959cc98096e4bd65e82981c5bb014bbe",
+    "random-unit-tests.txt": "58783b4df0fe1d5a220789c7f3cde34728123d55b5719058ec7364a56b72a398"
+  }
+}

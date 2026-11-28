@@ -1,0 +1,95 @@
+{
+  "session": "20261023_114054_centered_visible_8652c6",
+  "source_session": "/mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261023_114054_centered_visible_8652c6",
+  "scenario": "visible",
+  "title": "Widoczny kod: centrowanie i lądowanie",
+  "status": "FAIL",
+  "report_passed": false,
+  "checks": {},
+  "failed_checks": [],
+  "error": "bridge exited: 1; see session logs",
+  "directory": "visible/20261023_114054_centered_visible_8652c6",
+  "source_rows": 0,
+  "plot_rows": 0,
+  "plot_downsampled": false,
+  "plots": {
+    "flight": null,
+    "control": null
+  },
+  "animation": {
+    "created": false,
+    "reason": "Brak AVI lub CSV z czasami obrazu."
+  },
+  "control_clock_alignment": {
+    "reason": "Brak trajektorii."
+  },
+  "terminal_clock_evidence": {
+    "fc_commit_clock_present": false,
+    "commit_start_fc_boot_ms": [],
+    "maximum_logged_commit_visual_age_s": null,
+    "note": "Recorded controller FC-clock fields only; host watchdog and image freshness remain separate. See raw journal."
+  },
+  "source_sha256": {
+    "gepard_landing/bridge.py": "9af0451855a3b08b275c7f8a049b6ffb793b96cfa795706a81ed20ef56d52906",
+    "gepard_landing/rtl_policy.py": "dec9f426ee1d9f89d0fd55bdd7dc66cdb82e4b2f92654e067f80bcc373e08a88",
+    "gepard_landing/terminal.py": "4afe85e97d5cda80379e8cf82f7cb5285d2a238a302212edc5faf9040896780c",
+    "gepard_landing/vision.py": "e304ad65e828a6b4b31ef6ed46f04b7df6ff48baf9df5a10ae8edc4bbe2227a5",
+    "gepard_landing/__init__.py": "a4bc793a21e7f30aeec8fdef5030c5b4c1b6542f183d6a2409d89ca5bd611fea",
+    "tools/run_centered_landing.py": "c219dd502368f4e5bfa177bd9f96066de1f0aaff67e61287ab179f9ca732867e",
+    "tools/gazebo_landing.py": "6ea2c8ef463e6b1eca2df158af57b6a1b0173edcba25c26ca2c76d37f8cbf891",
+    "tools/run_landing_vision.py": "c23eff6dd4bb87ae98b22376a8fe607b2becd604572180500976574c9715e608",
+    "tools/centered_landing_metrics.py": "0f51ebb8beff79d89bfdf663a596c9fe3f5b582b7e1de6d70bb285ad175573c3",
+    "tools/landing_metrics.py": "f6f89c5a997d0bbc3767a743048c890888bc39ec96c25bc9eb1f95af96517456",
+    "tools/rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6",
+    "gepard_follow/mavlink_link.py": "8483b1ebfde8efdfc4ccb0f4b4522a2bf4058fa5249648e6e592b0b37d564678",
+    "tools/gazebo_fpv.py": "5f57a72e9d0cac2b31d395a722efe5a797f1c3f83295b3d47d4a09f5b2d38bbe",
+    "config/centered-landing-vision.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b"
+  },
+  "copied_files_sha256": {
+    "result.json": "53c079e950358ff5509962b07448619717b5b27708dd69aa3ce153450c248d2e",
+    "session.json": "803ce757935b59e2e92709551a14e63abcf2ae1060445304ba341d57dc4294c9",
+    "landing.toml": "b3dedf9f5c11b12d93847f11a520ba5d8bba046d65303d7f84e15577546e1c1c",
+    "vision-config.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+    "sitl-only.parm": "17768c21c5e49f8fd573c770b1889a9bd07ff13502c12cbe0d144af8da97a66a",
+    "landing-trajectory.csv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "landing.sdf": "a97ec29bdb96d86a38b9f9726db491a5a0058bdda223b6dd1b8e55e40687f9a8",
+    "bridge.log": "8373f8a6e09c99300ffa2a5ba631cdb7ea120b47af4bca968f7ff5c50e81deb2",
+    "vision.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sitl.log": "7053aa72d4520ffe567dce3637c402b2ee8a8f28439daecad41ee9c08c52a1de"
+  },
+  "exporter_sha256": {
+    "plot_centered_landing.py": "810736a25aa2529cd9e7109bec568973c5bc20249cdf024002a1d676ac57a94d",
+    "plot_landing.py": "170fa238caa74d1add86a065523d3cc00d7f68dc9f7a022ff8fd1a7b3986eac0",
+    "rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6"
+  },
+  "generated_files_sha256": {},
+  "metrics": {
+    "platform_speed_mps": 0.0,
+    "duration_s": null,
+    "first_camera_detection_time_s": null,
+    "first_acquired_time_s": null,
+    "first_land_confirmed_time_s": null,
+    "first_guided_confirmed_time_s": null,
+    "minimum_alignment_dwell_observed_s": null,
+    "commit_camera_height_m": null,
+    "touchdown_time_s": null,
+    "touchdown_error_m": null,
+    "touchdown_relative_horizontal_mps": null,
+    "touchdown_relative_vertical_mps": null,
+    "last_used_image_to_touchdown_s": null,
+    "final_error_m": null,
+    "final_height_over_deck_m": null,
+    "final_contact_age_s": null,
+    "mean_gps_bias_north_m": null,
+    "mean_fc_bias_north_m": null,
+    "measured_pad_east_mps": null,
+    "hold_confirmed_time_s": null,
+    "hold_min_gear_clearance_m": null,
+    "hold_height_span_m": null,
+    "hold_horizontal_speed_mps": null,
+    "hold_vertical_speed_mps": null,
+    "descent_before_first_seen_m": null,
+    "marker_reappeared_time_s": null,
+    "mode_sequence": null
+  }
+}

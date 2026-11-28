@@ -1,0 +1,35 @@
+# SIM_VISION: images plus the drone's own timestamped pose. No target truth input.
+[camera]
+width = 1920
+height = 1440
+horizontal_fov_rad = 1.2
+# Fixed camera aimed almost down: 30 m AGL, target about 6 m ahead.
+pitch_down_rad = 1.36392072330089
+offset_frd_m = [0.2, 0.0, 0.15]
+max_frame_age_s = 0.25
+max_pose_gap_s = 0.15
+
+[image_effects]
+# Synthetic mild sensor degradation, applied before marker detection.
+enabled = true
+noise_stddev = 3.0
+blur_sigma_px = 0.35
+haze_strength = 0.10
+seed = 17
+
+[marker]
+dictionary = "DICT_5X5_1000"
+id = 0
+board_size_m = 0.8
+code_size_m = 0.64
+surface_height_m = 1.412
+
+[estimator]
+max_speed_mps = 10.0
+max_acceleration_mps2 = 4.0
+# Initial direction is measured from the decoded marker's ordered corners.
+
+[origin]
+latitude_deg = 50.0
+longitude_deg = 19.0
+ground_altitude_msl_m = 200.0

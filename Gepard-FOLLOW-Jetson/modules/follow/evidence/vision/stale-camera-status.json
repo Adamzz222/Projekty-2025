@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "frames": 514,
+    "observed": 0,
+    "published": 0
+  },
+  "sim_time_s": 59.65,
+  "capture_mono_ns": 323472561919,
+  "frame_age_s": 0.41446649,
+  "status": "STALE_FRAME",
+  "marker_id": "",
+  "u": "",
+  "v": "",
+  "edge_px": "",
+  "measured_n": "",
+  "measured_e": "",
+  "estimated_n": "",
+  "estimated_e": "",
+  "vn": "",
+  "ve": "",
+  "an": "",
+  "ae": "",
+  "heading": "",
+  "processing_ms": 1.0681640000029802,
+  "published": false
+}

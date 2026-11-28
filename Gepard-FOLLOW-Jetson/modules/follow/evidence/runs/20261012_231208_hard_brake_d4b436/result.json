@@ -1,0 +1,70 @@
+{
+  "scenario": "hard_brake",
+  "speed_mps": 10.0,
+  "binary_sha256": "011627d41dd95640c3aca02d45283474be48721c8b1bb7a4b234d38b69063482",
+  "passed": false,
+  "source_sha256": {
+    "gepard_follow/__init__.py": "10dfd33fb21bb062dafffadd9c6f469cb72a293f480cbc5c6d070e43161ddc1f",
+    "gepard_follow/app.py": "367a6afb49522bf5ad0cf32c37cb003d684e5b2fd103585db2ae94164cf52aa5",
+    "gepard_follow/config.py": "dd2c923e76ca30a3aa0bb6552370769b463c95668f0616699ffda1027000554f",
+    "gepard_follow/mavlink_link.py": "2ea2bc16da5b38e17b4527b2286411998444f83ce494df0107e935f2354fc80e",
+    "gepard_follow/safety.py": "d4bdaa8c3d726e685b453b64217b5388c07c5e8fa36124b7c8b088bea7f6218a",
+    "gepard_follow/target.py": "1ed177978c84b1aa24d2b0b5aa7f5e6eda2f1d5aae84981265238c904484d7f7",
+    "gepard_follow/udp_source.py": "493b52781d38498f31c2cc3be5a461a9402b7b5ff4703df4f523348a4cfdf834"
+  },
+  "harness_sha256": "a34e8a000b353adabcc66e24e8dc91a16e1545dc2329b45b4b4d0688e4463c84",
+  "command_acks": [
+    [
+      512,
+      0
+    ],
+    [
+      400,
+      0
+    ],
+    [
+      22,
+      0
+    ]
+  ],
+  "firmware": "4.7.1",
+  "fc_messages": [
+    "Barometer 1 calibration complete",
+    "Barometer 2 calibration complete",
+    "ArduPilot Ready",
+    "AHRS: DCM active",
+    "EKF3 IMU0 initialised",
+    "EKF3 IMU1 initialised",
+    "AHRS: EKF3 active",
+    "EKF3 IMU0 tilt alignment complete",
+    "EKF3 IMU1 tilt alignment complete",
+    "EKF3 IMU0 MAG0 initial yaw alignment complete",
+    "EKF3 IMU1 MAG0 initial yaw alignment complete",
+    "GPS 1: probing for u-blox at 230400 baud",
+    "GPS 1: detected u-blox",
+    "EKF3 IMU0 origin set",
+    "Field Elevation Set: 200m",
+    "EKF3 IMU1 origin set",
+    "EKF3 IMU0 is using GPS",
+    "EKF3 IMU1 is using GPS",
+    "Arming motors",
+    "EKF3 IMU0 MAG0 in-flight yaw alignment complete",
+    "EKF3 IMU1 MAG0 in-flight yaw alignment complete"
+  ],
+  "startup_ekf_flags": 831,
+  "final_mode": 23,
+  "max_position_age_s": 0.10212426900000082,
+  "max_heartbeat_age_s": 0.9936799830000211,
+  "min_altitude_m": 7.971,
+  "final_altitude_m": 8.012425,
+  "final_error_m": 0.011280829446897516,
+  "final_speed_mps": 0.02612102392515541,
+  "max_ahead_of_target_m": 5.615293413507885,
+  "speed_before_event_mps": 10.182402559060025,
+  "error_before_event_m": 0.6717037699689263,
+  "max_event_error_m": 7.615861522005029,
+  "brake_response_s": 0.7044499319999886,
+  "run_id": "20261012_231208_hard_brake_d4b436",
+  "role": "historical_negative_control",
+  "csv_sha256": "8646b294ef36566ac280d119936b810e1b8fdeda6e50e4843593fd777330f8ba"
+}

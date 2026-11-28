@@ -1,0 +1,27 @@
+{
+  "passed": false,
+  "scenario": "moving",
+  "platform_speed_mps": 1.0,
+  "gps_bias_north_m": 7.0,
+  "height_m": 30,
+  "touchdown_tolerance_m": 0.2,
+  "source": "RGB ArUco PnP -> camera-relative BODY_FRD -> native ArduPilot precision LAND",
+  "physics": "Gazebo Harmonic; dynamic velocity-controlled collision deck, contact sensor",
+  "vision_fault": {
+    "drop_at_s": 8.0,
+    "drop_duration_s": 100.0
+  },
+  "expect_hold": true,
+  "result_dir": "/mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261018_234730_landing_4528cd",
+  "binary_sha256": "011627d41dd95640c3aca02d45283474be48721c8b1bb7a4b234d38b69063482",
+  "source_sha256": {
+    "gepard_landing/bridge.py": "00fdfb592409eb37dd9cd707ecdb518fb40619908f205b72e5fcb237fa8be8db",
+    "gepard_landing/vision.py": "4082003b951056fe5917217f6a840d3c8c9b7dc8db66b07e0789d2978fbaf180",
+    "gepard_landing/__init__.py": "a4bc793a21e7f30aeec8fdef5030c5b4c1b6542f183d6a2409d89ca5bd611fea",
+    "tools/run_landing.py": "5087b878f0c77b0eb59e55de477051dc9dbad6822f43b2fbf5adc7b8a3ebe828",
+    "tools/gazebo_landing.py": "85b1b3bd5fd99b4148630ba52bc14f0640f89d3c37dee36b64c5fb4e176c120d",
+    "tools/run_landing_vision.py": "21bb87b9b7bac63be6942b8edb1bf3ae99783e92ec423c6fb6f5229418fe7028",
+    "tools/landing_metrics.py": "f6f89c5a997d0bbc3767a743048c890888bc39ec96c25bc9eb1f95af96517456",
+    "config/vision-sim.toml": "3b89ad2c3bd5075750a0023eb57919323bde316031ff8ac20d39b4d92b1faad7"
+  }
+}

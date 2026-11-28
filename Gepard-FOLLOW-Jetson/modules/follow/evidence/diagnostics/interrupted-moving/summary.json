@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "diagnosed_date": "2026-11-03",
+  "session": "20261031_064227_centered_visible_c8b878",
+  "status": "INCOMPLETE_NOT_PASSED",
+  "completed_result_present": false,
+  "not_a_re_evaluation": true,
+  "cause_of_process_interruption": "Unknown; absence of a final report and truncated stream do not establish its cause.",
+  "brake_trigger": {
+    "journal_line": 2480,
+    "monotonic_ns": 542741941865,
+    "reason": "terminal attitude, velocity or landed-state telemetry stale; requesting latched BRAKE",
+    "fc_mode_at_request": 4,
+    "image_age_s": 0.309422954,
+    "landed_state_age_s": 0.359981704,
+    "last_recorded_fc_attitude_boot_ms": 190711,
+    "last_measured_camera_down_m": 1.002282253195609,
+    "last_measured_relative_ned_m": [
+      0.012084600104150345,
+      0.025485210333865846,
+      1.152282177311487
+    ],
+    "last_measured_image_margin_norm": 0.222132568359375,
+    "velocity_command_ned_mps": null,
+    "telemetry_detail_limit": "Journal omits attitude_ns and position_ns; exact stale source cannot be disambiguated."
+  },
+  "last_recorded_state": {
+    "monotonic_ns": 547458622465,
+    "policy": "HOLD",
+    "fc_mode": 17,
+    "armed": true,
+    "landed_state": 2,
+    "seconds_after_brake_request": 4.7166806,
+    "physical_record_t_s": "107.24"
+  },
+  "commit_seen_in_available_journal": false,
+  "journal_entries_available": 2503,
+  "excerpt": {
+    "file": "journal-excerpt.jsonl",
+    "original_line_start": 2474,
+    "original_line_end": 2484,
+    "sha256": "2c20f9f82dc1ea59e3cb192c29d76aab65884087ce69abff47076ea9f49b9845"
+  },
+  "original_files": {
+    "test-results/20261031_064227_centered_visible_c8b878/logs/landing_1793425436217264910.jsonl": {
+      "sha256": "d2e30687dce3b59c375475a2fdc397158b7174c4b81a370cbd19d25b85f9e2eb",
+      "bytes": 6208986
+    },
+    "test-results/20261031_064227_centered_visible_c8b878/session.json": {
+      "sha256": "e44c230c68161e4cc080b6c79b18ee6f13f2428f6dc93de7630ffaae8816db05",
+      "bytes": 2444
+    },
+    "test-results/20261031_064227_centered_visible_c8b878/landing-vision.csv": {
+      "sha256": "37b94ce7d1719b7e9a9a9157189d8077c19fd39e5b1da52dcc1a473bd0aac631",
+      "bytes": 668143
+    },
+    "test-results/20261031_064227_centered_visible_c8b878/landing-trajectory.csv": {
+      "sha256": "6e4e2a0b3e239e8473eb3c008ce2831ee8875c4ff96ecea6c190c7ad92b9c451",
+      "bytes": 898275
+    },
+    "test-results/20261031_064227_centered_visible_c8b878/bridge.log": {
+      "sha256": "f7b0edfd2b68e8f502508c04ca6a703b087de5d0d4d0ef719f2b0951fb84f14a",
+      "bytes": 733
+    },
+    "test-results/validated-worn-moving.log": {
+      "sha256": "ed5581b47e4672afc7ae2e2fb5261f6c7f8ca285d18b6646f49350965036282c",
+      "bytes": 2420
+    }
+  }
+}

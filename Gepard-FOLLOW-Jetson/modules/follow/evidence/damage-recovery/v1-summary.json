@@ -1,0 +1,451 @@
+{
+  "kind": "experimental_same_frame_recovery_NOT_PRODUCTION",
+  "seed": 17,
+  "positives": 192,
+  "baseline_detected": 110,
+  "experimental_detected": 139,
+  "baseline_regressions": 0,
+  "negatives": 80,
+  "baseline_false_positive": [],
+  "experimental_false_positive": [],
+  "latency_note": "Offline wall-clock timings on this host only; competing SITL load is uncontrolled.",
+  "baseline_median_ms": 12.893169499999857,
+  "experimental_median_ms": 30.663690499999063,
+  "baseline_p95_ms": 21.27794310000084,
+  "experimental_p95_ms": 41.89131344999879,
+  "groups": [
+    {
+      "profile": "clean",
+      "height_m": 30.0,
+      "total": 8,
+      "baseline": 8,
+      "experimental": 8,
+      "baseline_reasons": {
+        "OBSERVED": 8
+      },
+      "experimental_reasons": {
+        "OBSERVED": 8
+      },
+      "baseline_xy_p95_m": 0.04638809258111496,
+      "baseline_abs_depth_p95_m": 0.4150887357627754,
+      "experimental_xy_p95_m": 0.04638809258111496,
+      "experimental_abs_depth_p95_m": 0.4150887357627754
+    },
+    {
+      "profile": "clean",
+      "height_m": 20.0,
+      "total": 8,
+      "baseline": 8,
+      "experimental": 8,
+      "baseline_reasons": {
+        "OBSERVED": 8
+      },
+      "experimental_reasons": {
+        "OBSERVED": 8
+      },
+      "baseline_xy_p95_m": 0.023703827440017856,
+      "baseline_abs_depth_p95_m": 0.3244239449014518,
+      "experimental_xy_p95_m": 0.023703827440017856,
+      "experimental_abs_depth_p95_m": 0.3244239449014518
+    },
+    {
+      "profile": "clean",
+      "height_m": 10.0,
+      "total": 8,
+      "baseline": 8,
+      "experimental": 8,
+      "baseline_reasons": {
+        "OBSERVED": 8
+      },
+      "experimental_reasons": {
+        "OBSERVED": 8
+      },
+      "baseline_xy_p95_m": 0.003313830642587609,
+      "baseline_abs_depth_p95_m": 0.05273598999091247,
+      "experimental_xy_p95_m": 0.003313830642587609,
+      "experimental_abs_depth_p95_m": 0.05273598999091247
+    },
+    {
+      "profile": "clean",
+      "height_m": 5.0,
+      "total": 8,
+      "baseline": 8,
+      "experimental": 8,
+      "baseline_reasons": {
+        "OBSERVED": 8
+      },
+      "experimental_reasons": {
+        "OBSERVED": 8
+      },
+      "baseline_xy_p95_m": 0.001104608459014211,
+      "baseline_abs_depth_p95_m": 0.010669307857681387,
+      "experimental_xy_p95_m": 0.001104608459014211,
+      "experimental_abs_depth_p95_m": 0.010669307857681387
+    },
+    {
+      "profile": "clean",
+      "height_m": 2.0,
+      "total": 8,
+      "baseline": 8,
+      "experimental": 8,
+      "baseline_reasons": {
+        "OBSERVED": 8
+      },
+      "experimental_reasons": {
+        "OBSERVED": 8
+      },
+      "baseline_xy_p95_m": 0.00024146511581434098,
+      "baseline_abs_depth_p95_m": 0.001490274437997785,
+      "experimental_xy_p95_m": 0.00024146511581434098,
+      "experimental_abs_depth_p95_m": 0.001490274437997785
+    },
+    {
+      "profile": "clean",
+      "height_m": 1.0,
+      "total": 8,
+      "baseline": 8,
+      "experimental": 8,
+      "baseline_reasons": {
+        "OBSERVED": 8
+      },
+      "experimental_reasons": {
+        "OBSERVED": 8
+      },
+      "baseline_xy_p95_m": 7.863841297696572e-05,
+      "baseline_abs_depth_p95_m": 0.0004497195413435129,
+      "experimental_xy_p95_m": 7.863841297696572e-05,
+      "experimental_abs_depth_p95_m": 0.0004497195413435129
+    },
+    {
+      "profile": "worn",
+      "height_m": 30.0,
+      "total": 8,
+      "baseline": 8,
+      "experimental": 8,
+      "baseline_reasons": {
+        "OBSERVED": 8
+      },
+      "experimental_reasons": {
+        "OBSERVED": 8
+      },
+      "baseline_xy_p95_m": 0.04761197515869353,
+      "baseline_abs_depth_p95_m": 0.6315685517854871,
+      "experimental_xy_p95_m": 0.04761197515869353,
+      "experimental_abs_depth_p95_m": 0.6315685517854871
+    },
+    {
+      "profile": "worn",
+      "height_m": 20.0,
+      "total": 8,
+      "baseline": 8,
+      "experimental": 8,
+      "baseline_reasons": {
+        "OBSERVED": 8
+      },
+      "experimental_reasons": {
+        "OBSERVED": 8
+      },
+      "baseline_xy_p95_m": 0.023704917615681647,
+      "baseline_abs_depth_p95_m": 0.32442508598968317,
+      "experimental_xy_p95_m": 0.023704917615681647,
+      "experimental_abs_depth_p95_m": 0.32442508598968317
+    },
+    {
+      "profile": "worn",
+      "height_m": 10.0,
+      "total": 8,
+      "baseline": 8,
+      "experimental": 8,
+      "baseline_reasons": {
+        "OBSERVED": 8
+      },
+      "experimental_reasons": {
+        "OBSERVED": 8
+      },
+      "baseline_xy_p95_m": 0.003313830642587609,
+      "baseline_abs_depth_p95_m": 0.05273598999091247,
+      "experimental_xy_p95_m": 0.003313830642587609,
+      "experimental_abs_depth_p95_m": 0.05273598999091247
+    },
+    {
+      "profile": "worn",
+      "height_m": 5.0,
+      "total": 8,
+      "baseline": 8,
+      "experimental": 8,
+      "baseline_reasons": {
+        "OBSERVED": 8
+      },
+      "experimental_reasons": {
+        "OBSERVED": 8
+      },
+      "baseline_xy_p95_m": 0.001104608459014211,
+      "baseline_abs_depth_p95_m": 0.010669307857681387,
+      "experimental_xy_p95_m": 0.001104608459014211,
+      "experimental_abs_depth_p95_m": 0.010669307857681387
+    },
+    {
+      "profile": "worn",
+      "height_m": 2.0,
+      "total": 8,
+      "baseline": 8,
+      "experimental": 8,
+      "baseline_reasons": {
+        "OBSERVED": 8
+      },
+      "experimental_reasons": {
+        "OBSERVED": 8
+      },
+      "baseline_xy_p95_m": 0.00024146511581434098,
+      "baseline_abs_depth_p95_m": 0.001490274437997785,
+      "experimental_xy_p95_m": 0.00024146511581434098,
+      "experimental_abs_depth_p95_m": 0.001490274437997785
+    },
+    {
+      "profile": "worn",
+      "height_m": 1.0,
+      "total": 8,
+      "baseline": 8,
+      "experimental": 8,
+      "baseline_reasons": {
+        "OBSERVED": 8
+      },
+      "experimental_reasons": {
+        "OBSERVED": 8
+      },
+      "baseline_xy_p95_m": 7.863841297696572e-05,
+      "baseline_abs_depth_p95_m": 0.0004497195413435129,
+      "experimental_xy_p95_m": 7.863841297696572e-05,
+      "experimental_abs_depth_p95_m": 0.0004497195413435129
+    },
+    {
+      "profile": "cut",
+      "height_m": 30.0,
+      "total": 8,
+      "baseline": 8,
+      "experimental": 8,
+      "baseline_reasons": {
+        "OBSERVED": 8
+      },
+      "experimental_reasons": {
+        "OBSERVED": 8
+      },
+      "baseline_xy_p95_m": 0.04743308760790117,
+      "baseline_abs_depth_p95_m": 0.6309765260807025,
+      "experimental_xy_p95_m": 0.04743308760790117,
+      "experimental_abs_depth_p95_m": 0.6309765260807025
+    },
+    {
+      "profile": "cut",
+      "height_m": 20.0,
+      "total": 8,
+      "baseline": 6,
+      "experimental": 6,
+      "baseline_reasons": {
+        "OBSERVED": 6,
+        "MARKER_LOST": 2
+      },
+      "experimental_reasons": {
+        "OBSERVED": 6,
+        "MARKER_LOST": 2
+      },
+      "baseline_xy_p95_m": 0.02414425284118351,
+      "baseline_abs_depth_p95_m": 0.33582128240901543,
+      "experimental_xy_p95_m": 0.02414425284118351,
+      "experimental_abs_depth_p95_m": 0.33582128240901543
+    },
+    {
+      "profile": "cut",
+      "height_m": 10.0,
+      "total": 8,
+      "baseline": 0,
+      "experimental": 6,
+      "baseline_reasons": {
+        "MARKER_LOST": 8
+      },
+      "experimental_reasons": {
+        "OBSERVED": 6,
+        "MARKER_LOST": 2
+      },
+      "baseline_xy_p95_m": null,
+      "baseline_abs_depth_p95_m": null,
+      "experimental_xy_p95_m": 0.0033464822156756644,
+      "experimental_abs_depth_p95_m": 0.05751891282764454
+    },
+    {
+      "profile": "cut",
+      "height_m": 5.0,
+      "total": 8,
+      "baseline": 0,
+      "experimental": 8,
+      "baseline_reasons": {
+        "MARKER_LOST": 8
+      },
+      "experimental_reasons": {
+        "OBSERVED": 8
+      },
+      "baseline_xy_p95_m": null,
+      "baseline_abs_depth_p95_m": null,
+      "experimental_xy_p95_m": 0.027976382418239028,
+      "experimental_abs_depth_p95_m": 0.43997726928857683
+    },
+    {
+      "profile": "cut",
+      "height_m": 2.0,
+      "total": 8,
+      "baseline": 0,
+      "experimental": 7,
+      "baseline_reasons": {
+        "MARKER_LOST": 8
+      },
+      "experimental_reasons": {
+        "OBSERVED": 7,
+        "MARKER_LOST": 1
+      },
+      "baseline_xy_p95_m": null,
+      "baseline_abs_depth_p95_m": null,
+      "experimental_xy_p95_m": 0.008612847442820126,
+      "experimental_abs_depth_p95_m": 0.09817654809450835
+    },
+    {
+      "profile": "cut",
+      "height_m": 1.0,
+      "total": 8,
+      "baseline": 0,
+      "experimental": 8,
+      "baseline_reasons": {
+        "MARKER_LOST": 8
+      },
+      "experimental_reasons": {
+        "OBSERVED": 8
+      },
+      "baseline_xy_p95_m": null,
+      "baseline_abs_depth_p95_m": null,
+      "experimental_xy_p95_m": 0.0008732535730123498,
+      "experimental_abs_depth_p95_m": 0.025346792497640717
+    },
+    {
+      "profile": "severe",
+      "height_m": 30.0,
+      "total": 8,
+      "baseline": 0,
+      "experimental": 0,
+      "baseline_reasons": {
+        "MARKER_LOST": 8
+      },
+      "experimental_reasons": {
+        "MARKER_LOST": 8
+      },
+      "baseline_xy_p95_m": null,
+      "baseline_abs_depth_p95_m": null,
+      "experimental_xy_p95_m": null,
+      "experimental_abs_depth_p95_m": null
+    },
+    {
+      "profile": "severe",
+      "height_m": 20.0,
+      "total": 8,
+      "baseline": 0,
+      "experimental": 0,
+      "baseline_reasons": {
+        "MARKER_LOST": 8
+      },
+      "experimental_reasons": {
+        "MARKER_LOST": 8
+      },
+      "baseline_xy_p95_m": null,
+      "baseline_abs_depth_p95_m": null,
+      "experimental_xy_p95_m": null,
+      "experimental_abs_depth_p95_m": null
+    },
+    {
+      "profile": "severe",
+      "height_m": 10.0,
+      "total": 8,
+      "baseline": 0,
+      "experimental": 0,
+      "baseline_reasons": {
+        "MARKER_LOST": 8
+      },
+      "experimental_reasons": {
+        "MARKER_LOST": 8
+      },
+      "baseline_xy_p95_m": null,
+      "baseline_abs_depth_p95_m": null,
+      "experimental_xy_p95_m": null,
+      "experimental_abs_depth_p95_m": null
+    },
+    {
+      "profile": "severe",
+      "height_m": 5.0,
+      "total": 8,
+      "baseline": 0,
+      "experimental": 0,
+      "baseline_reasons": {
+        "MARKER_LOST": 8
+      },
+      "experimental_reasons": {
+        "MARKER_LOST": 8
+      },
+      "baseline_xy_p95_m": null,
+      "baseline_abs_depth_p95_m": null,
+      "experimental_xy_p95_m": null,
+      "experimental_abs_depth_p95_m": null
+    },
+    {
+      "profile": "severe",
+      "height_m": 2.0,
+      "total": 8,
+      "baseline": 0,
+      "experimental": 0,
+      "baseline_reasons": {
+        "MARKER_LOST": 8
+      },
+      "experimental_reasons": {
+        "MARKER_LOST": 8
+      },
+      "baseline_xy_p95_m": null,
+      "baseline_abs_depth_p95_m": null,
+      "experimental_xy_p95_m": null,
+      "experimental_abs_depth_p95_m": null
+    },
+    {
+      "profile": "severe",
+      "height_m": 1.0,
+      "total": 8,
+      "baseline": 0,
+      "experimental": 0,
+      "baseline_reasons": {
+        "MARKER_LOST": 8
+      },
+      "experimental_reasons": {
+        "MARKER_LOST": 8
+      },
+      "baseline_xy_p95_m": null,
+      "baseline_abs_depth_p95_m": null,
+      "experimental_xy_p95_m": null,
+      "experimental_abs_depth_p95_m": null
+    }
+  ],
+  "limits": {
+    "kernels_px": [
+      3,
+      5,
+      9,
+      15,
+      21
+    ],
+    "min_code_edge_px": 60,
+    "max_kernel_edge_fraction": 0.05,
+    "max_changed_pixel_fraction": 0.06,
+    "max_original_corner_shift_px": 3,
+    "error_correction_rate": 0
+  },
+  "provenance": {
+    "tools/damage_recovery_experiment.py": "d78925566f54edb625f2bbf5ae175b6c685fd3c39bb397e30bd83c6c54039823",
+    "config/centered-landing-vision.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+    "gepard_landing/vision.py": "e304ad65e828a6b4b31ef6ed46f04b7df6ff48baf9df5a10ae8edc4bbe2227a5",
+    "tools/landing_board_damage.py": "c7e3ee9d2abfa15d81d92f6ad27910d02dcef44086d1acdc761d5d365ccb962c"
+  },
+  "scope": "Synthetic still images only; not qualified for live flight. No production files or prior evidence modified."
+}

@@ -1,0 +1,19 @@
+{
+  "session": "20261017_001232_gazebo_654d47",
+  "duration_sim_s": 59.99,
+  "all_follow": true,
+  "forward_peak_kmh": 38.494793693551536,
+  "reverse_peak_kmh": 38.49481161143451,
+  "max_offset_error_m": 10.168175675775682,
+  "altitude_range_m": [
+    29.75,
+    29.86
+  ],
+  "min_work_area_clearance_m": 52.28080993523824,
+  "camera_statuses": {
+    "TRACKING": 1267,
+    "MARKER_LOST": 12
+  },
+  "max_camera_age_with_processing_s": 0.1723389470000639,
+  "scope": "Bounded simulator observation, ideal synchronized own pose, AR0234 nominal pinhole approximation; not hardware validation."
+}

@@ -1,0 +1,69 @@
+{
+  "session": "20261016_190259_gazebo_b3927a",
+  "duration_sim_s": 59.98,
+  "height_m": 30.0,
+  "speed_limit_mps": 6.0,
+  "follow_distance_m": 6.0,
+  "work_area": {
+    "enabled": true,
+    "origin_lat_deg": 50.0,
+    "origin_lon_deg": 19.0,
+    "north_min_m": -60.0,
+    "north_max_m": 70.0,
+    "east_min_m": -18.0,
+    "east_max_m": 118.0,
+    "margin_m": 5.0,
+    "reaction_time_s": 0.7,
+    "braking_deceleration_mps2": 1.5
+  },
+  "all_follow": true,
+  "altitude_range_m": [
+    29.78,
+    29.85
+  ],
+  "max_offset_error_m": 3.1080961963743774,
+  "max_car_speed_mps": 5.621886940326504,
+  "min_area_clearance_m": 17.97564936218378,
+  "camera_statuses": {
+    "TRACKING": 1185,
+    "MARKER_LOST": 4
+  },
+  "max_camera_age_with_processing_s": 0.15790015799999096,
+  "boundary_session": "20261016_184930_gazebo_2f5a44",
+  "boundary_hold_at_s": 3.480000000000004,
+  "boundary_min_clearance_m": 10.482815378395973,
+  "boundary_final_speed_mps": 0.0,
+  "boundary_car_left_area": true,
+  "boundary_passed": true,
+  "camera_loss_session": "20261016_190022_gazebo_4011de",
+  "camera_loss_passed": true,
+  "camera_loss_hold_at_s": 10.46,
+  "camera_loss_final_speed_mps": 0.0,
+  "criteria": {
+    "max_offset_error_m": 5,
+    "altitude_range_m": [
+      28,
+      32
+    ],
+    "all_follow": true,
+    "min_area_clearance_m": 0,
+    "boundary_stop_required": true
+  },
+  "scope": "Simulation with ideal own pose, real rendered marker pixels and synthetic image degradation. Module-level work-area guard; no independent FC fence or real-flight validation.",
+  "boundary_provenance": "See boundary-result.json for exact source hashes; camera-only refinements may differ from the current tracking run.",
+  "passed": true,
+  "evidence_sha256": {
+    "boundary-module.txt": "0ee5bd7737a782245ca48b963b22bd093701945dc1c2ccc3d5928957674ad1e2",
+    "boundary-result.json": "b9453af539e95e5b9a0abea93ff92b964b32e16d0366ed4a0953fed752b94c05",
+    "boundary-test.png": "bfca1e4e020877961b118b12df9bce18ad8aa2395b670dccaab4daa2768d1f57",
+    "boundary.csv": "a7266aeb747180af2d956d5f1cd794bdf3070461c8b6e65f2bd7bdbff6a57653",
+    "camera-loss-result.json": "d438eb7aa4012f69da0857a3e4416a3af28d35401eb4a35a186a9f5ae074cffb",
+    "camera.csv": "8f1e7532b6bf72d069687f4644dae9391c39489e2ea0bf1e6268d7ec905531ea",
+    "config.toml": "85c2c574d2dd19be88cf4f990109f6b4846e8e6e2959742bd2c69e554fb9934c",
+    "session.json": "9e29d48f010112a2d8e3570a81c2b77053fc6352c92a0186b52cfc6d230c4fc2",
+    "tracking.csv": "dad90e229016443cd7ef1c5b493bc90df9f5c41eb9499c99a1984539f9aa7279",
+    "unit-tests.txt": "f5c79ac79d0ab7f68ff54136a34a2ba5ff532687c65be06ddf06cc736c66ee60",
+    "vision-config.toml": "8e2710b8855e80b66cec9065e8f5413eaa8dc786d57e9e69aa1617e49fc5997c",
+    "vision-view.png": "ceb0976298e6c42babcfe62c1b73a3a80feadd9f1a8e3b043fa5f5f8e8bc8e03"
+  }
+}

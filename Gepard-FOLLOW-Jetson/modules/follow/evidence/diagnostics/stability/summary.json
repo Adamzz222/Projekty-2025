@@ -1,0 +1,30 @@
+{
+  "trial": "20261030_220521_centered_visible_07a0a6",
+  "original_result": "FAIL",
+  "original_failed_checks": [
+    "stability_flags_match_measurements"
+  ],
+  "original_report_sha256": "7672817fbe1ed2133da531c74561c8f18f2d44262909b4458e6542be130f4f46",
+  "journal": "logs/landing_1793394413191482973.jsonl",
+  "journal_sha256": "25810f49fdea41391f5bb7171715289759736a45f57bf05f0b7bd5ed0eadcf55",
+  "one_based_mismatch_line": 1006,
+  "mismatch_count": 1,
+  "image_age_s": 0.3625107,
+  "state": "ALIGN",
+  "raw_horizontal_gates_all_true": true,
+  "stable_horizontal": false,
+  "stable_alignment": false,
+  "velocity_ned_mps": null,
+  "velocity_command": null,
+  "stable_for_s": 0.0,
+  "commit_stable_for_s": 0.0,
+  "height_m": 2.4856701928356273,
+  "reason": "waiting for a fresh measured image before GUIDED control",
+  "diagnosis": "Evaluator expected a true horizontal-stability flag from old numeric measurements even though the controller correctly cleared the flag and withheld GUIDED velocity at age 0.3625107 s (>0.25 s). Original FAIL is retained; this diagnosis does not re-grade it.",
+  "touchdown_error_m": 0.03717702219745372,
+  "autodisarmed": true,
+  "source_sha256": {
+    "tools/centered_landing_metrics.py": "b74f824890a547f7008648df28b8138c74ea5010640339cabd27757c63cb3a0d",
+    "gepard_landing/terminal.py": "e975dd43b96fe723fa4ec343a560f77f5ac7e792cd68249986fafc102d97ef7c"
+  }
+}

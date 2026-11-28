@@ -1,0 +1,97 @@
+{
+  "case": "20261029_111720_centered_visible_599c5a",
+  "source_bin_sha256": "4eee26e8cc4b1074077a544d2c476b9e7534cf6e62d56f6113df4c157b5258c9",
+  "source_result_sha256": "e94a963254111a70b72034d103c4b2952ea4d1d111a5cf31f48ef685b1e2ce8c",
+  "parameters": {
+    "PSC_ANGLE_MAX": 12.0,
+    "ATC_ANGLE_MAX": 20.0,
+    "LAND_SPD_MS": 0.4000000059604645,
+    "PLND_OPTIONS": 5.0,
+    "SCHED_LOOP_RATE": 400.0
+  },
+  "contact_sim_s": 169.471,
+  "previous_LDET": {
+    "mavpackettype": "LDET",
+    "TimeUS": 148091741,
+    "Flags": 1264,
+    "Count": 0
+  },
+  "first_counter_LDET": {
+    "mavpackettype": "LDET",
+    "TimeUS": 171174862,
+    "Flags": 1776,
+    "Count": 1
+  },
+  "first_landed_LDET": {
+    "mavpackettype": "LDET",
+    "TimeUS": 172174694,
+    "Flags": 1779,
+    "Count": 0
+  },
+  "max_logged_counter_before_reset": 393,
+  "post_contact_angle_flag_count": 0,
+  "max_post_contact_requested_lean_deg": 12.000524426491381,
+  "first_counter_after_contact_s": 1.7038619999999867,
+  "first_landed_after_contact_s": 2.7036939999999845,
+  "first_brake_mode": {
+    "mavpackettype": "MODE",
+    "TimeUS": 172106706,
+    "Mode": 17,
+    "ModeNum": 17,
+    "Rsn": 2
+  },
+  "brake_before_landed_s": 0.067988,
+  "first_landed_after_last_visual_fc_s": 4.120693999999986,
+  "first_ground_telemetry_after_last_visual_fc_s": 4.349999999999994,
+  "first_policy_states": {
+    "COMMIT_REQUESTED": {
+      "state": "COMMIT_REQUESTED",
+      "monotonic_ns": 187962620506,
+      "fc_attitude_boot_ms": 167804,
+      "fc_landed_state": 2,
+      "armed": true,
+      "last_visual_fc_boot_ms": 167804,
+      "commit_visual_age_s": null
+    },
+    "COMMIT": {
+      "state": "COMMIT",
+      "monotonic_ns": 188015618948,
+      "fc_attitude_boot_ms": 167854,
+      "fc_landed_state": 2,
+      "armed": true,
+      "last_visual_fc_boot_ms": 167854,
+      "commit_visual_age_s": 0.05
+    },
+    "HOLD_REQUESTED": {
+      "state": "HOLD_REQUESTED",
+      "monotonic_ns": 192643242457,
+      "fc_attitude_boot_ms": 172104,
+      "fc_landed_state": 4,
+      "armed": true,
+      "last_visual_fc_boot_ms": 168054,
+      "commit_visual_age_s": 4.05
+    },
+    "HOLD": {
+      "state": "HOLD",
+      "monotonic_ns": 192844126461,
+      "fc_attitude_boot_ms": 172254,
+      "fc_landed_state": 2,
+      "armed": true,
+      "last_visual_fc_boot_ms": 168054,
+      "commit_visual_age_s": 4.05
+    }
+  },
+  "first_ground_telemetry": {
+    "state": "HOLD",
+    "monotonic_ns": 193049255288,
+    "fc_attitude_boot_ms": 172404,
+    "fc_landed_state": 1,
+    "armed": true,
+    "last_visual_fc_boot_ms": 168054,
+    "commit_visual_age_s": 4.05
+  },
+  "source_urls": [
+    "https://raw.githubusercontent.com/ArduPilot/ardupilot/Copter-4.7.1/ArduCopter/land_detector.cpp",
+    "https://raw.githubusercontent.com/ArduPilot/ardupilot/Copter-4.7.1/ArduCopter/Copter.h"
+  ]
+}

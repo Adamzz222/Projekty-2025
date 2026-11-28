@@ -1,0 +1,42 @@
+[mavlink]
+endpoint = "tcp:127.0.0.1:5772"
+baud = 115200
+source_system = 42
+source_component = 191
+fc_system = 1
+fc_component = 1
+
+[source]
+bind_host = "127.0.0.1"
+bind_port = 15151
+target_id = "car-1"
+max_age_s = 0.3
+max_future_skew_s = 0.02
+# High-speed simulation profile: 10 m/s source limit, 10 m nominal offset.
+max_speed_mps = 10.0
+max_acceleration_mps2 = 30.0
+
+[safety]
+heartbeat_timeout_s = 2.5
+telemetry_timeout_s = 1.0
+hold_retry_s = 0.5
+startup_timeout_s = 20.0
+
+[runtime]
+publish_hz = 10.0
+control_hz = 50.0
+log_dir = "logs"
+
+# Read and verify only. The module NEVER writes FC parameters.
+# Offset relative to target heading: 10 m behind, 8 m above ground target.
+[fc_parameters]
+FOLL_ENABLE = 1
+FOLL_SYSID = 42
+FOLL_OFS_TYPE = 1
+FOLL_OFS_X = -10.0
+FOLL_OFS_Y = 0.0
+FOLL_OFS_Z = -8.0
+FOLL_ALT_TYPE = 0
+# FC-side protection if the publisher or its link disappears (ArduCopter 4.7.1).
+FOLL_TIMEOUT = 0.5
+

@@ -1,0 +1,38 @@
+{
+  "kind": "bounded snapshot of live Gazebo flight; GUI continues running",
+  "session": "20261014_215816_gazebo_8785f3",
+  "duration_sim_s": 76.0,
+  "all_follow": true,
+  "min_altitude_m": 7.78,
+  "max_altitude_m": 7.86,
+  "max_error_m": 12.449457434750355,
+  "max_drone_speed_mps": 8.210736873143603,
+  "phase_metrics": {
+    "ROZPEDZANIE": {
+      "max_error_m": 12.449457434750355,
+      "minimum_drone_speed_mps": 0.0
+    },
+    "JAZDA": {
+      "max_error_m": 12.291944257614071,
+      "minimum_drone_speed_mps": 1.7605112893702215
+    },
+    "HAMOWANIE": {
+      "max_error_m": 0.5458278766983609,
+      "minimum_drone_speed_mps": 0.25495097567963926
+    },
+    "POSTOJ": {
+      "max_error_m": 0.2971009103804477,
+      "minimum_drone_speed_mps": 0.0
+    },
+    "ZMIANA_KIERUNKU": {
+      "max_error_m": 4.043625386633775,
+      "minimum_drone_speed_mps": 0.03
+    }
+  },
+  "limitation": "The car turns in place in 2 s. Direction-relative offset rotates too; the drone temporarily deviates considerably. This is not a passed tight-offset reversal test.",
+  "source_sha256": {
+    "tools\\gazebo_camera.py": "e9ac156a79825ef75e7fd7430a9ac7d94e164f0494e0115c867a68204cc903b4",
+    "tools\\gazebo_path.py": "59da8ff7e785dd11541282dd7862a7ea540041baa2612f922df9ff0faf90bb71",
+    "tools\\gazebo_transport.py": "6b38f8021695868ce0e351730e1886064589a51413e60cc7dfa22d2ef31bf5b9"
+  }
+}

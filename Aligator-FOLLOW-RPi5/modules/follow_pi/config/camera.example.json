@@ -1,0 +1,14 @@
+{
+  "measured": false,
+  "sensor_model": "imx296",
+  "width": 1456,
+  "height": 1088,
+  "fx": 910.0,
+  "fy": 910.0,
+  "cx": 727.5,
+  "cy": 543.5,
+  "distortion_coefficients": [0, 0, 0, 0, 0],
+  "scaler_crop": null,
+  "pitch_down_deg": 90,
+  "offset_frd_m": [0, 0, 0.15]
+}

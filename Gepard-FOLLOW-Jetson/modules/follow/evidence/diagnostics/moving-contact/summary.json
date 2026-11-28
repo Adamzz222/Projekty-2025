@@ -1,0 +1,58 @@
+{
+  "cases": [
+    {
+      "case": "20261026_010443_centered_visible_ff85fa",
+      "contact_sim_s": 201.328,
+      "source_bin_sha256": "64c5b9698da7984390ecd8d7513e0ed4f6265586af7dc374ea046090955e710f",
+      "source_report_sha256": "bc391b474eb49cba1b580e00fd8cb8a8a94674dc0ac973a68aed8d0a226cd245",
+      "first_nonzero_LDET_count_after_contact_s": 0.5836979999999983,
+      "maximum_LDET_count": 297,
+      "first_LDET_angle_flag_after_contact_s": 1.3435699999999997,
+      "first_ATT_request_over_15deg_after_contact_s": 1.4065589999999872,
+      "first_LDET_landed_after_contact_s": null,
+      "parameters": {
+        "PSC_ANGLE_MAX": 0.0,
+        "ATC_ANGLE_MAX": 20.0,
+        "LAND_SPD_MS": 0.4000000059604645,
+        "PLND_OPTIONS": 5.0,
+        "PLND_STRICT": 0.0,
+        "SCHED_LOOP_RATE": 400.0
+      },
+      "report": {
+        "touchdown_time_s": 113.108,
+        "touchdown_error_m": 0.0439358295186979,
+        "last_used_image_to_touchdown_s": 1.3799999999999955
+      }
+    },
+    {
+      "case": "20261024_150616_centered_visible_b34f83",
+      "contact_sim_s": 150.145,
+      "source_bin_sha256": "b6a87208659a5cb54d68e28fa28f37889b4632b7cd294d552eadbd3111840266",
+      "source_report_sha256": "7b510a6664f3c1df86b0f3af8800ed2dce7ead3e05efaea7a0d0c44fb432db1d",
+      "first_nonzero_LDET_count_after_contact_s": 0.2673509999999908,
+      "maximum_LDET_count": 393,
+      "first_LDET_angle_flag_after_contact_s": null,
+      "first_ATT_request_over_15deg_after_contact_s": null,
+      "first_LDET_landed_after_contact_s": 1.2671829999999886,
+      "parameters": {
+        "PSC_ANGLE_MAX": 0.0,
+        "ATC_ANGLE_MAX": 20.0,
+        "LAND_SPD_MS": 0.30000001192092896,
+        "PLND_OPTIONS": 5.0,
+        "PLND_STRICT": 0.0,
+        "SCHED_LOOP_RATE": 400.0
+      },
+      "report": {
+        "touchdown_time_s": 63.30500000000001,
+        "touchdown_error_m": 0.05681662962745821,
+        "last_used_image_to_touchdown_s": 1.875
+      }
+    }
+  ],
+  "source_urls": [
+    "https://raw.githubusercontent.com/ArduPilot/ardupilot/Copter-4.7.1/ArduCopter/land_detector.cpp",
+    "https://raw.githubusercontent.com/ArduPilot/ardupilot/Copter-4.7.1/ArduCopter/Copter.h",
+    "https://raw.githubusercontent.com/ArduPilot/ardupilot/Copter-4.7.1/ArduCopter/mode.cpp",
+    "https://raw.githubusercontent.com/ArduPilot/ardupilot/Copter-4.7.1/libraries/AC_AttitudeControl/AC_PosControl.cpp"
+  ]
+}

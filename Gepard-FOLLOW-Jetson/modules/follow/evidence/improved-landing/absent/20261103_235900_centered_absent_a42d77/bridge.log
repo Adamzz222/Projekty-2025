@@ -1,0 +1,4 @@
+Landing input 127.0.0.1:47211; journal logs/landing_1793746831034405454.jsonl
+IDLE: FC heartbeat unavailable, stale, incompatible or RX not drained
+SEARCHING: RTL continues normal descent until a marker is first seen
+IDLE: disarmed; waiting for the next armed RTL cycle

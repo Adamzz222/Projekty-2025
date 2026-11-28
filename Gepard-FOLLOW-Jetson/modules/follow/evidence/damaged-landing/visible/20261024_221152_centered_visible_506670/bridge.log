@@ -1,0 +1,11 @@
+Landing input 127.0.0.1:54280; journal logs/landing_1792872808588771200.jsonl
+IDLE: FC heartbeat unavailable, stale, incompatible or RX not drained
+SEARCHING: RTL continues normal descent until a marker is first seen
+LAND_REQUESTED: first fresh exposure published; requesting precision LAND
+TRACKING: LAND confirmed by FC heartbeat
+ALIGN_REQUESTED: terminal height reached; requesting GUIDED centring
+ALIGN: GUIDED confirmed; centring before descent
+DESCEND: centred and stable for the complete dwell; descending
+ALIGN: waiting for a fresh measured image before GUIDED control
+HOLD_REQUESTED: terminal camera observation lost; requesting latched BRAKE
+HOLD: BRAKE confirmed; hold latched

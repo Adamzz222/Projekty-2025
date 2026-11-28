@@ -1,0 +1,12 @@
+Landing input 127.0.0.1:49290; journal logs/landing_1793394413191482973.jsonl
+IDLE: FC heartbeat unavailable, stale, incompatible or RX not drained
+SEARCHING: RTL continues normal descent until a marker is first seen
+LAND_REQUESTED: first fresh exposure published; requesting precision LAND
+TRACKING: LAND confirmed by FC heartbeat
+ALIGN_REQUESTED: approach height reached; requesting early GUIDED braking and centring
+ALIGN: GUIDED confirmed; centring before descent
+DESCEND: centred and stable for the complete dwell; descending
+COMMIT_REQUESTED: fresh full marker centred near ground; requesting final LAND
+COMMIT: LAND confirmed; completing the final short descent
+LANDED: fresh FC ON_GROUND after flight and terminal LAND
+IDLE: disarmed; waiting for the next armed RTL cycle

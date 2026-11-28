@@ -1,0 +1,39 @@
+Gepard FOLLOW Pi verification
+Date: 2026-11-20
+
+Command from modules/follow_pi in the existing WSL test environment:
+../follow/.venv/bin/python -B -m unittest discover -s tests -v
+
+Ran 224 tests in 7.879s
+OK
+Failures 0, errors 0, skipped 0.
+
+Environment: Linux x86_64 under WSL, Python 3.12.3, NumPy 2.5.4,
+OpenCV 4.11.0, pymavlink 2.4.50.
+
+Coverage includes camera timestamp conversion, repeated exposure and crop
+mismatch rejection, measured calibration publication gating, decoded image
+to local landing and FOLLOW packets, expiry in actual dry-run subprocesses,
+30 m tilted-camera heading, FC clock wrap/reset, session/replay locks,
+working-area guard, terminal centering and controller error transitions.
+
+Additional checks passed:
+- python -B bridge.py follow --check
+- python -B bridge.py landing --check
+- bash -n install.sh
+- python -B bench.py --output evidence/bench
+  Six of six constructed exposures passed, including scratch, duplicate ID,
+  clipped marker and stale exposure. See evidence/bench/results.json.
+
+Repeat on the target after installing dependencies:
+python -B -m unittest discover -s tests -v
+python -B bench.py --output logs/bench
+
+Hardware scope: Raspberry Pi 5, native CSI/IMX296 acquisition, ARM throughput,
+sensor exposure controls, installation on Raspberry Pi OS and physical flight
+have not been exercised by this run. Runtime and tests include both modern
+and legacy OpenCV ArUco API branches. The legacy branch was inspected, while
+this recorded test run used OpenCV 4.11.0.
+
+The separate evidence/pose-sitl.json records an earlier disarmed ArduCopter
+SITL clock/pose check. It is not a Raspberry Pi camera or flight test.

@@ -1,0 +1,7 @@
+Landing input 127.0.0.1:35206; journal logs/landing_1792872987450240018.jsonl
+IDLE: FC heartbeat unavailable, stale, incompatible or RX not drained
+SEARCHING: RTL continues normal descent until a marker is first seen
+LAND_REQUESTED: first fresh exposure published; requesting precision LAND
+TRACKING: LAND confirmed by FC heartbeat
+HOLD_REQUESTED: previously acquired marker lost; requesting latched BRAKE
+HOLD: BRAKE confirmed; hold latched

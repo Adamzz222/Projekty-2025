@@ -1,0 +1,1959 @@
+{
+  "sessions": [
+    {
+      "session": "20261031_063651_centered_visible_bfd9b6",
+      "source_session": "/mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261031_063651_centered_visible_bfd9b6",
+      "scenario": "visible",
+      "title": "Czysty kod — platforma nieruchoma",
+      "status": "PASS",
+      "report_passed": true,
+      "checks": {
+        "scenario_valid": true,
+        "start_sim_time_valid": true,
+        "physical_rows_valid": true,
+        "physical_sample_timestamps_valid": true,
+        "physical_poses_fresh": true,
+        "gps_telemetry_fresh": true,
+        "gps_bias_measured_7m": true,
+        "fc_navigation_really_biased": true,
+        "final_physical_positions_aligned": true,
+        "camera_records_valid": true,
+        "only_single_id0_published": true,
+        "masked_frames_never_published": true,
+        "bridge_policy_log_present": true,
+        "no_policy_error_or_override": true,
+        "camera_acquired_id0": true,
+        "mavlink_target_sent": true,
+        "physical_deck_contact": true,
+        "fc_autodisarmed": true,
+        "remains_supported": true,
+        "final_center_error": true,
+        "persistent_recent_contact": true,
+        "touchdown_position_certified": true,
+        "touchdown_relative_speed_certified": true,
+        "platform_motion_measured": true,
+        "no_ground_contact": true,
+        "fc_mode_sequence_rtl_land_guided_land": true,
+        "final_fc_disarmed": true,
+        "first_acquired_exposure_matched": true,
+        "policy_monotonic_timestamps_valid": true,
+        "terminal_states_observed_in_order": true,
+        "terminal_modes_confirmed_by_fc": true,
+        "no_brake_during_successful_approach": true,
+        "terminal_observations_match_camera_exposures": true,
+        "image_center_matches_recorded_detection": true,
+        "stability_flags_match_measurements": true,
+        "unstable_horizontal_prevents_descent": true,
+        "stale_observation_pauses_control": true,
+        "guided_velocity_commands_sent": true,
+        "sent_velocities_match_confirmed_policy": true,
+        "continuous_stable_alignment_for_2s": true,
+        "alignment_dwell_at_1_to_2m": true,
+        "commit_has_fresh_centered_observation": true,
+        "commit_follows_stable_terminal_descent": true,
+        "physical_airborne_before_landed_state": true,
+        "fresh_visual_measurement_before_touchdown": true
+      },
+      "failed_checks": [],
+      "error": null,
+      "directory": "visible/20261031_063651_centered_visible_bfd9b6",
+      "source_rows": 1370,
+      "plot_rows": 1370,
+      "plot_downsampled": false,
+      "plots": {
+        "flight": "flight.png",
+        "control": "control.png",
+        "fov": "fov.png"
+      },
+      "animation": {
+        "created": true,
+        "frames": 59,
+        "decoded_frames": 511,
+        "size_px": [
+          480,
+          300
+        ],
+        "display_frame_ms": 120,
+        "nonuniform_time_lapse": true,
+        "source_sim_times_s": [
+          85.24,
+          88.342,
+          91.345,
+          94.348,
+          97.318,
+          100.42,
+          103.39,
+          106.492,
+          109.462,
+          112.432,
+          115.468,
+          118.438,
+          121.54,
+          124.477,
+          127.645,
+          130.516,
+          133.684,
+          136.621,
+          139.624,
+          142.594,
+          143.023,
+          143.485,
+          143.749,
+          144.145,
+          144.574,
+          145.036,
+          145.3,
+          145.696,
+          146.125,
+          146.587,
+          146.884,
+          147.28,
+          147.676,
+          147.973,
+          148.435,
+          148.831,
+          149.227,
+          149.524,
+          149.986,
+          150.382,
+          150.778,
+          151.075,
+          151.537,
+          151.834,
+          152.23,
+          152.626,
+          153.088,
+          153.385,
+          153.781,
+          154.177,
+          154.639,
+          154.936,
+          155.332,
+          155.728,
+          156.19,
+          156.487,
+          156.916,
+          157.312,
+          157.576
+        ],
+        "timestamp_source": "landing-vision.csv; recorded SIM >=0.1s frame-write gate",
+        "camera_avi_sha256": "2b9e34a02c584c36340189dee54ab0cf17932ad03d7598fc152a869e6a96d9ae"
+      },
+      "control_clock_alignment": {
+        "method": "monotonic journal timestamp interpolated between actual camera capture_ns/SIM pairs",
+        "maximum_host_clock_gap_s": 0.25,
+        "extrapolation": false,
+        "mapped_events": 1637,
+        "unbracketed_events_omitted": 2
+      },
+      "terminal_clock_evidence": {
+        "fc_commit_clock_present": true,
+        "commit_start_fc_boot_ms": [
+          150822
+        ],
+        "maximum_logged_commit_visual_age_s": 3.899,
+        "note": "Recorded controller FC-clock fields only; host watchdog and image freshness remain separate. See raw journal."
+      },
+      "source_sha256": {
+        "gepard_landing/bridge.py": "2d14d031bc23a04ab511c648d59ca0f0e0b2cd955cf348d96ba4921b923b3e8a",
+        "gepard_landing/rtl_policy.py": "dec9f426ee1d9f89d0fd55bdd7dc66cdb82e4b2f92654e067f80bcc373e08a88",
+        "gepard_landing/terminal.py": "e975dd43b96fe723fa4ec343a560f77f5ac7e792cd68249986fafc102d97ef7c",
+        "gepard_landing/vision.py": "e304ad65e828a6b4b31ef6ed46f04b7df6ff48baf9df5a10ae8edc4bbe2227a5",
+        "gepard_landing/__init__.py": "a4bc793a21e7f30aeec8fdef5030c5b4c1b6542f183d6a2409d89ca5bd611fea",
+        "tools/run_centered_landing.py": "6581764b0bf442a083d9cb1b5bf2b159caa21c6fb91cbbe063e5171e71c96114",
+        "tools/gazebo_landing.py": "6ea2c8ef463e6b1eca2df158af57b6a1b0173edcba25c26ca2c76d37f8cbf891",
+        "tools/run_landing_vision.py": "ff2619286f8774418bd05149855862f48381689d00de21098a7e38d42c9749db",
+        "tools/centered_landing_metrics.py": "4d85be72c4c63ce1403dd28ff235c809a20316c08596b3d2d63fd9dd86935adc",
+        "tools/landing_metrics.py": "f6f89c5a997d0bbc3767a743048c890888bc39ec96c25bc9eb1f95af96517456",
+        "tools/rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6",
+        "gepard_follow/mavlink_link.py": "18fbc08d82ca47d2311403ba96721af94914ab0ff09ab233ccddc1bc26e718db",
+        "tools/gazebo_fpv.py": "5f57a72e9d0cac2b31d395a722efe5a797f1c3f83295b3d47d4a09f5b2d38bbe",
+        "config/centered-landing-vision.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+        "config/centered-landing.toml": "81e39af9205769a29bac668c96868b37482eca34f8cee4e97bf3d453006a02e0",
+        "simulation/gazebo/centered-iris.parm": "4ab8dfd691fec6be7a4dfa977f0b9e2a0f1f3b55e92ec00758e1c70b8b647a96",
+        "tools/run_damaged_landing.py": "07c5ae9618e7abbe29b9a99f0b9e01a2d73d2770d322d7235d172c8873737a57",
+        "tools/landing_board_damage.py": "c7e3ee9d2abfa15d81d92f6ad27910d02dcef44086d1acdc761d5d365ccb962c"
+      },
+      "copied_files_sha256": {
+        "result.json": "c96b13bf533448963fa133679f686d98c255735240bebcb3062097ed5b7dac1e",
+        "session.json": "6d2c4b9f517085ccb4fd725e06a9f7a90adb65b908f66ff47f12abcf3f810c62",
+        "landing.toml": "b6d84e60b8f5a288751ae2cc2ace5a91149ace7727548e46fa24e27423c1d71b",
+        "vision-config.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+        "sitl-only.parm": "128313bddbf29064c6645a3c41ae7b6113ab93a252122302788abbc847a4644e",
+        "landing-start.json": "23d5d7a67a2641bab8318351b5b03af6b3fec97a673e75526d6db9ac47b9c169",
+        "landing-confirmed.json": "4a007ead1571db8bca05caaabb247f91d0348660f84dbe13fa28cc9bb0e22983",
+        "guided-confirmed.json": "8a0a9de05e84ae564128ac8ae90cab5411a4d311fe585e1a6f5e3b4e54176128",
+        "landing-trajectory.csv": "3cdc4a0913fd1ee1d5900395d46080447ebdc39311f0157033cfbe817f07523e",
+        "landing-vision.csv": "0a6bef3850061ca618cf37080a958af113addb5a8cb3fb6f358284b537bab606",
+        "landing.sdf": "a97ec29bdb96d86a38b9f9726db491a5a0058bdda223b6dd1b8e55e40687f9a8",
+        "landing-vision-status.json": "0b06fc6da4c9a5dd53e75553305c0261d9ff16e753e63d981d25699fd873cfdb",
+        "bridge.log": "7399dffbdfbab751d9c98666521aec6ddb4d04cfc5c2d44d734a773c9dcd272c",
+        "vision.log": "aba392b45935513ec858952b1373c2a8dd088720cde5d65a3fee66f193352cca",
+        "sitl.log": "b45eea295e55985292fc5d045d085f376783d27ff62fc764efaeaf79b3f9d99a",
+        "landing-at-10m.png": "f11e65abbd817d49d35ac0361250267ace8cce77cd286bf0d4dc897447cb41f6",
+        "landing-at-1m.png": "8f076a4a5be3bff00d4dc9f6427045d1a478425d37286972bf381c9f950b9afe",
+        "landing-at-30m.png": "8454cfeab989312c2499f7ef11ae07254c7560b5f959546b5f26c8f81813c58a",
+        "landing-at-3m.png": "8bdae1fd0bfa705612194416f7f221e1a489772381e257fb0ef6750d6c4dbaf4",
+        "landing-damage-board.png": "661a1ee3f6b60aa7b74e6a717374e6bc75257121a1f3f9a958a93212a425de71",
+        "landing-view.png": "927ee9bed57f906e744f4d4af2d74ddd2cae50f28bc20235460d1e229c124a6f",
+        "landing_1793425102021314699.jsonl": "ada50b79fa929543897d6742bffa5e2e1e76d6bbff5bfdd27886bec7c43fc45c",
+        "board-damage.json": "223a8bf2998407d03e9ad35ce287f06b6677165dcafa40b93bcfbd75f6d2e225"
+      },
+      "exporter_sha256": {
+        "plot_centered_landing.py": "810736a25aa2529cd9e7109bec568973c5bc20249cdf024002a1d676ac57a94d",
+        "plot_landing.py": "170fa238caa74d1add86a065523d3cc00d7f68dc9f7a022ff8fd1a7b3986eac0",
+        "rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6",
+        "plot_damaged_landing.py": "54d524aae98570a195fe29d8ea3ec83cd0b5d167d124294fe5ce66327dce68a4",
+        "plot_improved_landing.py": "97111aaf97ee83c4317b0433872e582a5505bada955b6b2a18b138597f3d91fd"
+      },
+      "generated_files_sha256": {
+        "flight.png": "5bec276eafc13039261cb78bdd08b1d22a44659b6800cd6a3ce15f7238a840f6",
+        "control.png": "dd55389ae3ac423b5b13559b0da3cfb0584030d081f8a81cd00eebe7952428f9",
+        "camera.gif": "0916bb43887c6edbb5a26501213338e8d2119d83ff3b82b57e4904fc54d941e1",
+        "fov.png": "8746b747fcacedd87225ed2b58ea25045dda8006da6a402d210f4176c0bf016d"
+      },
+      "metrics": {
+        "platform_speed_mps": 0,
+        "duration_s": 70.53999999999999,
+        "first_camera_detection_time_s": 9.108999999999995,
+        "first_acquired_time_s": 11.551000000000002,
+        "first_land_confirmed_time_s": 11.661999999999992,
+        "first_guided_confirmed_time_s": 42.69999999999999,
+        "minimum_alignment_dwell_observed_s": 1.996455637,
+        "commit_camera_height_m": 0.8220123990659628,
+        "touchdown_time_s": 65.781,
+        "touchdown_error_m": 0.050824792797713736,
+        "touchdown_relative_horizontal_mps": 0.025782057214476895,
+        "touchdown_relative_vertical_mps": -0.3971330176514444,
+        "last_used_image_to_touchdown_s": 1.7270000000000039,
+        "final_error_m": 0.04961112646821626,
+        "final_height_over_deck_m": 0.19499928603047412,
+        "final_contact_age_s": 0.0,
+        "mean_gps_bias_north_m": 6.8792218035955015,
+        "mean_fc_bias_north_m": 6.997976136314459,
+        "measured_pad_east_mps": 0.0,
+        "hold_confirmed_time_s": null,
+        "hold_min_gear_clearance_m": null,
+        "hold_height_span_m": null,
+        "hold_horizontal_speed_mps": null,
+        "hold_vertical_speed_mps": null,
+        "descent_before_first_seen_m": null,
+        "marker_reappeared_time_s": null,
+        "mode_sequence": [
+          6.0,
+          9.0,
+          4.0,
+          9.0
+        ]
+      },
+      "board_damage": {
+        "profile": "clean",
+        "seed": 17,
+        "board_size_m": 0.8,
+        "marker_size_m": 0.64,
+        "marker_id": 0,
+        "dictionary": "DICT_5X5_1000",
+        "shape_count": 0,
+        "shapes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "shapes": [],
+        "physics_modified": false,
+        "method": "Static deck-attached visual geometry; real Gazebo RGB before the unchanged detector",
+        "source_sha256": {
+          "tools/run_damaged_landing.py": "07c5ae9618e7abbe29b9a99f0b9e01a2d73d2770d322d7235d172c8873737a57",
+          "tools/landing_board_damage.py": "c7e3ee9d2abfa15d81d92f6ad27910d02dcef44086d1acdc761d5d365ccb962c"
+        },
+        "detector_and_controller_modified": false,
+        "reference_image_sha256": "661a1ee3f6b60aa7b74e6a717374e6bc75257121a1f3f9a958a93212a425de71",
+        "world_sha256": "a97ec29bdb96d86a38b9f9726db491a5a0058bdda223b6dd1b8e55e40687f9a8"
+      },
+      "observed_flight": {
+        "ground_contact": false,
+        "deck_contact": true,
+        "autodisarmed": true
+      },
+      "approach_settings": {
+        "terminal": {
+          "enabled": true,
+          "entry_height_m": 3.0,
+          "alignment_height_m": 1.5,
+          "commit_camera_down_m": 0.65,
+          "commit_max_camera_down_m": 0.9,
+          "commit_frame_margin_norm": 0.08,
+          "commit_loss_timeout_s": 5.0
+        },
+        "LAND_SPD_MS": 0.4,
+        "PSC_ANGLE_MAX": 12
+      },
+      "fov_evidence": {
+        "fresh_measurements": 817,
+        "minimum_recorded_margin_norm": 0.005064032475153605,
+        "commit_threshold_min_m": 0.7293693610951375,
+        "commit_threshold_max_m": 0.9,
+        "note": "Recorded fresh terminal observations only; no extrapolation after loss."
+      }
+    },
+    {
+      "session": "20261031_063940_centered_visible_0d6730",
+      "source_session": "/mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261031_063940_centered_visible_0d6730",
+      "scenario": "visible",
+      "title": "Brud i wąskie rysy — platforma nieruchoma",
+      "status": "PASS",
+      "report_passed": true,
+      "checks": {
+        "scenario_valid": true,
+        "start_sim_time_valid": true,
+        "physical_rows_valid": true,
+        "physical_sample_timestamps_valid": true,
+        "physical_poses_fresh": true,
+        "gps_telemetry_fresh": true,
+        "gps_bias_measured_7m": true,
+        "fc_navigation_really_biased": true,
+        "final_physical_positions_aligned": true,
+        "camera_records_valid": true,
+        "only_single_id0_published": true,
+        "masked_frames_never_published": true,
+        "bridge_policy_log_present": true,
+        "no_policy_error_or_override": true,
+        "camera_acquired_id0": true,
+        "mavlink_target_sent": true,
+        "physical_deck_contact": true,
+        "fc_autodisarmed": true,
+        "remains_supported": true,
+        "final_center_error": true,
+        "persistent_recent_contact": true,
+        "touchdown_position_certified": true,
+        "touchdown_relative_speed_certified": true,
+        "platform_motion_measured": true,
+        "no_ground_contact": true,
+        "fc_mode_sequence_rtl_land_guided_land": true,
+        "final_fc_disarmed": true,
+        "first_acquired_exposure_matched": true,
+        "policy_monotonic_timestamps_valid": true,
+        "terminal_states_observed_in_order": true,
+        "terminal_modes_confirmed_by_fc": true,
+        "no_brake_during_successful_approach": true,
+        "terminal_observations_match_camera_exposures": true,
+        "image_center_matches_recorded_detection": true,
+        "stability_flags_match_measurements": true,
+        "unstable_horizontal_prevents_descent": true,
+        "stale_observation_pauses_control": true,
+        "guided_velocity_commands_sent": true,
+        "sent_velocities_match_confirmed_policy": true,
+        "continuous_stable_alignment_for_2s": true,
+        "alignment_dwell_at_1_to_2m": true,
+        "commit_has_fresh_centered_observation": true,
+        "commit_follows_stable_terminal_descent": true,
+        "physical_airborne_before_landed_state": true,
+        "fresh_visual_measurement_before_touchdown": true
+      },
+      "failed_checks": [],
+      "error": null,
+      "directory": "visible/20261031_063940_centered_visible_0d6730",
+      "source_rows": 1350,
+      "plot_rows": 1350,
+      "plot_downsampled": false,
+      "plots": {
+        "flight": "flight.png",
+        "control": "control.png",
+        "fov": "fov.png"
+      },
+      "animation": {
+        "created": true,
+        "frames": 59,
+        "decoded_frames": 504,
+        "size_px": [
+          480,
+          300
+        ],
+        "display_frame_ms": 120,
+        "nonuniform_time_lapse": true,
+        "source_sim_times_s": [
+          85.273,
+          88.342,
+          91.345,
+          94.216,
+          97.186,
+          100.288,
+          103.225,
+          106.195,
+          109.198,
+          112.168,
+          115.039,
+          118.141,
+          121.078,
+          123.982,
+          126.985,
+          129.922,
+          132.892,
+          135.895,
+          138.898,
+          141.868,
+          142.264,
+          142.693,
+          142.99,
+          143.419,
+          143.716,
+          144.145,
+          144.574,
+          144.871,
+          145.3,
+          145.696,
+          146.125,
+          146.422,
+          146.884,
+          147.28,
+          147.676,
+          147.973,
+          148.435,
+          148.831,
+          149.095,
+          149.524,
+          149.986,
+          150.25,
+          150.646,
+          151.075,
+          151.537,
+          151.834,
+          152.23,
+          152.626,
+          153.088,
+          153.385,
+          153.781,
+          154.177,
+          154.639,
+          154.936,
+          155.332,
+          155.728,
+          156.025,
+          156.487,
+          156.784
+        ],
+        "timestamp_source": "landing-vision.csv; recorded SIM >=0.1s frame-write gate",
+        "camera_avi_sha256": "71448fc758fb3046e9cfd1f15a8c51c030b08ccda314147a7933aaf441ed34e4"
+      },
+      "control_clock_alignment": {
+        "method": "monotonic journal timestamp interpolated between actual camera capture_ns/SIM pairs",
+        "maximum_host_clock_gap_s": 0.25,
+        "extrapolation": false,
+        "mapped_events": 1553,
+        "unbracketed_events_omitted": 2
+      },
+      "terminal_clock_evidence": {
+        "fc_commit_clock_present": true,
+        "commit_start_fc_boot_ms": [
+          150067
+        ],
+        "maximum_logged_commit_visual_age_s": 3.249,
+        "note": "Recorded controller FC-clock fields only; host watchdog and image freshness remain separate. See raw journal."
+      },
+      "source_sha256": {
+        "gepard_landing/bridge.py": "2d14d031bc23a04ab511c648d59ca0f0e0b2cd955cf348d96ba4921b923b3e8a",
+        "gepard_landing/rtl_policy.py": "dec9f426ee1d9f89d0fd55bdd7dc66cdb82e4b2f92654e067f80bcc373e08a88",
+        "gepard_landing/terminal.py": "e975dd43b96fe723fa4ec343a560f77f5ac7e792cd68249986fafc102d97ef7c",
+        "gepard_landing/vision.py": "e304ad65e828a6b4b31ef6ed46f04b7df6ff48baf9df5a10ae8edc4bbe2227a5",
+        "gepard_landing/__init__.py": "a4bc793a21e7f30aeec8fdef5030c5b4c1b6542f183d6a2409d89ca5bd611fea",
+        "tools/run_centered_landing.py": "6581764b0bf442a083d9cb1b5bf2b159caa21c6fb91cbbe063e5171e71c96114",
+        "tools/gazebo_landing.py": "6ea2c8ef463e6b1eca2df158af57b6a1b0173edcba25c26ca2c76d37f8cbf891",
+        "tools/run_landing_vision.py": "ff2619286f8774418bd05149855862f48381689d00de21098a7e38d42c9749db",
+        "tools/centered_landing_metrics.py": "4d85be72c4c63ce1403dd28ff235c809a20316c08596b3d2d63fd9dd86935adc",
+        "tools/landing_metrics.py": "f6f89c5a997d0bbc3767a743048c890888bc39ec96c25bc9eb1f95af96517456",
+        "tools/rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6",
+        "gepard_follow/mavlink_link.py": "18fbc08d82ca47d2311403ba96721af94914ab0ff09ab233ccddc1bc26e718db",
+        "tools/gazebo_fpv.py": "5f57a72e9d0cac2b31d395a722efe5a797f1c3f83295b3d47d4a09f5b2d38bbe",
+        "config/centered-landing-vision.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+        "config/centered-landing.toml": "81e39af9205769a29bac668c96868b37482eca34f8cee4e97bf3d453006a02e0",
+        "simulation/gazebo/centered-iris.parm": "4ab8dfd691fec6be7a4dfa977f0b9e2a0f1f3b55e92ec00758e1c70b8b647a96",
+        "tools/run_damaged_landing.py": "07c5ae9618e7abbe29b9a99f0b9e01a2d73d2770d322d7235d172c8873737a57",
+        "tools/landing_board_damage.py": "c7e3ee9d2abfa15d81d92f6ad27910d02dcef44086d1acdc761d5d365ccb962c"
+      },
+      "copied_files_sha256": {
+        "result.json": "65c7f477d4c2d166ef77b957e521e3f4d499d4d169890bdf5073f2bd20d32b6a",
+        "session.json": "83823ce298763407273f8f99e58635886f145b5176bc7189faf8c8c5cc040a97",
+        "landing.toml": "1c9c86ed2777d0785e066ab9d8cf04185998c8b660e645d9f0a04a5d150ff81f",
+        "vision-config.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+        "sitl-only.parm": "128313bddbf29064c6645a3c41ae7b6113ab93a252122302788abbc847a4644e",
+        "landing-start.json": "4c9b2cb0077e0d6e6dc753436df53e1c9acc5c98f51b072fb25e7a1685564445",
+        "landing-confirmed.json": "5696c00723a198d9b4de130cf349ce1b2326529f66326caba57d27a3f7dfd52a",
+        "guided-confirmed.json": "1dc5f00f3f28145511ab9da88a8b02f4860967d92148eb4b641876e64ee8b406",
+        "landing-trajectory.csv": "36ac842bc9bac9217cc401b76384bc21aebb04ba4c871d1c759ab0298de2c993",
+        "landing-vision.csv": "72e7f246f23794f816769f226e34d7d18e12cd89496ac388f74203fcda8660d9",
+        "landing.sdf": "92e14fbd7b2931e413c7d8319278a36962b0325644ccaf03b8246fa47963ae0b",
+        "landing-vision-status.json": "93f0fb8b92bf8084cf701b9610a185857627cba71e1a7d0168e1db50adc0ee21",
+        "bridge.log": "2e911f838efbc2856aa805c3b4e8d789c366ebb745fbaff2cf5bfc5e1e6b8335",
+        "vision.log": "2df79ea77129e3b0783b72018ddcea699fccbdf8cbbbc238baf1c9aa243cf5d4",
+        "sitl.log": "b68b2e513a5010237ab3038d12b5330735579880a52ced5b232be2a32f7a2c59",
+        "landing-at-10m.png": "6dcc7b2564f78ad6859a692cee6e8d3469a0e9f41978eb94c4ec8f063ac23ba5",
+        "landing-at-1m.png": "ec74a1a39836d32da680a7df2960dee526b3630637dc27f3699dfba3d64e696e",
+        "landing-at-30m.png": "c56b6d13f5d16437aca78f25d3a10a86027e2fbd18cae2ed460215c7ab701706",
+        "landing-at-3m.png": "9c3bdaf92f3fdc7f76706d3672113762b69af3d848859a9f6545ac6b857fe330",
+        "landing-damage-board.png": "b0544bf5c4aa8d19db51e54d256ddf9308752a1965c7cf66ba8463e475245633",
+        "landing-view.png": "5d301be3c8b6a313340435129d6ed3a588b5f391d5b25e93c4baa45d8738f30d",
+        "landing_1793425270119095198.jsonl": "5d8c20b73bd23858c4d6630050ca3542dc182c6e358e6bbec8a3e97e5987be48",
+        "board-damage.json": "cc53a8d4b449b586088def56cdb4c9c15fc5ec4f172854fd659ab06d746d6968"
+      },
+      "exporter_sha256": {
+        "plot_centered_landing.py": "810736a25aa2529cd9e7109bec568973c5bc20249cdf024002a1d676ac57a94d",
+        "plot_landing.py": "170fa238caa74d1add86a065523d3cc00d7f68dc9f7a022ff8fd1a7b3986eac0",
+        "rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6",
+        "plot_damaged_landing.py": "54d524aae98570a195fe29d8ea3ec83cd0b5d167d124294fe5ce66327dce68a4",
+        "plot_improved_landing.py": "97111aaf97ee83c4317b0433872e582a5505bada955b6b2a18b138597f3d91fd"
+      },
+      "generated_files_sha256": {
+        "flight.png": "bde20c1f631c60544581dbf5a6a318c49e13d686028a26a7084fb9ecebe6c764",
+        "control.png": "535482939efaec94fa551c8fcb7fbba15efcf29940e66f049ccfc2fbf35d813c",
+        "camera.gif": "2159b4fd59a1c2de996f6ab253ff263104a27205c2357b4676f8ac3ce3067d29",
+        "fov.png": "ad39f62925f960db996e84ae3c1810da099be40ba621d84bdda2a107def1e819"
+      },
+      "metrics": {
+        "platform_speed_mps": 0,
+        "duration_s": 69.61,
+        "first_camera_detection_time_s": 9.167000000000002,
+        "first_acquired_time_s": 11.608999999999995,
+        "first_land_confirmed_time_s": 11.700999999999993,
+        "first_guided_confirmed_time_s": 45.489999999999995,
+        "minimum_alignment_dwell_observed_s": 2.031009173,
+        "commit_camera_height_m": 0.8459275602563106,
+        "touchdown_time_s": 64.938,
+        "touchdown_error_m": 0.040499390615108884,
+        "touchdown_relative_horizontal_mps": 0.019555442849136986,
+        "touchdown_relative_vertical_mps": -0.40411377357189643,
+        "last_used_image_to_touchdown_s": 1.717000000000013,
+        "final_error_m": 0.040552080198340355,
+        "final_height_over_deck_m": 0.19500019615962505,
+        "final_contact_age_s": 0.0,
+        "mean_gps_bias_north_m": 6.888788327243695,
+        "mean_fc_bias_north_m": 6.992749830900357,
+        "measured_pad_east_mps": 0.0,
+        "hold_confirmed_time_s": null,
+        "hold_min_gear_clearance_m": null,
+        "hold_height_span_m": null,
+        "hold_horizontal_speed_mps": null,
+        "hold_vertical_speed_mps": null,
+        "descent_before_first_seen_m": null,
+        "marker_reappeared_time_s": null,
+        "mode_sequence": [
+          6.0,
+          9.0,
+          4.0,
+          9.0
+        ]
+      },
+      "board_damage": {
+        "profile": "worn",
+        "seed": 17,
+        "board_size_m": 0.8,
+        "marker_size_m": 0.64,
+        "marker_id": 0,
+        "dictionary": "DICT_5X5_1000",
+        "shape_count": 24,
+        "shapes_sha256": "1b0627ece76e0a36c108ff2d7bd498176b649c938819056f2c826446050ccbe5",
+        "shapes": [
+          {
+            "x_m": 0.17788065072883386,
+            "y_m": 0.2670869691078485,
+            "width_m": 0.008054755288702517,
+            "height_m": 0.011661074377979527,
+            "yaw_rad": 1.283151266784702,
+            "color_rgb": [
+              0.3259898117208991,
+              0.23969839097124931,
+              0.13423109894389962
+            ]
+          },
+          {
+            "x_m": -0.22610601162801713,
+            "y_m": -0.27437666830149443,
+            "width_m": 0.009378395463620164,
+            "height_m": 0.011463951961663844,
+            "yaw_rad": -1.555818673780088,
+            "color_rgb": [
+              0.3449480957824409,
+              0.253638305722383,
+              0.14203745120453448
+            ]
+          },
+          {
+            "x_m": -0.10588764748346516,
+            "y_m": 0.20087012929448594,
+            "width_m": 0.017232714803068448,
+            "height_m": 0.008015909369106695,
+            "yaw_rad": 3.131834898770439,
+            "color_rgb": [
+              0.3232179631972526,
+              0.23766026705680338,
+              0.1330897495518099
+            ]
+          },
+          {
+            "x_m": 0.181313220256137,
+            "y_m": 0.21768357123440268,
+            "width_m": 0.006112816723877722,
+            "height_m": 0.011055686155919509,
+            "yaw_rad": 0.3700285235292431,
+            "color_rgb": [
+              0.2634582196103328,
+              0.19371927912524467,
+              0.10848279631013702
+            ]
+          },
+          {
+            "x_m": -0.16819419449567105,
+            "y_m": 0.02317874335967174,
+            "width_m": 0.016354385495321803,
+            "height_m": 0.010387731810597964,
+            "yaw_rad": -1.1988347099688097,
+            "color_rgb": [
+              0.3849055492674781,
+              0.28301878622608684,
+              0.15849052028660865
+            ]
+          },
+          {
+            "x_m": 0.25507010726679474,
+            "y_m": -0.015022886758284892,
+            "width_m": 0.01794856655895112,
+            "height_m": 0.0054160714062013535,
+            "yaw_rad": 1.9616371705640256,
+            "color_rgb": [
+              0.266133484162325,
+              0.19568638541347427,
+              0.10958437583154561
+            ]
+          },
+          {
+            "x_m": 0.24358551304863124,
+            "y_m": -0.2796560964657844,
+            "width_m": 0.009210699781804086,
+            "height_m": 0.004516689933603957,
+            "yaw_rad": 1.583581563196816,
+            "color_rgb": [
+              0.3656194245578761,
+              0.2688378121749089,
+              0.150549174817949
+            ]
+          },
+          {
+            "x_m": 0.2665130269288845,
+            "y_m": -0.07259917217161826,
+            "width_m": 0.014841248944939744,
+            "height_m": 0.012677886754681017,
+            "yaw_rad": -1.6402471048688707,
+            "color_rgb": [
+              0.30323127608627237,
+              0.22296417359284731,
+              0.12485993721199451
+            ]
+          },
+          {
+            "x_m": 0.26528746459015057,
+            "y_m": 0.015612306708637835,
+            "width_m": 0.00903590945015526,
+            "height_m": 0.006672003586906046,
+            "yaw_rad": 1.7999421632088692,
+            "color_rgb": [
+              0.3307270608923039,
+              0.24318166242081168,
+              0.13618173095565456
+            ]
+          },
+          {
+            "x_m": 0.06025992960194926,
+            "y_m": 0.03221692896795908,
+            "width_m": 0.011748731558204543,
+            "height_m": 0.005294859368366912,
+            "yaw_rad": 0.9962941333864155,
+            "color_rgb": [
+              0.28121366022276206,
+              0.20677475016379562,
+              0.11579386009172556
+            ]
+          },
+          {
+            "x_m": -0.10505018309487546,
+            "y_m": -0.09739754978876006,
+            "width_m": 0.01672657065129865,
+            "height_m": 0.009783451928377259,
+            "yaw_rad": -1.428936372539908,
+            "color_rgb": [
+              0.3796479747243504,
+              0.2791529225914341,
+              0.1563256366512031
+            ]
+          },
+          {
+            "x_m": 0.14689628030739282,
+            "y_m": -0.0881576808456721,
+            "width_m": 0.010540224659629572,
+            "height_m": 0.00672502984656476,
+            "yaw_rad": 0.8363044849586863,
+            "color_rgb": [
+              0.2563278160012148,
+              0.18847633529501087,
+              0.1055467477652061
+            ]
+          },
+          {
+            "x_m": -0.11032290928301008,
+            "y_m": -0.24648270536994082,
+            "width_m": 0.017815067395674594,
+            "height_m": 0.01310041119790866,
+            "yaw_rad": -3.0117733209752124,
+            "color_rgb": [
+              0.3541418898326713,
+              0.26039844840637594,
+              0.14582313110757053
+            ]
+          },
+          {
+            "x_m": 0.10787903085550277,
+            "y_m": -0.056252605756853036,
+            "width_m": 0.014242966617048403,
+            "height_m": 0.013598153306438057,
+            "yaw_rad": 0.5664075574933709,
+            "color_rgb": [
+              0.3317291343169944,
+              0.24391848111543707,
+              0.13659434942464477
+            ]
+          },
+          {
+            "x_m": -0.17652406947813648,
+            "y_m": -0.1441772911152152,
+            "width_m": 0.006111220787974737,
+            "height_m": 0.005104077838910901,
+            "yaw_rad": -1.80710871445457,
+            "color_rgb": [
+              0.30825404126142686,
+              0.2266573832804609,
+              0.12692813463705813
+            ]
+          },
+          {
+            "x_m": 0.021447219081005275,
+            "y_m": 0.17686274942781183,
+            "width_m": 0.016882600668200205,
+            "height_m": 0.012107846849870782,
+            "yaw_rad": -2.8309335420845625,
+            "color_rgb": [
+              0.369515303286652,
+              0.2717024288872441,
+              0.1521533601768567
+            ]
+          },
+          {
+            "x_m": -0.23618051349392702,
+            "y_m": 0.15716014356065078,
+            "width_m": 0.01574520949652473,
+            "height_m": 0.010574513688467351,
+            "yaw_rad": -0.6051795540418747,
+            "color_rgb": [
+              0.380930433340249,
+              0.28009590686783015,
+              0.1568537078459849
+            ]
+          },
+          {
+            "x_m": -0.2406109905618462,
+            "y_m": 0.07917156910891271,
+            "width_m": 0.0073838602241061944,
+            "height_m": 0.009322824340903344,
+            "yaw_rad": -1.4751215042607444,
+            "color_rgb": [
+              0.2652023213634722,
+              0.19500170688490603,
+              0.10920095585554739
+            ]
+          },
+          {
+            "x_m": -0.11876176350902484,
+            "y_m": 0.1304227391992997,
+            "width_m": 0.010815392302048941,
+            "height_m": 0.007927697973284705,
+            "yaw_rad": -0.08493322138384052,
+            "color_rgb": [
+              0.27722363523383925,
+              0.2038409082601759,
+              0.11415090862569852
+            ]
+          },
+          {
+            "x_m": 0.009087255325534449,
+            "y_m": -0.031865804755002836,
+            "width_m": 0.01754340018653106,
+            "height_m": 0.011517321796613283,
+            "yaw_rad": -1.702359031570995,
+            "color_rgb": [
+              0.33034180432165167,
+              0.2428983855306262,
+              0.1360230958971507
+            ]
+          },
+          {
+            "x_m": -0.365,
+            "y_m": -0.1,
+            "width_m": 0.035,
+            "height_m": 0.073,
+            "yaw_rad": 0.13,
+            "color_rgb": [
+              0.43,
+              0.32,
+              0.19
+            ]
+          },
+          {
+            "x_m": 0.355,
+            "y_m": 0.19,
+            "width_m": 0.046,
+            "height_m": 0.039,
+            "yaw_rad": -0.22,
+            "color_rgb": [
+              0.39,
+              0.29,
+              0.17
+            ]
+          },
+          {
+            "x_m": -0.015,
+            "y_m": 0.1,
+            "width_m": 0.46,
+            "height_m": 0.004,
+            "yaw_rad": -0.23,
+            "color_rgb": [
+              0.94,
+              0.93,
+              0.88
+            ]
+          },
+          {
+            "x_m": 0.02,
+            "y_m": -0.11,
+            "width_m": 0.43,
+            "height_m": 0.006,
+            "yaw_rad": 0.29,
+            "color_rgb": [
+              0.91,
+              0.9,
+              0.85
+            ]
+          }
+        ],
+        "physics_modified": false,
+        "method": "Static deck-attached visual geometry; real Gazebo RGB before the unchanged detector",
+        "source_sha256": {
+          "tools/run_damaged_landing.py": "07c5ae9618e7abbe29b9a99f0b9e01a2d73d2770d322d7235d172c8873737a57",
+          "tools/landing_board_damage.py": "c7e3ee9d2abfa15d81d92f6ad27910d02dcef44086d1acdc761d5d365ccb962c"
+        },
+        "detector_and_controller_modified": false,
+        "reference_image_sha256": "b0544bf5c4aa8d19db51e54d256ddf9308752a1965c7cf66ba8463e475245633",
+        "world_sha256": "92e14fbd7b2931e413c7d8319278a36962b0325644ccaf03b8246fa47963ae0b"
+      },
+      "observed_flight": {
+        "ground_contact": false,
+        "deck_contact": true,
+        "autodisarmed": true
+      },
+      "approach_settings": {
+        "terminal": {
+          "enabled": true,
+          "entry_height_m": 3.0,
+          "alignment_height_m": 1.5,
+          "commit_camera_down_m": 0.65,
+          "commit_max_camera_down_m": 0.9,
+          "commit_frame_margin_norm": 0.08,
+          "commit_loss_timeout_s": 5.0
+        },
+        "LAND_SPD_MS": 0.4,
+        "PSC_ANGLE_MAX": 12
+      },
+      "fov_evidence": {
+        "fresh_measurements": 674,
+        "minimum_recorded_margin_norm": 0.006666666666666667,
+        "commit_threshold_min_m": 0.6802244156406045,
+        "commit_threshold_max_m": 0.9,
+        "note": "Recorded fresh terminal observations only; no extrapolation after loss."
+      }
+    },
+    {
+      "session": "20261103_235310_centered_visible_802d5d",
+      "source_session": "/mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261103_235310_centered_visible_802d5d",
+      "scenario": "visible",
+      "title": "Brud i wąskie rysy — platforma 1.00 m/s",
+      "status": "PASS",
+      "report_passed": true,
+      "checks": {
+        "scenario_valid": true,
+        "start_sim_time_valid": true,
+        "physical_rows_valid": true,
+        "physical_sample_timestamps_valid": true,
+        "physical_poses_fresh": true,
+        "gps_telemetry_fresh": true,
+        "gps_bias_measured_7m": true,
+        "fc_navigation_really_biased": true,
+        "final_physical_positions_aligned": true,
+        "camera_records_valid": true,
+        "only_single_id0_published": true,
+        "masked_frames_never_published": true,
+        "bridge_policy_log_present": true,
+        "no_policy_error_or_override": true,
+        "camera_acquired_id0": true,
+        "mavlink_target_sent": true,
+        "physical_deck_contact": true,
+        "fc_autodisarmed": true,
+        "remains_supported": true,
+        "final_center_error": true,
+        "persistent_recent_contact": true,
+        "touchdown_position_certified": true,
+        "touchdown_relative_speed_certified": true,
+        "platform_motion_measured": true,
+        "no_ground_contact": true,
+        "fc_mode_sequence_rtl_land_guided_land": true,
+        "final_fc_disarmed": true,
+        "first_acquired_exposure_matched": true,
+        "policy_monotonic_timestamps_valid": true,
+        "terminal_states_observed_in_order": true,
+        "terminal_modes_confirmed_by_fc": true,
+        "no_brake_during_successful_approach": true,
+        "terminal_observations_match_camera_exposures": true,
+        "image_center_matches_recorded_detection": true,
+        "stability_flags_match_measurements": true,
+        "unstable_horizontal_prevents_descent": true,
+        "stale_observation_pauses_control": true,
+        "guided_velocity_commands_sent": true,
+        "sent_velocities_match_confirmed_policy": true,
+        "continuous_stable_alignment_for_2s": true,
+        "alignment_dwell_at_1_to_2m": true,
+        "commit_has_fresh_centered_observation": true,
+        "commit_follows_stable_terminal_descent": true,
+        "physical_airborne_before_landed_state": true,
+        "fresh_visual_measurement_before_touchdown": true
+      },
+      "failed_checks": [],
+      "error": null,
+      "directory": "visible/20261103_235310_centered_visible_802d5d",
+      "source_rows": 1789,
+      "plot_rows": 1789,
+      "plot_downsampled": false,
+      "plots": {
+        "flight": "flight.png",
+        "control": "control.png",
+        "fov": "fov.png"
+      },
+      "animation": {
+        "created": true,
+        "frames": 59,
+        "decoded_frames": 667,
+        "size_px": [
+          480,
+          300
+        ],
+        "display_frame_ms": 120,
+        "nonuniform_time_lapse": true,
+        "source_sim_times_s": [
+          85.272,
+          89.563,
+          93.688,
+          97.912,
+          102.037,
+          106.228,
+          110.419,
+          114.643,
+          118.768,
+          122.992,
+          127.117,
+          131.242,
+          135.367,
+          139.624,
+          143.749,
+          148.039,
+          152.131,
+          156.388,
+          160.48,
+          164.737,
+          165.034,
+          165.43,
+          165.826,
+          166.288,
+          166.585,
+          166.981,
+          167.377,
+          167.674,
+          168.136,
+          168.532,
+          168.928,
+          169.225,
+          169.687,
+          169.984,
+          170.38,
+          170.776,
+          171.238,
+          171.535,
+          171.931,
+          172.327,
+          172.789,
+          173.086,
+          173.482,
+          173.878,
+          174.274,
+          174.736,
+          175.0,
+          175.429,
+          175.891,
+          176.188,
+          176.617,
+          177.013,
+          177.442,
+          177.739,
+          178.168,
+          178.564,
+          178.828,
+          179.29,
+          179.587
+        ],
+        "timestamp_source": "landing-vision.csv; recorded SIM >=0.1s frame-write gate",
+        "camera_avi_sha256": "4d9ee8a36177d5ef0e0de95358694d993b462e7e44e6158b1aa28a8bfdbd186a"
+      },
+      "control_clock_alignment": {
+        "method": "monotonic journal timestamp interpolated between actual camera capture_ns/SIM pairs",
+        "maximum_host_clock_gap_s": 0.25,
+        "extrapolation": false,
+        "mapped_events": 2158,
+        "unbracketed_events_omitted": 3
+      },
+      "terminal_clock_evidence": {
+        "fc_commit_clock_present": true,
+        "commit_start_fc_boot_ms": [
+          173937
+        ],
+        "maximum_logged_commit_visual_age_s": 2.949,
+        "note": "Recorded controller FC-clock fields only; host watchdog and image freshness remain separate. See raw journal."
+      },
+      "source_sha256": {
+        "gepard_landing/bridge.py": "2d14d031bc23a04ab511c648d59ca0f0e0b2cd955cf348d96ba4921b923b3e8a",
+        "gepard_landing/rtl_policy.py": "dec9f426ee1d9f89d0fd55bdd7dc66cdb82e4b2f92654e067f80bcc373e08a88",
+        "gepard_landing/terminal.py": "e975dd43b96fe723fa4ec343a560f77f5ac7e792cd68249986fafc102d97ef7c",
+        "gepard_landing/vision.py": "e304ad65e828a6b4b31ef6ed46f04b7df6ff48baf9df5a10ae8edc4bbe2227a5",
+        "gepard_landing/__init__.py": "a4bc793a21e7f30aeec8fdef5030c5b4c1b6542f183d6a2409d89ca5bd611fea",
+        "tools/run_centered_landing.py": "6581764b0bf442a083d9cb1b5bf2b159caa21c6fb91cbbe063e5171e71c96114",
+        "tools/gazebo_landing.py": "6ea2c8ef463e6b1eca2df158af57b6a1b0173edcba25c26ca2c76d37f8cbf891",
+        "tools/run_landing_vision.py": "ff2619286f8774418bd05149855862f48381689d00de21098a7e38d42c9749db",
+        "tools/centered_landing_metrics.py": "4d85be72c4c63ce1403dd28ff235c809a20316c08596b3d2d63fd9dd86935adc",
+        "tools/landing_metrics.py": "f6f89c5a997d0bbc3767a743048c890888bc39ec96c25bc9eb1f95af96517456",
+        "tools/rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6",
+        "gepard_follow/mavlink_link.py": "18fbc08d82ca47d2311403ba96721af94914ab0ff09ab233ccddc1bc26e718db",
+        "tools/gazebo_fpv.py": "5f57a72e9d0cac2b31d395a722efe5a797f1c3f83295b3d47d4a09f5b2d38bbe",
+        "config/centered-landing-vision.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+        "config/centered-landing.toml": "81e39af9205769a29bac668c96868b37482eca34f8cee4e97bf3d453006a02e0",
+        "simulation/gazebo/centered-iris.parm": "4ab8dfd691fec6be7a4dfa977f0b9e2a0f1f3b55e92ec00758e1c70b8b647a96",
+        "tools/run_damaged_landing.py": "07c5ae9618e7abbe29b9a99f0b9e01a2d73d2770d322d7235d172c8873737a57",
+        "tools/landing_board_damage.py": "c7e3ee9d2abfa15d81d92f6ad27910d02dcef44086d1acdc761d5d365ccb962c"
+      },
+      "copied_files_sha256": {
+        "result.json": "c5578ba48d1692f37e5d397041289667b4753df2090bb4fcc7797be1ae37803f",
+        "session.json": "26cbbccc41bb4006fce4aa262f3962ed48f0552f23446fd9606f79eb17bdba65",
+        "landing.toml": "3229a9c4d2012c13882337dc4f87e8dbaec6e2eede1158b7be11cd3210e42af5",
+        "vision-config.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+        "sitl-only.parm": "128313bddbf29064c6645a3c41ae7b6113ab93a252122302788abbc847a4644e",
+        "landing-start.json": "930af529c08ad1c5a345d3b12a42ba56cea65a089275c29771ee1bcf463e7288",
+        "landing-confirmed.json": "b9fe4e6298c3129ee9f5d7f1a62e712438c0ecc1f33ea9427151bbf847738681",
+        "guided-confirmed.json": "272d0167e6f64cab600451a80beadc3971f7b395d5c08550c8353aadfec8e236",
+        "landing-trajectory.csv": "b892ed3f90b1d12ef86eae8e524ce8e4eed4a1fb55ab5ad05c1ce09187eecb4c",
+        "landing-vision.csv": "fa8424a48e58fbd9929a9a8febbdce5897be4769bcc6ff4e06fe829c4d60d13c",
+        "landing.sdf": "92e14fbd7b2931e413c7d8319278a36962b0325644ccaf03b8246fa47963ae0b",
+        "landing-vision-status.json": "814e66af808226319f2d6f5af979d63804b218424d197089b19af9e1de191191",
+        "bridge.log": "6ce3e84814f6d34ea74dd8155cc4a5309ba658610275861470821ca27e6656f1",
+        "vision.log": "0d1e420c39e0f2b0178eaa4560cfa28a8df316069790b95cb4ec4a74694152c2",
+        "sitl.log": "ca387baea80a077e375a6d99e403519b374d91e2e12695f9b4af1360491bce67",
+        "landing-at-10m.png": "f6ac4ebf8d2a847aed75d8411fc84d699edf74f62d068fe2426e5fef72773f20",
+        "landing-at-1m.png": "dcd1558d7ef5561d38d9aa6e6bc02bb7d0166189f7582d8df208db46c4fb8985",
+        "landing-at-30m.png": "ba48bf6db52a80302df941ccdc7b4d445045cac3a4d0836fe09e5b0ac50db848",
+        "landing-at-3m.png": "e7f0b28c7f125a830b25f1a09f5d821e073548f3ce214ae03ec688c0117f0baf",
+        "landing-damage-board.png": "b0544bf5c4aa8d19db51e54d256ddf9308752a1965c7cf66ba8463e475245633",
+        "landing-view.png": "028a4af9a64232283ade13d4d9bc340ce47d220e6b330f0a5655b869d46410f5",
+        "landing_1793746481991027541.jsonl": "1ab8453a8a7c62ccba0796240649cc2ffe899fa8795e3b1783a8913586c37095",
+        "board-damage.json": "cc53a8d4b449b586088def56cdb4c9c15fc5ec4f172854fd659ab06d746d6968"
+      },
+      "exporter_sha256": {
+        "plot_centered_landing.py": "810736a25aa2529cd9e7109bec568973c5bc20249cdf024002a1d676ac57a94d",
+        "plot_landing.py": "170fa238caa74d1add86a065523d3cc00d7f68dc9f7a022ff8fd1a7b3986eac0",
+        "rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6",
+        "plot_damaged_landing.py": "54d524aae98570a195fe29d8ea3ec83cd0b5d167d124294fe5ce66327dce68a4",
+        "plot_improved_landing.py": "97111aaf97ee83c4317b0433872e582a5505bada955b6b2a18b138597f3d91fd"
+      },
+      "generated_files_sha256": {
+        "flight.png": "8bfaf500309079c0d6c9d288d98000f34ad9bc670c820d017a7f56915fb2404e",
+        "control.png": "1153bfdc074aec92a864f59f11bb5ebea0591c4480849552b05135c80582c947",
+        "camera.gif": "03374b238d7ee6725be26d326cb11d74e473a77a507822f9be4b562db211c901",
+        "fov.png": "4b297b3d722d43d729c8a4bd513faffab8e0fd299ffa635117e304652c0dd7a5"
+      },
+      "metrics": {
+        "platform_speed_mps": 1.0,
+        "duration_s": 92.62,
+        "first_camera_detection_time_s": 9.036999999999992,
+        "first_acquired_time_s": 11.479,
+        "first_land_confirmed_time_s": 11.539999999999992,
+        "first_guided_confirmed_time_s": 67.19999999999999,
+        "minimum_alignment_dwell_observed_s": 2.050801445,
+        "commit_camera_height_m": 0.6610241668375291,
+        "touchdown_time_s": 88.555,
+        "touchdown_error_m": 0.044634804942078735,
+        "touchdown_relative_horizontal_mps": 0.02686974949696922,
+        "touchdown_relative_vertical_mps": -0.40540911183943523,
+        "last_used_image_to_touchdown_s": 1.4399999999999977,
+        "final_error_m": 0.044923061967870284,
+        "final_height_over_deck_m": 0.19499990181962068,
+        "final_contact_age_s": 0.0,
+        "mean_gps_bias_north_m": 6.914130378977789,
+        "mean_fc_bias_north_m": 6.993959154798233,
+        "measured_pad_east_mps": 1.0000000000048317,
+        "hold_confirmed_time_s": null,
+        "hold_min_gear_clearance_m": null,
+        "hold_height_span_m": null,
+        "hold_horizontal_speed_mps": null,
+        "hold_vertical_speed_mps": null,
+        "descent_before_first_seen_m": null,
+        "marker_reappeared_time_s": null,
+        "mode_sequence": [
+          6.0,
+          9.0,
+          4.0,
+          9.0
+        ]
+      },
+      "board_damage": {
+        "profile": "worn",
+        "seed": 17,
+        "board_size_m": 0.8,
+        "marker_size_m": 0.64,
+        "marker_id": 0,
+        "dictionary": "DICT_5X5_1000",
+        "shape_count": 24,
+        "shapes_sha256": "1b0627ece76e0a36c108ff2d7bd498176b649c938819056f2c826446050ccbe5",
+        "shapes": [
+          {
+            "x_m": 0.17788065072883386,
+            "y_m": 0.2670869691078485,
+            "width_m": 0.008054755288702517,
+            "height_m": 0.011661074377979527,
+            "yaw_rad": 1.283151266784702,
+            "color_rgb": [
+              0.3259898117208991,
+              0.23969839097124931,
+              0.13423109894389962
+            ]
+          },
+          {
+            "x_m": -0.22610601162801713,
+            "y_m": -0.27437666830149443,
+            "width_m": 0.009378395463620164,
+            "height_m": 0.011463951961663844,
+            "yaw_rad": -1.555818673780088,
+            "color_rgb": [
+              0.3449480957824409,
+              0.253638305722383,
+              0.14203745120453448
+            ]
+          },
+          {
+            "x_m": -0.10588764748346516,
+            "y_m": 0.20087012929448594,
+            "width_m": 0.017232714803068448,
+            "height_m": 0.008015909369106695,
+            "yaw_rad": 3.131834898770439,
+            "color_rgb": [
+              0.3232179631972526,
+              0.23766026705680338,
+              0.1330897495518099
+            ]
+          },
+          {
+            "x_m": 0.181313220256137,
+            "y_m": 0.21768357123440268,
+            "width_m": 0.006112816723877722,
+            "height_m": 0.011055686155919509,
+            "yaw_rad": 0.3700285235292431,
+            "color_rgb": [
+              0.2634582196103328,
+              0.19371927912524467,
+              0.10848279631013702
+            ]
+          },
+          {
+            "x_m": -0.16819419449567105,
+            "y_m": 0.02317874335967174,
+            "width_m": 0.016354385495321803,
+            "height_m": 0.010387731810597964,
+            "yaw_rad": -1.1988347099688097,
+            "color_rgb": [
+              0.3849055492674781,
+              0.28301878622608684,
+              0.15849052028660865
+            ]
+          },
+          {
+            "x_m": 0.25507010726679474,
+            "y_m": -0.015022886758284892,
+            "width_m": 0.01794856655895112,
+            "height_m": 0.0054160714062013535,
+            "yaw_rad": 1.9616371705640256,
+            "color_rgb": [
+              0.266133484162325,
+              0.19568638541347427,
+              0.10958437583154561
+            ]
+          },
+          {
+            "x_m": 0.24358551304863124,
+            "y_m": -0.2796560964657844,
+            "width_m": 0.009210699781804086,
+            "height_m": 0.004516689933603957,
+            "yaw_rad": 1.583581563196816,
+            "color_rgb": [
+              0.3656194245578761,
+              0.2688378121749089,
+              0.150549174817949
+            ]
+          },
+          {
+            "x_m": 0.2665130269288845,
+            "y_m": -0.07259917217161826,
+            "width_m": 0.014841248944939744,
+            "height_m": 0.012677886754681017,
+            "yaw_rad": -1.6402471048688707,
+            "color_rgb": [
+              0.30323127608627237,
+              0.22296417359284731,
+              0.12485993721199451
+            ]
+          },
+          {
+            "x_m": 0.26528746459015057,
+            "y_m": 0.015612306708637835,
+            "width_m": 0.00903590945015526,
+            "height_m": 0.006672003586906046,
+            "yaw_rad": 1.7999421632088692,
+            "color_rgb": [
+              0.3307270608923039,
+              0.24318166242081168,
+              0.13618173095565456
+            ]
+          },
+          {
+            "x_m": 0.06025992960194926,
+            "y_m": 0.03221692896795908,
+            "width_m": 0.011748731558204543,
+            "height_m": 0.005294859368366912,
+            "yaw_rad": 0.9962941333864155,
+            "color_rgb": [
+              0.28121366022276206,
+              0.20677475016379562,
+              0.11579386009172556
+            ]
+          },
+          {
+            "x_m": -0.10505018309487546,
+            "y_m": -0.09739754978876006,
+            "width_m": 0.01672657065129865,
+            "height_m": 0.009783451928377259,
+            "yaw_rad": -1.428936372539908,
+            "color_rgb": [
+              0.3796479747243504,
+              0.2791529225914341,
+              0.1563256366512031
+            ]
+          },
+          {
+            "x_m": 0.14689628030739282,
+            "y_m": -0.0881576808456721,
+            "width_m": 0.010540224659629572,
+            "height_m": 0.00672502984656476,
+            "yaw_rad": 0.8363044849586863,
+            "color_rgb": [
+              0.2563278160012148,
+              0.18847633529501087,
+              0.1055467477652061
+            ]
+          },
+          {
+            "x_m": -0.11032290928301008,
+            "y_m": -0.24648270536994082,
+            "width_m": 0.017815067395674594,
+            "height_m": 0.01310041119790866,
+            "yaw_rad": -3.0117733209752124,
+            "color_rgb": [
+              0.3541418898326713,
+              0.26039844840637594,
+              0.14582313110757053
+            ]
+          },
+          {
+            "x_m": 0.10787903085550277,
+            "y_m": -0.056252605756853036,
+            "width_m": 0.014242966617048403,
+            "height_m": 0.013598153306438057,
+            "yaw_rad": 0.5664075574933709,
+            "color_rgb": [
+              0.3317291343169944,
+              0.24391848111543707,
+              0.13659434942464477
+            ]
+          },
+          {
+            "x_m": -0.17652406947813648,
+            "y_m": -0.1441772911152152,
+            "width_m": 0.006111220787974737,
+            "height_m": 0.005104077838910901,
+            "yaw_rad": -1.80710871445457,
+            "color_rgb": [
+              0.30825404126142686,
+              0.2266573832804609,
+              0.12692813463705813
+            ]
+          },
+          {
+            "x_m": 0.021447219081005275,
+            "y_m": 0.17686274942781183,
+            "width_m": 0.016882600668200205,
+            "height_m": 0.012107846849870782,
+            "yaw_rad": -2.8309335420845625,
+            "color_rgb": [
+              0.369515303286652,
+              0.2717024288872441,
+              0.1521533601768567
+            ]
+          },
+          {
+            "x_m": -0.23618051349392702,
+            "y_m": 0.15716014356065078,
+            "width_m": 0.01574520949652473,
+            "height_m": 0.010574513688467351,
+            "yaw_rad": -0.6051795540418747,
+            "color_rgb": [
+              0.380930433340249,
+              0.28009590686783015,
+              0.1568537078459849
+            ]
+          },
+          {
+            "x_m": -0.2406109905618462,
+            "y_m": 0.07917156910891271,
+            "width_m": 0.0073838602241061944,
+            "height_m": 0.009322824340903344,
+            "yaw_rad": -1.4751215042607444,
+            "color_rgb": [
+              0.2652023213634722,
+              0.19500170688490603,
+              0.10920095585554739
+            ]
+          },
+          {
+            "x_m": -0.11876176350902484,
+            "y_m": 0.1304227391992997,
+            "width_m": 0.010815392302048941,
+            "height_m": 0.007927697973284705,
+            "yaw_rad": -0.08493322138384052,
+            "color_rgb": [
+              0.27722363523383925,
+              0.2038409082601759,
+              0.11415090862569852
+            ]
+          },
+          {
+            "x_m": 0.009087255325534449,
+            "y_m": -0.031865804755002836,
+            "width_m": 0.01754340018653106,
+            "height_m": 0.011517321796613283,
+            "yaw_rad": -1.702359031570995,
+            "color_rgb": [
+              0.33034180432165167,
+              0.2428983855306262,
+              0.1360230958971507
+            ]
+          },
+          {
+            "x_m": -0.365,
+            "y_m": -0.1,
+            "width_m": 0.035,
+            "height_m": 0.073,
+            "yaw_rad": 0.13,
+            "color_rgb": [
+              0.43,
+              0.32,
+              0.19
+            ]
+          },
+          {
+            "x_m": 0.355,
+            "y_m": 0.19,
+            "width_m": 0.046,
+            "height_m": 0.039,
+            "yaw_rad": -0.22,
+            "color_rgb": [
+              0.39,
+              0.29,
+              0.17
+            ]
+          },
+          {
+            "x_m": -0.015,
+            "y_m": 0.1,
+            "width_m": 0.46,
+            "height_m": 0.004,
+            "yaw_rad": -0.23,
+            "color_rgb": [
+              0.94,
+              0.93,
+              0.88
+            ]
+          },
+          {
+            "x_m": 0.02,
+            "y_m": -0.11,
+            "width_m": 0.43,
+            "height_m": 0.006,
+            "yaw_rad": 0.29,
+            "color_rgb": [
+              0.91,
+              0.9,
+              0.85
+            ]
+          }
+        ],
+        "physics_modified": false,
+        "method": "Static deck-attached visual geometry; real Gazebo RGB before the unchanged detector",
+        "source_sha256": {
+          "tools/run_damaged_landing.py": "07c5ae9618e7abbe29b9a99f0b9e01a2d73d2770d322d7235d172c8873737a57",
+          "tools/landing_board_damage.py": "c7e3ee9d2abfa15d81d92f6ad27910d02dcef44086d1acdc761d5d365ccb962c"
+        },
+        "detector_and_controller_modified": false,
+        "reference_image_sha256": "b0544bf5c4aa8d19db51e54d256ddf9308752a1965c7cf66ba8463e475245633",
+        "world_sha256": "92e14fbd7b2931e413c7d8319278a36962b0325644ccaf03b8246fa47963ae0b"
+      },
+      "observed_flight": {
+        "ground_contact": false,
+        "deck_contact": true,
+        "autodisarmed": true
+      },
+      "approach_settings": {
+        "terminal": {
+          "enabled": true,
+          "entry_height_m": 3.0,
+          "alignment_height_m": 1.5,
+          "commit_camera_down_m": 0.65,
+          "commit_max_camera_down_m": 0.9,
+          "commit_frame_margin_norm": 0.08,
+          "commit_loss_timeout_s": 5.0
+        },
+        "LAND_SPD_MS": 0.4,
+        "PSC_ANGLE_MAX": 12
+      },
+      "fov_evidence": {
+        "fresh_measurements": 751,
+        "minimum_recorded_margin_norm": 0.014509442647298178,
+        "commit_threshold_min_m": 0.65,
+        "commit_threshold_max_m": 0.9,
+        "note": "Recorded fresh terminal observations only; no extrapolation after loss."
+      }
+    },
+    {
+      "session": "20261103_235623_centered_terminal-loss_b270b5",
+      "source_session": "/mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261103_235623_centered_terminal-loss_b270b5",
+      "scenario": "terminal-loss",
+      "title": "Wymuszona utrata obrazu: zatrzymanie",
+      "status": "PASS",
+      "report_passed": true,
+      "checks": {
+        "scenario_valid": true,
+        "start_sim_time_valid": true,
+        "physical_rows_valid": true,
+        "physical_sample_timestamps_valid": true,
+        "physical_poses_fresh": true,
+        "gps_telemetry_fresh": true,
+        "gps_bias_measured_7m": true,
+        "fc_navigation_really_biased": true,
+        "final_physical_positions_aligned": true,
+        "camera_records_valid": true,
+        "only_single_id0_published": true,
+        "masked_frames_never_published": true,
+        "bridge_policy_log_present": true,
+        "no_policy_error_or_override": true,
+        "camera_acquired_id0": true,
+        "mavlink_target_sent": true,
+        "tracking_and_hold_confirmed": true,
+        "hold_never_auto_resumed": true,
+        "no_physical_contact_after_loss": true,
+        "still_armed": true,
+        "hold_observed_for_5s": true,
+        "physical_descent_stopped": true,
+        "physical_horizontal_motion_stopped": true,
+        "landing_gear_clear_of_surface": true,
+        "marker_reappeared_during_latched_hold": true,
+        "fc_mode_sequence_rtl_land_guided_brake": true,
+        "first_acquired_exposure_matched": true,
+        "terminal_alignment_confirmed_before_loss": true,
+        "deliberate_loss_after_guided": true,
+        "hold_follows_terminal_loss": true,
+        "loss_before_terminal_commit": true
+      },
+      "failed_checks": [],
+      "error": null,
+      "directory": "terminal-loss/20261103_235623_centered_terminal-loss_b270b5",
+      "source_rows": 1144,
+      "plot_rows": 1144,
+      "plot_downsampled": false,
+      "plots": {
+        "flight": "flight.png",
+        "control": "control.png",
+        "fov": "fov.png"
+      },
+      "animation": {
+        "created": true,
+        "frames": 59,
+        "decoded_frames": 432,
+        "size_px": [
+          480,
+          300
+        ],
+        "display_frame_ms": 120,
+        "nonuniform_time_lapse": true,
+        "source_sim_times_s": [
+          85.009,
+          87.55,
+          89.992,
+          92.434,
+          94.843,
+          97.285,
+          99.628,
+          102.07,
+          104.446,
+          106.888,
+          109.396,
+          111.838,
+          114.214,
+          116.59,
+          118.999,
+          121.54,
+          123.85,
+          126.391,
+          128.8,
+          131.176,
+          131.638,
+          131.935,
+          132.331,
+          132.727,
+          133.189,
+          133.486,
+          133.882,
+          134.278,
+          134.74,
+          135.037,
+          135.466,
+          135.862,
+          136.126,
+          136.588,
+          137.017,
+          137.281,
+          137.677,
+          138.139,
+          138.436,
+          138.832,
+          139.228,
+          139.69,
+          139.987,
+          140.416,
+          140.812,
+          141.241,
+          141.538,
+          141.967,
+          142.363,
+          142.792,
+          143.089,
+          143.518,
+          143.848,
+          144.277,
+          144.673,
+          145.135,
+          145.432,
+          145.861,
+          146.125
+        ],
+        "timestamp_source": "landing-vision.csv; recorded SIM >=0.1s frame-write gate",
+        "camera_avi_sha256": "1a208b2e7559116cb809904c41d3492d8e6cbae93d8fdb96f4f090f48801fdd4"
+      },
+      "control_clock_alignment": {
+        "method": "monotonic journal timestamp interpolated between actual camera capture_ns/SIM pairs",
+        "maximum_host_clock_gap_s": 0.25,
+        "extrapolation": false,
+        "mapped_events": 896,
+        "unbracketed_events_omitted": 3
+      },
+      "terminal_clock_evidence": {
+        "fc_commit_clock_present": false,
+        "commit_start_fc_boot_ms": [],
+        "maximum_logged_commit_visual_age_s": null,
+        "note": "Recorded controller FC-clock fields only; host watchdog and image freshness remain separate. See raw journal."
+      },
+      "source_sha256": {
+        "gepard_landing/bridge.py": "2d14d031bc23a04ab511c648d59ca0f0e0b2cd955cf348d96ba4921b923b3e8a",
+        "gepard_landing/rtl_policy.py": "dec9f426ee1d9f89d0fd55bdd7dc66cdb82e4b2f92654e067f80bcc373e08a88",
+        "gepard_landing/terminal.py": "e975dd43b96fe723fa4ec343a560f77f5ac7e792cd68249986fafc102d97ef7c",
+        "gepard_landing/vision.py": "e304ad65e828a6b4b31ef6ed46f04b7df6ff48baf9df5a10ae8edc4bbe2227a5",
+        "gepard_landing/__init__.py": "a4bc793a21e7f30aeec8fdef5030c5b4c1b6542f183d6a2409d89ca5bd611fea",
+        "tools/run_centered_landing.py": "6581764b0bf442a083d9cb1b5bf2b159caa21c6fb91cbbe063e5171e71c96114",
+        "tools/gazebo_landing.py": "6ea2c8ef463e6b1eca2df158af57b6a1b0173edcba25c26ca2c76d37f8cbf891",
+        "tools/run_landing_vision.py": "ff2619286f8774418bd05149855862f48381689d00de21098a7e38d42c9749db",
+        "tools/centered_landing_metrics.py": "4d85be72c4c63ce1403dd28ff235c809a20316c08596b3d2d63fd9dd86935adc",
+        "tools/landing_metrics.py": "f6f89c5a997d0bbc3767a743048c890888bc39ec96c25bc9eb1f95af96517456",
+        "tools/rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6",
+        "gepard_follow/mavlink_link.py": "18fbc08d82ca47d2311403ba96721af94914ab0ff09ab233ccddc1bc26e718db",
+        "tools/gazebo_fpv.py": "5f57a72e9d0cac2b31d395a722efe5a797f1c3f83295b3d47d4a09f5b2d38bbe",
+        "config/centered-landing-vision.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+        "config/centered-landing.toml": "81e39af9205769a29bac668c96868b37482eca34f8cee4e97bf3d453006a02e0",
+        "simulation/gazebo/centered-iris.parm": "4ab8dfd691fec6be7a4dfa977f0b9e2a0f1f3b55e92ec00758e1c70b8b647a96",
+        "tools/run_damaged_landing.py": "07c5ae9618e7abbe29b9a99f0b9e01a2d73d2770d322d7235d172c8873737a57",
+        "tools/landing_board_damage.py": "c7e3ee9d2abfa15d81d92f6ad27910d02dcef44086d1acdc761d5d365ccb962c"
+      },
+      "copied_files_sha256": {
+        "result.json": "3536294a66574b900b7e0ea138b26a74d0e95139f5299504c56aea9c624a6e0f",
+        "session.json": "47d989f2e8ab1b60f88dcb9dc3620dcaa0f776243c3168b422c5bd799409d926",
+        "landing.toml": "0ead7f3b86748b45658fc029a4cfc73fd6c69664bb7befe54238f7665ec7163f",
+        "vision-config.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+        "sitl-only.parm": "128313bddbf29064c6645a3c41ae7b6113ab93a252122302788abbc847a4644e",
+        "landing-start.json": "046e3a596cf2f5f2499ddf6420654b4c1abe97608667973f83c6ada0b2a5024b",
+        "landing-confirmed.json": "d19ee50fd02a6afccad7d873a102e3b1eaefe4e2ae43ce28d88a590cf5b16502",
+        "guided-confirmed.json": "58a034596cb5b5dabe44519820bdb4bd9bcd259cf0b807a4cd4be99a7e5dcd27",
+        "landing-trajectory.csv": "5051912d3caa75586049e7b175a72920b52b71701ed7b53e9ed54e0edf464666",
+        "landing-vision.csv": "15acb313c250850be45a04b1f604c4ae709745ef8958a9270243045276266a20",
+        "landing.sdf": "a97ec29bdb96d86a38b9f9726db491a5a0058bdda223b6dd1b8e55e40687f9a8",
+        "landing-vision-status.json": "4c27c073d21c123a994b12c9bac07207a33cc628862e8a8ed680707d52453ff3",
+        "bridge.log": "67d81f056c7b0d92c14fecc2bc7d83ca656a67ec181bc4a0e8ea47a378067754",
+        "vision.log": "af4d87336a4de8ec040bc4045f43a4fb0f9c5e8535fe2c9698c96a7a13e15756",
+        "sitl.log": "9fed7e2f07a76d7b063c2fc3a7a3a032a996b707c380f7e814791611f6a48704",
+        "landing-at-10m.png": "482b29bd585ad3a23de355c8525e5700e1d921f23919213a7853de2c0bd3ab4e",
+        "landing-at-30m.png": "b01c981e7e1acc49db78b087eb5124565678974b79706d4797bf5bf6f5d4a5c6",
+        "landing-at-3m.png": "b8c30e4813c6d9747b0e225fa4b40aec6a3143121bfaa3f85d41a27c9c4ef9ab",
+        "landing-damage-board.png": "661a1ee3f6b60aa7b74e6a717374e6bc75257121a1f3f9a958a93212a425de71",
+        "landing-view.png": "6ab8a3fbc48eefd2477f2f006d375af5c9581832fcd128cca7718fc7da4f581e",
+        "landing_1793746673396186642.jsonl": "9457df486a6909c8bc4327a0499644287d32c31b6eabf0c50da83e22f61ea144",
+        "board-damage.json": "223a8bf2998407d03e9ad35ce287f06b6677165dcafa40b93bcfbd75f6d2e225"
+      },
+      "exporter_sha256": {
+        "plot_centered_landing.py": "810736a25aa2529cd9e7109bec568973c5bc20249cdf024002a1d676ac57a94d",
+        "plot_landing.py": "170fa238caa74d1add86a065523d3cc00d7f68dc9f7a022ff8fd1a7b3986eac0",
+        "rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6",
+        "plot_damaged_landing.py": "54d524aae98570a195fe29d8ea3ec83cd0b5d167d124294fe5ce66327dce68a4",
+        "plot_improved_landing.py": "97111aaf97ee83c4317b0433872e582a5505bada955b6b2a18b138597f3d91fd"
+      },
+      "generated_files_sha256": {
+        "flight.png": "fe8ba038f8df29a3c95880a3f0d293e10d0194ae28e10c2e54c58e3010724136",
+        "control.png": "7cf2313c81533ae5e87bbc8c74a10d8aa3d932c504806fe50ab3948068561073",
+        "camera.gif": "93caba7d6358689bb3824173d42d0a9534f6718848be8990572fe609c98c743e",
+        "fov.png": "ce9f3bd8998cd93d2d72ee46decaad7ec56bc4e475518c3380731b55c688fcbe"
+      },
+      "metrics": {
+        "platform_speed_mps": 0,
+        "duration_s": 59.22000000000001,
+        "first_camera_detection_time_s": 9.203000000000003,
+        "first_acquired_time_s": 11.612000000000009,
+        "first_land_confirmed_time_s": 11.690000000000012,
+        "first_guided_confirmed_time_s": 43.14,
+        "minimum_alignment_dwell_observed_s": null,
+        "commit_camera_height_m": null,
+        "touchdown_time_s": null,
+        "touchdown_error_m": null,
+        "touchdown_relative_horizontal_mps": null,
+        "touchdown_relative_vertical_mps": null,
+        "last_used_image_to_touchdown_s": null,
+        "final_error_m": 0.2373917890352628,
+        "final_height_over_deck_m": 2.7547562476158416,
+        "final_contact_age_s": null,
+        "mean_gps_bias_north_m": 6.867831154685876,
+        "mean_fc_bias_north_m": 6.990078070549535,
+        "measured_pad_east_mps": null,
+        "hold_confirmed_time_s": 44.14,
+        "hold_min_gear_clearance_m": 2.5575401311443717,
+        "hold_height_span_m": 0.01761312901904777,
+        "hold_horizontal_speed_mps": 0.0014539267948584884,
+        "hold_vertical_speed_mps": -0.0030794025095155497,
+        "descent_before_first_seen_m": null,
+        "marker_reappeared_time_s": 51.67399999999999,
+        "mode_sequence": [
+          6.0,
+          9.0,
+          4.0,
+          17.0
+        ]
+      },
+      "board_damage": {
+        "profile": "clean",
+        "seed": 17,
+        "board_size_m": 0.8,
+        "marker_size_m": 0.64,
+        "marker_id": 0,
+        "dictionary": "DICT_5X5_1000",
+        "shape_count": 0,
+        "shapes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "shapes": [],
+        "physics_modified": false,
+        "method": "Static deck-attached visual geometry; real Gazebo RGB before the unchanged detector",
+        "source_sha256": {
+          "tools/run_damaged_landing.py": "07c5ae9618e7abbe29b9a99f0b9e01a2d73d2770d322d7235d172c8873737a57",
+          "tools/landing_board_damage.py": "c7e3ee9d2abfa15d81d92f6ad27910d02dcef44086d1acdc761d5d365ccb962c"
+        },
+        "detector_and_controller_modified": false,
+        "reference_image_sha256": "661a1ee3f6b60aa7b74e6a717374e6bc75257121a1f3f9a958a93212a425de71",
+        "world_sha256": "a97ec29bdb96d86a38b9f9726db491a5a0058bdda223b6dd1b8e55e40687f9a8"
+      },
+      "observed_flight": {
+        "ground_contact": false,
+        "deck_contact": false,
+        "autodisarmed": false
+      },
+      "approach_settings": {
+        "terminal": {
+          "enabled": true,
+          "entry_height_m": 3.0,
+          "alignment_height_m": 1.5,
+          "commit_camera_down_m": 0.65,
+          "commit_max_camera_down_m": 0.9,
+          "commit_frame_margin_norm": 0.08,
+          "commit_loss_timeout_s": 5.0
+        },
+        "LAND_SPD_MS": 0.4,
+        "PSC_ANGLE_MAX": 12
+      },
+      "fov_evidence": {
+        "fresh_measurements": 29,
+        "minimum_recorded_margin_norm": 0.2535282897949219,
+        "commit_threshold_min_m": 0.7314535589727642,
+        "commit_threshold_max_m": 0.9,
+        "note": "Recorded fresh terminal observations only; no extrapolation after loss."
+      }
+    },
+    {
+      "session": "20261103_235900_centered_absent_a42d77",
+      "source_session": "/mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261103_235900_centered_absent_a42d77",
+      "scenario": "absent",
+      "title": "Brak kodu: zwykłe lądowanie z RTL",
+      "status": "PASS",
+      "report_passed": true,
+      "checks": {
+        "scenario_valid": true,
+        "start_sim_time_valid": true,
+        "physical_rows_valid": true,
+        "physical_sample_timestamps_valid": true,
+        "physical_poses_fresh": true,
+        "gps_telemetry_fresh": true,
+        "gps_bias_measured_7m": true,
+        "fc_navigation_really_biased": true,
+        "final_physical_positions_aligned": true,
+        "camera_records_valid": true,
+        "only_single_id0_published": true,
+        "masked_frames_never_published": true,
+        "bridge_policy_log_present": true,
+        "no_policy_error_or_override": true,
+        "never_seen_no_camera_target": true,
+        "never_seen_no_mavlink_target": true,
+        "never_seen_no_mode_request": true,
+        "rtl_mode_entire_trial": true,
+        "physical_leg_ground_contact": true,
+        "ground_contact_in_trial": true,
+        "no_deck_contact": true,
+        "fc_autodisarmed": true,
+        "remains_on_ground": true
+      },
+      "failed_checks": [],
+      "error": null,
+      "directory": "absent/20261103_235900_centered_absent_a42d77",
+      "source_rows": 983,
+      "plot_rows": 983,
+      "plot_downsampled": false,
+      "plots": {
+        "flight": "flight.png",
+        "control": null
+      },
+      "animation": {
+        "created": true,
+        "frames": 59,
+        "decoded_frames": 373,
+        "size_px": [
+          480,
+          300
+        ],
+        "display_frame_ms": 120,
+        "nonuniform_time_lapse": true,
+        "source_sim_times_s": [
+          85.042,
+          87.187,
+          89.068,
+          91.048,
+          93.127,
+          95.14,
+          97.087,
+          99.067,
+          101.08,
+          103.027,
+          105.04,
+          107.086,
+          108.934,
+          111.013,
+          112.993,
+          114.973,
+          116.887,
+          118.867,
+          120.946,
+          122.926,
+          123.388,
+          123.685,
+          124.081,
+          124.477,
+          124.774,
+          125.236,
+          125.632,
+          126.028,
+          126.325,
+          126.787,
+          127.084,
+          127.48,
+          127.876,
+          128.338,
+          128.635,
+          129.031,
+          129.427,
+          129.889,
+          130.186,
+          130.582,
+          130.978,
+          131.44,
+          131.737,
+          132.166,
+          132.595,
+          132.892,
+          133.321,
+          133.618,
+          134.014,
+          134.443,
+          134.872,
+          135.169,
+          135.598,
+          135.994,
+          136.423,
+          136.72,
+          137.149,
+          137.545,
+          137.842
+        ],
+        "timestamp_source": "landing-vision.csv; recorded SIM >=0.1s frame-write gate",
+        "camera_avi_sha256": "ff7784df8cb31e3d1c838eaa63f7f29bb087867a330a3d96b6bea921ee953abb"
+      },
+      "control_clock_alignment": {
+        "method": "monotonic journal timestamp interpolated between actual camera capture_ns/SIM pairs",
+        "maximum_host_clock_gap_s": 0.25,
+        "extrapolation": false,
+        "mapped_events": 253,
+        "unbracketed_events_omitted": 2
+      },
+      "terminal_clock_evidence": {
+        "fc_commit_clock_present": false,
+        "commit_start_fc_boot_ms": [],
+        "maximum_logged_commit_visual_age_s": null,
+        "note": "Recorded controller FC-clock fields only; host watchdog and image freshness remain separate. See raw journal."
+      },
+      "source_sha256": {
+        "gepard_landing/bridge.py": "2d14d031bc23a04ab511c648d59ca0f0e0b2cd955cf348d96ba4921b923b3e8a",
+        "gepard_landing/rtl_policy.py": "dec9f426ee1d9f89d0fd55bdd7dc66cdb82e4b2f92654e067f80bcc373e08a88",
+        "gepard_landing/terminal.py": "e975dd43b96fe723fa4ec343a560f77f5ac7e792cd68249986fafc102d97ef7c",
+        "gepard_landing/vision.py": "e304ad65e828a6b4b31ef6ed46f04b7df6ff48baf9df5a10ae8edc4bbe2227a5",
+        "gepard_landing/__init__.py": "a4bc793a21e7f30aeec8fdef5030c5b4c1b6542f183d6a2409d89ca5bd611fea",
+        "tools/run_centered_landing.py": "6581764b0bf442a083d9cb1b5bf2b159caa21c6fb91cbbe063e5171e71c96114",
+        "tools/gazebo_landing.py": "6ea2c8ef463e6b1eca2df158af57b6a1b0173edcba25c26ca2c76d37f8cbf891",
+        "tools/run_landing_vision.py": "ff2619286f8774418bd05149855862f48381689d00de21098a7e38d42c9749db",
+        "tools/centered_landing_metrics.py": "4d85be72c4c63ce1403dd28ff235c809a20316c08596b3d2d63fd9dd86935adc",
+        "tools/landing_metrics.py": "f6f89c5a997d0bbc3767a743048c890888bc39ec96c25bc9eb1f95af96517456",
+        "tools/rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6",
+        "gepard_follow/mavlink_link.py": "18fbc08d82ca47d2311403ba96721af94914ab0ff09ab233ccddc1bc26e718db",
+        "tools/gazebo_fpv.py": "5f57a72e9d0cac2b31d395a722efe5a797f1c3f83295b3d47d4a09f5b2d38bbe",
+        "config/centered-landing-vision.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+        "config/centered-landing.toml": "81e39af9205769a29bac668c96868b37482eca34f8cee4e97bf3d453006a02e0",
+        "simulation/gazebo/centered-iris.parm": "4ab8dfd691fec6be7a4dfa977f0b9e2a0f1f3b55e92ec00758e1c70b8b647a96"
+      },
+      "copied_files_sha256": {
+        "result.json": "1bf9d0c8ec8f03e258eb68469685c66dd0ad3bfb78510eeff25a51d4ce5803ce",
+        "session.json": "9898e36a72df6564f241cf8fdc9160de900cf71e9dcb8e16070e30b787395b04",
+        "landing.toml": "44a8b8781be3784ee4fea7df6fad3f58ca048d7345b82c3335d5c7034fecf4c9",
+        "vision-config.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+        "sitl-only.parm": "128313bddbf29064c6645a3c41ae7b6113ab93a252122302788abbc847a4644e",
+        "landing-start.json": "7fd0b65f0cff27ff944bcbf9b0d78757a2de02ac08d26d54a6c4a75a7f704919",
+        "landing-trajectory.csv": "176c32ec93cc8f6ec4ad48680d140f1ffc366a7fca537beb2c1c172a444827e6",
+        "landing-vision.csv": "f45ed0a2e218eb37920a7350b5b09852389f13042c1792c81b34ad2014ad24f1",
+        "landing.sdf": "569cf033ad1a2c610864cec4e986d7949172aaf0db6ae483bce15383b474822f",
+        "landing-vision-status.json": "8c01e37bc0271786f1024e8ddf41faedd0dcb92594215aa3080b030dc45ef791",
+        "bridge.log": "b9ee42ba3ba42b57dc6530e0f354d6519c93657f1477134612449d2e9ef3ce02",
+        "vision.log": "9d2eec045601662d8e0be3aea1ccebd05c6733ebd883cf2d6503eeb393768abd",
+        "sitl.log": "1c95b84faf1ea5a8315036af5b428aecf202d39cb53fda95b2aeeaea763f5219",
+        "landing-view.png": "42a6ed9c8358f6ff06db35e637f28b9368e80bda7908acb7e0f892e69e0013a4",
+        "landing_1793746831034405454.jsonl": "fe06b4fc7731b1523515a29488589819caf07567030545e7a035cef47531479c"
+      },
+      "exporter_sha256": {
+        "plot_centered_landing.py": "810736a25aa2529cd9e7109bec568973c5bc20249cdf024002a1d676ac57a94d",
+        "plot_landing.py": "170fa238caa74d1add86a065523d3cc00d7f68dc9f7a022ff8fd1a7b3986eac0",
+        "rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6",
+        "plot_improved_landing.py": "97111aaf97ee83c4317b0433872e582a5505bada955b6b2a18b138597f3d91fd"
+      },
+      "generated_files_sha256": {
+        "flight.png": "0e698f261acb2cdd53c23eda805a1d0769f7ecbe5483a0dafcb833f0e49d3b6d",
+        "camera.gif": "d828a60610698d37e705ae069263b0c75e16ed59bafabff3dc0c3c7ea7b33cad"
+      },
+      "metrics": {
+        "platform_speed_mps": 0,
+        "duration_s": 50.92,
+        "first_camera_detection_time_s": null,
+        "first_acquired_time_s": null,
+        "first_land_confirmed_time_s": null,
+        "first_guided_confirmed_time_s": null,
+        "minimum_alignment_dwell_observed_s": null,
+        "commit_camera_height_m": null,
+        "touchdown_time_s": 47.251999999999995,
+        "touchdown_error_m": null,
+        "touchdown_relative_horizontal_mps": null,
+        "touchdown_relative_vertical_mps": null,
+        "last_used_image_to_touchdown_s": null,
+        "final_error_m": 7.0485762449661085,
+        "final_height_over_deck_m": -0.8049999997800782,
+        "final_contact_age_s": null,
+        "mean_gps_bias_north_m": 6.876392964067139,
+        "mean_fc_bias_north_m": 6.996817324828245,
+        "measured_pad_east_mps": null,
+        "hold_confirmed_time_s": null,
+        "hold_min_gear_clearance_m": null,
+        "hold_height_span_m": null,
+        "hold_horizontal_speed_mps": null,
+        "hold_vertical_speed_mps": null,
+        "descent_before_first_seen_m": null,
+        "marker_reappeared_time_s": null,
+        "mode_sequence": [
+          6.0
+        ]
+      },
+      "observed_flight": {
+        "ground_contact": true,
+        "deck_contact": false,
+        "autodisarmed": true
+      },
+      "approach_settings": {
+        "terminal": {
+          "enabled": true,
+          "entry_height_m": 3.0,
+          "alignment_height_m": 1.5,
+          "commit_camera_down_m": 0.65,
+          "commit_max_camera_down_m": 0.9,
+          "commit_frame_margin_norm": 0.08,
+          "commit_loss_timeout_s": 5.0
+        },
+        "LAND_SPD_MS": 0.4,
+        "PSC_ANGLE_MAX": 12
+      }
+    }
+  ],
+  "scope": "Recorded Gazebo/SITL improved approach; no hardware validation",
+  "acceptance": "Original completed reports only. Precision landing, loss response and no-marker fallback assessed separately."
+}

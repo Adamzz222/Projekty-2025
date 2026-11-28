@@ -1,0 +1,23 @@
+{
+  "sim_time_s": 144.673,
+  "capture_mono_ns": 427603838076,
+  "sample_time_ns": 144673000000,
+  "frame_age_s": 0.085405017,
+  "status": "OBSERVED",
+  "marker_id": 0,
+  "forward_m": -0.22630826645793348,
+  "right_m": 0.06839697567736845,
+  "down_m": 2.60431717404638,
+  "edge_px": 235.72576853604804,
+  "reprojection_error_px": 0.0476113313259749,
+  "processing_ms": 54.010749999974905,
+  "published": true,
+  "image_masked": false,
+  "image_bounds_norm": [
+    0.4312511126200358,
+    0.43839263916015625,
+    0.5950958251953125,
+    0.700503896077474
+  ],
+  "image_margin_fraction": 0.299496103922526
+}

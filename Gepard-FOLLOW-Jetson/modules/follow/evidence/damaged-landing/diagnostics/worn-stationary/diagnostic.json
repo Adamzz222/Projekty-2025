@@ -1,0 +1,3640 @@
+{
+  "session": "20261024_220744_centered_visible_ad3b9e",
+  "rtl_start_sim_s": 86.22,
+  "all_status_counts": {
+    "MARKER_LOST": 629,
+    "OBSERVED": 922,
+    "AMBIGUOUS_POSE": 8
+  },
+  "status_intervals": [
+    {
+      "status": "MARKER_LOST",
+      "start": -1.8059999999999974,
+      "end": 9.150999999999996,
+      "count": 259
+    },
+    {
+      "status": "OBSERVED",
+      "start": 9.216999999999999,
+      "end": 9.349000000000004,
+      "count": 4
+    },
+    {
+      "status": "MARKER_LOST",
+      "start": 9.415000000000006,
+      "end": 9.415000000000006,
+      "count": 1
+    },
+    {
+      "status": "OBSERVED",
+      "start": 9.448000000000008,
+      "end": 9.613,
+      "count": 5
+    },
+    {
+      "status": "MARKER_LOST",
+      "start": 9.646,
+      "end": 9.646,
+      "count": 1
+    },
+    {
+      "status": "OBSERVED",
+      "start": 9.679000000000002,
+      "end": 9.712000000000003,
+      "count": 2
+    },
+    {
+      "status": "MARKER_LOST",
+      "start": 9.745000000000005,
+      "end": 9.811000000000007,
+      "count": 3
+    },
+    {
+      "status": "OBSERVED",
+      "start": 9.843999999999994,
+      "end": 9.843999999999994,
+      "count": 1
+    },
+    {
+      "status": "MARKER_LOST",
+      "start": 9.876999999999995,
+      "end": 9.876999999999995,
+      "count": 1
+    },
+    {
+      "status": "OBSERVED",
+      "start": 9.909999999999997,
+      "end": 10.272999999999996,
+      "count": 11
+    },
+    {
+      "status": "MARKER_LOST",
+      "start": 10.305999999999997,
+      "end": 10.305999999999997,
+      "count": 1
+    },
+    {
+      "status": "OBSERVED",
+      "start": 10.372,
+      "end": 11.064999999999998,
+      "count": 15
+    },
+    {
+      "status": "MARKER_LOST",
+      "start": 11.097999999999999,
+      "end": 11.097999999999999,
+      "count": 1
+    },
+    {
+      "status": "OBSERVED",
+      "start": 11.164000000000001,
+      "end": 12.846999999999994,
+      "count": 42
+    },
+    {
+      "status": "MARKER_LOST",
+      "start": 12.879999999999995,
+      "end": 12.879999999999995,
+      "count": 1
+    },
+    {
+      "status": "OBSERVED",
+      "start": 12.912999999999997,
+      "end": 13.408000000000001,
+      "count": 16
+    },
+    {
+      "status": "MARKER_LOST",
+      "start": 13.441000000000003,
+      "end": 13.441000000000003,
+      "count": 1
+    },
+    {
+      "status": "OBSERVED",
+      "start": 13.474000000000004,
+      "end": 13.474000000000004,
+      "count": 1
+    },
+    {
+      "status": "MARKER_LOST",
+      "start": 13.507000000000005,
+      "end": 13.507000000000005,
+      "count": 1
+    },
+    {
+      "status": "OBSERVED",
+      "start": 13.540000000000006,
+      "end": 16.015,
+      "count": 58
+    },
+    {
+      "status": "AMBIGUOUS_POSE",
+      "start": 16.048000000000002,
+      "end": 16.048000000000002,
+      "count": 1
+    },
+    {
+      "status": "OBSERVED",
+      "start": 16.114000000000004,
+      "end": 18.457000000000008,
+      "count": 61
+    },
+    {
+      "status": "AMBIGUOUS_POSE",
+      "start": 18.489999999999995,
+      "end": 18.489999999999995,
+      "count": 1
+    },
+    {
+      "status": "OBSERVED",
+      "start": 18.522999999999996,
+      "end": 19.644999999999996,
+      "count": 26
+    },
+    {
+      "status": "MARKER_LOST",
+      "start": 19.677999999999997,
+      "end": 19.677999999999997,
+      "count": 1
+    },
+    {
+      "status": "OBSERVED",
+      "start": 19.711,
+      "end": 19.843000000000004,
+      "count": 5
+    },
+    {
+      "status": "AMBIGUOUS_POSE",
+      "start": 19.876000000000005,
+      "end": 19.876000000000005,
+      "count": 1
+    },
+    {
+      "status": "OBSERVED",
+      "start": 19.909000000000006,
+      "end": 21.195999999999998,
+      "count": 30
+    },
+    {
+      "status": "AMBIGUOUS_POSE",
+      "start": 21.229,
+      "end": 21.229,
+      "count": 1
+    },
+    {
+      "status": "OBSERVED",
+      "start": 21.262,
+      "end": 21.855999999999995,
+      "count": 18
+    },
+    {
+      "status": "AMBIGUOUS_POSE",
+      "start": 21.921999999999997,
+      "end": 21.921999999999997,
+      "count": 1
+    },
+    {
+      "status": "OBSERVED",
+      "start": 21.955,
+      "end": 22.945000000000007,
+      "count": 23
+    },
+    {
+      "status": "AMBIGUOUS_POSE",
+      "start": 22.977999999999994,
+      "end": 22.977999999999994,
+      "count": 1
+    },
+    {
+      "status": "OBSERVED",
+      "start": 23.010999999999996,
+      "end": 24.793000000000006,
+      "count": 44
+    },
+    {
+      "status": "AMBIGUOUS_POSE",
+      "start": 24.826000000000008,
+      "end": 24.826000000000008,
+      "count": 1
+    },
+    {
+      "status": "OBSERVED",
+      "start": 24.858999999999995,
+      "end": 27.168999999999997,
+      "count": 55
+    },
+    {
+      "status": "AMBIGUOUS_POSE",
+      "start": 27.201999999999998,
+      "end": 27.201999999999998,
+      "count": 1
+    },
+    {
+      "status": "OBSERVED",
+      "start": 27.268,
+      "end": 48.322,
+      "count": 488
+    },
+    {
+      "status": "MARKER_LOST",
+      "start": 48.35499999999999,
+      "end": 48.652000000000015,
+      "count": 7
+    },
+    {
+      "status": "OBSERVED",
+      "start": 48.71799999999999,
+      "end": 49.411,
+      "count": 17
+    },
+    {
+      "status": "MARKER_LOST",
+      "start": 49.44399999999999,
+      "end": 65.02000000000001,
+      "count": 351
+    }
+  ],
+  "pose_rejections": [
+    {
+      "time_from_rtl_s": 16.048000000000002,
+      "sim_time_s": "102.268",
+      "capture_mono_ns": "173464683368",
+      "sample_time_ns": "102268000000",
+      "frame_age_s": "0.075078639",
+      "status": "AMBIGUOUS_POSE",
+      "marker_id": "",
+      "forward_m": "",
+      "right_m": "",
+      "down_m": "",
+      "edge_px": "",
+      "reprojection_error_px": "",
+      "processing_ms": "38.936372999984314",
+      "published": "False",
+      "image_masked": "False",
+      "image_bounds_norm": "",
+      "image_margin_fraction": ""
+    },
+    {
+      "time_from_rtl_s": 18.489999999999995,
+      "sim_time_s": "104.71",
+      "capture_mono_ns": "175966109355",
+      "sample_time_ns": "104710000000",
+      "frame_age_s": "0.065012519",
+      "status": "AMBIGUOUS_POSE",
+      "marker_id": "",
+      "forward_m": "",
+      "right_m": "",
+      "down_m": "",
+      "edge_px": "",
+      "reprojection_error_px": "",
+      "processing_ms": "23.524848999983305",
+      "published": "False",
+      "image_masked": "False",
+      "image_bounds_norm": "",
+      "image_margin_fraction": ""
+    },
+    {
+      "time_from_rtl_s": 19.876000000000005,
+      "sim_time_s": "106.096",
+      "capture_mono_ns": "177369159004",
+      "sample_time_ns": "106096000000",
+      "frame_age_s": "0.062441333",
+      "status": "AMBIGUOUS_POSE",
+      "marker_id": "",
+      "forward_m": "",
+      "right_m": "",
+      "down_m": "",
+      "edge_px": "",
+      "reprojection_error_px": "",
+      "processing_ms": "28.517939000010983",
+      "published": "False",
+      "image_masked": "False",
+      "image_bounds_norm": "",
+      "image_margin_fraction": ""
+    },
+    {
+      "time_from_rtl_s": 21.229,
+      "sim_time_s": "107.449",
+      "capture_mono_ns": "178740934332",
+      "sample_time_ns": "107449000000",
+      "frame_age_s": "0.060667675",
+      "status": "AMBIGUOUS_POSE",
+      "marker_id": "",
+      "forward_m": "",
+      "right_m": "",
+      "down_m": "",
+      "edge_px": "",
+      "reprojection_error_px": "",
+      "processing_ms": "27.851085999998304",
+      "published": "False",
+      "image_masked": "False",
+      "image_bounds_norm": "",
+      "image_margin_fraction": ""
+    },
+    {
+      "time_from_rtl_s": 21.921999999999997,
+      "sim_time_s": "108.142",
+      "capture_mono_ns": "179440485192",
+      "sample_time_ns": "108142000000",
+      "frame_age_s": "0.033576211",
+      "status": "AMBIGUOUS_POSE",
+      "marker_id": "",
+      "forward_m": "",
+      "right_m": "",
+      "down_m": "",
+      "edge_px": "",
+      "reprojection_error_px": "",
+      "processing_ms": "25.084881999987374",
+      "published": "False",
+      "image_masked": "False",
+      "image_bounds_norm": "",
+      "image_margin_fraction": ""
+    },
+    {
+      "time_from_rtl_s": 22.977999999999994,
+      "sim_time_s": "109.198",
+      "capture_mono_ns": "180516159403",
+      "sample_time_ns": "109198000000",
+      "frame_age_s": "0.066556173",
+      "status": "AMBIGUOUS_POSE",
+      "marker_id": "",
+      "forward_m": "",
+      "right_m": "",
+      "down_m": "",
+      "edge_px": "",
+      "reprojection_error_px": "",
+      "processing_ms": "30.709415000018225",
+      "published": "False",
+      "image_masked": "False",
+      "image_bounds_norm": "",
+      "image_margin_fraction": ""
+    },
+    {
+      "time_from_rtl_s": 24.826000000000008,
+      "sim_time_s": "111.046",
+      "capture_mono_ns": "182388631420",
+      "sample_time_ns": "111046000000",
+      "frame_age_s": "0.063151455",
+      "status": "AMBIGUOUS_POSE",
+      "marker_id": "",
+      "forward_m": "",
+      "right_m": "",
+      "down_m": "",
+      "edge_px": "",
+      "reprojection_error_px": "",
+      "processing_ms": "26.361785000005966",
+      "published": "False",
+      "image_masked": "False",
+      "image_bounds_norm": "",
+      "image_margin_fraction": ""
+    },
+    {
+      "time_from_rtl_s": 27.201999999999998,
+      "sim_time_s": "113.422",
+      "capture_mono_ns": "184796835466",
+      "sample_time_ns": "113422000000",
+      "frame_age_s": "0.060869522",
+      "status": "AMBIGUOUS_POSE",
+      "marker_id": "",
+      "forward_m": "",
+      "right_m": "",
+      "down_m": "",
+      "edge_px": "",
+      "reprojection_error_px": "",
+      "processing_ms": "31.82731100000069",
+      "published": "False",
+      "image_masked": "False",
+      "image_bounds_norm": "",
+      "image_margin_fraction": ""
+    }
+  ],
+  "mode_changes": [
+    {
+      "t": "0.0",
+      "mode": "6",
+      "drone_z": "30.19444542421064",
+      "error_m": "37.031414987223805"
+    },
+    {
+      "t": "11.719999999999999",
+      "mode": "9",
+      "drone_z": "30.186192917063927",
+      "error_m": "10.259835469263543"
+    },
+    {
+      "t": "48.80000000000001",
+      "mode": "4",
+      "drone_z": "2.7557305221142814",
+      "error_m": "0.1685514538874019"
+    },
+    {
+      "t": "49.93000000000001",
+      "mode": "17",
+      "drone_z": "2.651862832668442",
+      "error_m": "0.6022042945249486"
+    }
+  ],
+  "frame_count": 472,
+  "frames": [
+    {
+      "name": "before_terminal_loss",
+      "avi_index": 363,
+      "simulation_time_s": 135.631,
+      "time_from_rtl_s": 49.411,
+      "original_vision_row": {
+        "sim_time_s": "135.631",
+        "capture_mono_ns": "208123237579",
+        "sample_time_ns": "135631000000",
+        "frame_age_s": "0.048919671",
+        "status": "OBSERVED",
+        "marker_id": "0",
+        "forward_m": "-0.504829674926476",
+        "right_m": "0.027935821279163196",
+        "down_m": "1.4585141968404414",
+        "edge_px": "413.9492258554185",
+        "reprojection_error_px": "0.08361423546051826",
+        "processing_ms": "27.128779999998187",
+        "published": "True",
+        "image_masked": "False",
+        "image_bounds_norm": "[0.38026866912841795, 0.5717831929524739, 0.6352954228719075, 0.9922163899739583]",
+        "image_margin_fraction": "0.007783610026041665"
+      },
+      "image": "before_terminal_loss.png"
+    },
+    {
+      "name": "first_clipped_recorded_frame",
+      "avi_index": 364,
+      "simulation_time_s": 135.796,
+      "time_from_rtl_s": 49.57599999999999,
+      "original_vision_row": {
+        "sim_time_s": "135.796",
+        "capture_mono_ns": "208290604668",
+        "sample_time_ns": "135796000000",
+        "frame_age_s": "0.044283107",
+        "status": "MARKER_LOST",
+        "marker_id": "",
+        "forward_m": "",
+        "right_m": "",
+        "down_m": "",
+        "edge_px": "",
+        "reprojection_error_px": "",
+        "processing_ms": "30.57432800000015",
+        "published": "False",
+        "image_masked": "False",
+        "image_bounds_norm": "",
+        "image_margin_fraction": ""
+      },
+      "image": "first_clipped_recorded_frame.png"
+    }
+  ],
+  "control_states": [
+    {
+      "t": -1.7892116828737525,
+      "state": "IDLE",
+      "reason": "FC heartbeat unavailable, stale, incompatible or RX not drained"
+    },
+    {
+      "t": 0.06087194410464432,
+      "state": "SEARCHING",
+      "reason": "RTL continues normal descent until a marker is first seen"
+    },
+    {
+      "t": 11.691057563569696,
+      "state": "LAND_REQUESTED",
+      "reason": "first fresh exposure published; requesting precision LAND"
+    },
+    {
+      "t": 11.723278422487331,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat"
+    },
+    {
+      "t": 48.75222998362587,
+      "state": "ALIGN_REQUESTED",
+      "reason": "terminal height reached; requesting GUIDED centring"
+    },
+    {
+      "t": 48.76339939320703,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent"
+    },
+    {
+      "t": 49.90034986719753,
+      "state": "HOLD_REQUESTED",
+      "reason": "terminal camera observation lost; requesting latched BRAKE"
+    },
+    {
+      "t": 50.09299584148956,
+      "state": "HOLD",
+      "reason": "BRAKE confirmed; target reappearance cannot resume descent"
+    }
+  ],
+  "control_near_loss": [
+    {
+      "t": 45.00896794644018,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -1.0626797844931941,
+        -5.248621301655864,
+        179.4085652683466
+      ],
+      "angular_rates_deg_s": [
+        8.61671308611515,
+        42.68103250070928,
+        -0.1334797322471279
+      ],
+      "height_m": 2.927800202377923,
+      "camera_down_m": 2.7784548241711673,
+      "relative_ned_m": [
+        -0.16385558493656077,
+        0.02698212554682955,
+        2.927800202377923
+      ],
+      "image_center_error_norm": [
+        -0.01379206975301106,
+        -0.1267867024739583
+      ]
+    },
+    {
+      "t": 45.06115888206197,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -0.6202246123714108,
+        -3.025527488618705,
+        179.3800014172376
+      ],
+      "angular_rates_deg_s": [
+        8.993701962259419,
+        45.07070737052705,
+        0.04238350492479103
+      ],
+      "height_m": 2.910539745415772,
+      "camera_down_m": 2.7607576038729085,
+      "relative_ned_m": [
+        -0.08253485131717242,
+        0.009536510013090423,
+        2.910539745415772
+      ],
+      "image_center_error_norm": [
+        -0.00698774655659995,
+        -0.06926069895426434
+      ]
+    },
+    {
+      "t": 45.1028322761571,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -0.1606339230248805,
+        -0.7283640092924608,
+        179.36019386864456
+      ],
+      "angular_rates_deg_s": [
+        9.292540667694048,
+        46.21022539580072,
+        0.029265819798877418
+      ],
+      "height_m": 2.9000101759138457,
+      "camera_down_m": 2.7500228855001354,
+      "relative_ned_m": [
+        -0.09741199407133767,
+        0.011809620295536383,
+        2.9000101759138457
+      ],
+      "image_center_error_norm": [
+        -0.0033890247344970925,
+        -0.03955801645914714
+      ]
+    },
+    {
+      "t": 45.15420434753634,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        0.3000994356254518,
+        1.5940323232619262,
+        179.36038511394133
+      ],
+      "angular_rates_deg_s": [
+        9.343154076991135,
+        46.441471695435254,
+        -0.08906720090148688
+      ],
+      "height_m": 2.878797330455263,
+      "camera_down_m": 2.728857434513157,
+      "relative_ned_m": [
+        -0.008727202168947373,
+        -0.006619353275320761,
+        2.878797330455263
+      ],
+      "image_center_error_norm": [
+        0.003884983062744096,
+        0.021130727132161464
+      ]
+    },
+    {
+      "t": 45.216333037983325,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        0.7595495324648284,
+        3.9016140822282614,
+        179.37878564356532
+      ],
+      "angular_rates_deg_s": [
+        9.278608789334514,
+        45.92824103591674,
+        0.09007470716491665
+      ],
+      "height_m": 2.8675588830960885,
+      "camera_down_m": 2.7179196783876582,
+      "relative_ned_m": [
+        -0.023678862404724166,
+        -0.003689229277125769,
+        2.8675588830960885
+      ],
+      "image_center_error_norm": [
+        0.0073083877563476785,
+        0.05123995463053388
+      ]
+    },
+    {
+      "t": 45.257953248746524,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        1.217604696568362,
+        6.1638316457180755,
+        179.41434360838443
+      ],
+      "angular_rates_deg_s": [
+        9.143423123960684,
+        44.93979313470542,
+        0.10742645590579025
+      ],
+      "height_m": 2.8473383207597585,
+      "camera_down_m": 2.6982391535455754,
+      "relative_ned_m": [
+        0.06256707662404448,
+        -0.021823207780086937,
+        2.8473383207597585
+      ],
+      "image_center_error_norm": [
+        0.014553181330362985,
+        0.11162368774414055
+      ]
+    },
+    {
+      "t": 45.3098741262501,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        1.6482192021553992,
+        8.292333742052904,
+        179.46849334812427
+      ],
+      "angular_rates_deg_s": [
+        8.245567436805826,
+        41.38737418134136,
+        0.2032912691766001
+      ],
+      "height_m": 2.8409713192261807,
+      "camera_down_m": 2.6926009666991777,
+      "relative_ned_m": [
+        0.05111767716799209,
+        -0.018985338404073612,
+        2.8409713192261807
+      ],
+      "image_center_error_norm": [
+        0.017979335784912065,
+        0.1408573404947917
+      ]
+    },
+    {
+      "t": 45.36150052831585,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.0205150980096347,
+        10.136635935891734,
+        179.52473312575017
+      ],
+      "angular_rates_deg_s": [
+        6.779779385730295,
+        34.98556423078805,
+        -0.03353210002877019
+      ],
+      "height_m": 2.820000057757816,
+      "camera_down_m": 2.6724332350816424,
+      "relative_ned_m": [
+        0.12716416753969922,
+        -0.03591029594029324,
+        2.820000057757816
+      ],
+      "image_center_error_norm": [
+        0.024721622467041016,
+        0.19410708109537755
+      ]
+    },
+    {
+      "t": 45.41351977869297,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.325143029096084,
+        11.608008093500574,
+        179.5841967526643
+      ],
+      "angular_rates_deg_s": [
+        5.256478580522317,
+        27.258921269947585,
+        0.06020280812879977
+      ],
+      "height_m": 2.807135453547406,
+      "camera_down_m": 2.6603243541168196,
+      "relative_ned_m": [
+        0.12441691879126093,
+        -0.035316707028199015,
+        2.807135453547406
+      ],
+      "image_center_error_norm": [
+        0.027599811553955078,
+        0.2168124389648438
+      ]
+    },
+    {
+      "t": 45.46543394877494,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.5536894830177617,
+        12.687679147492938,
+        179.63132505793737
+      ],
+      "angular_rates_deg_s": [
+        3.739572539924763,
+        19.48872731541183,
+        0.06098018237392507
+      ],
+      "height_m": 2.787632687176482,
+      "camera_down_m": 2.6414407438437677,
+      "relative_ned_m": [
+        0.1782000899606907,
+        -0.04673104178162488,
+        2.787632687176482
+      ],
+      "image_center_error_norm": [
+        0.03229354222615566,
+        0.2529168955485026
+      ]
+    },
+    {
+      "t": 45.50692830969114,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.717116699949126,
+        13.401979477119227,
+        179.665257437734
+      ],
+      "angular_rates_deg_s": [
+        2.5105472334556107,
+        12.399343565454496,
+        -0.007867624201807607
+      ],
+      "height_m": 2.7756702412414938,
+      "camera_down_m": 2.629919104596571,
+      "relative_ned_m": [
+        0.1813289137431181,
+        -0.04802103072038533,
+        2.7756702412414938
+      ],
+      "image_center_error_norm": [
+        0.03432509104410808,
+        0.26594095865885414
+      ]
+    },
+    {
+      "t": 45.55902357564317,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.827015084024866,
+        13.801579694510822,
+        179.69308362841264
+      ],
+      "angular_rates_deg_s": [
+        1.6868346371234182,
+        6.472839222166384,
+        0.24657879366074595
+      ],
+      "height_m": 2.7553681372427006,
+      "camera_down_m": 2.6098762621002485,
+      "relative_ned_m": [
+        0.2091538273197313,
+        -0.05296099230581752,
+        2.7553681372427006
+      ],
+      "image_center_error_norm": [
+        0.03649140993754074,
+        0.28305742899576825
+      ]
+    },
+    {
+      "t": 45.61113585331351,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.8946185888823597,
+        13.963076956114834,
+        179.7072357803729
+      ],
+      "angular_rates_deg_s": [
+        0.9950053097013557,
+        2.224342030107978,
+        0.21692480700762157
+      ],
+      "height_m": 2.7458245891582704,
+      "camera_down_m": 2.6004426043997393,
+      "relative_ned_m": [
+        0.21214795848697654,
+        -0.05375280951899733,
+        2.7458245891582704
+      ],
+      "image_center_error_norm": [
+        0.03746266365051265,
+        0.2872078959147135
+      ]
+    },
+    {
+      "t": 45.6630914251116,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.91768371082267,
+        13.8965304230314,
+        179.7036157801128
+      ],
+      "angular_rates_deg_s": [
+        0.1472680965928118,
+        -2.9794040749272552,
+        0.1250040944771635
+      ],
+      "height_m": 2.7248690823575394,
+      "camera_down_m": 2.579448182888529,
+      "relative_ned_m": [
+        0.21606539592760454,
+        -0.05476958537389551,
+        2.7248690823575394
+      ],
+      "image_center_error_norm": [
+        0.03805820147196448,
+        0.28834340413411463
+      ]
+    },
+    {
+      "t": 45.70488297829612,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.8634174309800953,
+        13.490133313641996,
+        179.6801335897463
+      ],
+      "angular_rates_deg_s": [
+        -1.406277573332563,
+        -10.237208763872879,
+        -0.10876000365048896
+      ],
+      "height_m": 2.7137892165836144,
+      "camera_down_m": 2.5681098150235417,
+      "relative_ned_m": [
+        0.22206519994367058,
+        -0.05662945784677853,
+        2.7137892165836144
+      ],
+      "image_center_error_norm": [
+        0.03775213559468593,
+        0.2840184020996094
+      ]
+    },
+    {
+      "t": 45.7569438870576,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.7188432437052583,
+        12.683793623628848,
+        179.64838687048407
+      ],
+      "angular_rates_deg_s": [
+        -3.1814957120895926,
+        -18.296620248623654,
+        0.09778818520293618
+      ],
+      "height_m": 2.6944127422410262,
+      "camera_down_m": 2.548237969000063,
+      "relative_ned_m": [
+        0.2028314533241059,
+        -0.053748503183788376,
+        2.6944127422410262
+      ],
+      "image_center_error_norm": [
+        0.0358426570892334,
+        0.26449846903483065
+      ]
+    },
+    {
+      "t": 45.80910594415725,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.486449685733571,
+        11.461943644326205,
+        179.59558950819988
+      ],
+      "angular_rates_deg_s": [
+        -4.931088795349733,
+        -26.108087328766505,
+        -0.14721226780047486
+      ],
+      "height_m": 2.680524476507123,
+      "camera_down_m": 2.53365434708866,
+      "relative_ned_m": [
+        0.21622560462986218,
+        -0.055917305069539944,
+        2.680524476507123
+      ],
+      "image_center_error_norm": [
+        0.03388161659240718,
+        0.24905662536621098
+      ]
+    },
+    {
+      "t": 45.8611793169898,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.18176689969035,
+        9.908548598748327,
+        179.53097591865156
+      ],
+      "angular_rates_deg_s": [
+        -6.396048259101577,
+        -32.82999409477246,
+        0.30185297997314686
+      ],
+      "height_m": 2.66378902337859,
+      "camera_down_m": 2.5161335896544625,
+      "relative_ned_m": [
+        0.17055261848482844,
+        -0.047016794148065796,
+        2.66378902337859
+      ],
+      "image_center_error_norm": [
+        0.02891915639241538,
+        0.20879648844401044
+      ]
+    },
+    {
+      "t": 45.913009347542946,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        1.8194770175267716,
+        8.065046390816036,
+        179.47066534828033
+      ],
+      "angular_rates_deg_s": [
+        -7.504165770326575,
+        -38.33180367877152,
+        -0.010819099686579533
+      ],
+      "height_m": 2.647655109680225,
+      "camera_down_m": 2.499213573298427,
+      "relative_ned_m": [
+        0.18483705574931591,
+        -0.050148923128721046,
+        2.647655109680225
+      ],
+      "image_center_error_norm": [
+        0.026046371459960915,
+        0.18454635620117188
+      ]
+    },
+    {
+      "t": 45.93429228738263,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        1.4102769692567227,
+        5.994031008517443,
+        179.4031420981456
+      ],
+      "angular_rates_deg_s": [
+        -8.292683789247867,
+        -42.42511555779266,
+        0.023378543579870216
+      ],
+      "height_m": 2.635161363910689,
+      "camera_down_m": 2.486026634854948,
+      "relative_ned_m": [
+        0.20159334759105035,
+        -0.05383027199419224,
+        2.635161363910689
+      ],
+      "image_center_error_norm": [
+        0.022671095530192087,
+        0.15794812520345047
+      ]
+    },
+    {
+      "t": 45.96610698233248,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        1.4102769692567227,
+        5.994031008517443,
+        179.4031420981456
+      ],
+      "angular_rates_deg_s": [
+        -8.292683789247867,
+        -42.42511555779266,
+        0.023378543579870216
+      ],
+      "height_m": 2.6313273732392886,
+      "camera_down_m": 2.482192644183548,
+      "relative_ned_m": [
+        0.11857326504333365,
+        -0.036294085608756424,
+        2.6313273732392886
+      ],
+      "image_center_error_norm": [
+        0.019515530268351178,
+        0.13013392130533852
+      ]
+    },
+    {
+      "t": 46.00786963029837,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        0.9701202625123546,
+        3.7757584552606676,
+        179.36124571777674
+      ],
+      "angular_rates_deg_s": [
+        -8.752411015676731,
+        -44.946432078578674,
+        0.06090912572819446
+      ],
+      "height_m": 2.620327525895186,
+      "camera_down_m": 2.47067456726379,
+      "relative_ned_m": [
+        0.13170899486055979,
+        -0.03986368598897214,
+        2.620327525895186
+      ],
+      "image_center_error_norm": [
+        0.016094732284545943,
+        0.10066652933756504
+      ]
+    },
+    {
+      "t": 46.03967643720439,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        0.5048393452363293,
+        1.480750540947797,
+        179.33169831942726
+      ],
+      "angular_rates_deg_s": [
+        -9.348411615104752,
+        -46.15246248598992,
+        0.12348276322103574
+      ],
+      "height_m": 2.6093286013430816,
+      "camera_down_m": 2.459384512563728,
+      "relative_ned_m": [
+        0.14466372308710432,
+        -0.042457181010643594,
+        2.6093286013430816
+      ],
+      "image_center_error_norm": [
+        0.01256318092346187,
+        0.07025934855143234
+      ]
+    },
+    {
+      "t": 46.06088292787551,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        0.5048393452363293,
+        1.480750540947797,
+        179.33169831942726
+      ],
+      "angular_rates_deg_s": [
+        -9.348411615104752,
+        -46.15246248598992,
+        0.12348276322103574
+      ],
+      "height_m": 2.600685283584039,
+      "camera_down_m": 2.450741194804685,
+      "relative_ned_m": [
+        0.05168372181998765,
+        -0.021887385808682987,
+        2.600685283584039
+      ],
+      "image_center_error_norm": [
+        0.008814064661661791,
+        0.039638697306315085
+      ]
+    },
+    {
+      "t": 46.10636734664105,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        0.028987139409602302,
+        -0.8454413490727072,
+        179.323010318803
+      ],
+      "angular_rates_deg_s": [
+        -9.56436255986669,
+        -46.58430119626398,
+        0.1607898567772404
+      ],
+      "height_m": 2.5906432418703718,
+      "camera_down_m": 2.4406595906477344,
+      "relative_ned_m": [
+        0.0623867884481281,
+        -0.02505422413929656,
+        2.5906432418703718
+      ],
+      "image_center_error_norm": [
+        0.005196142196655318,
+        0.008323415120442657
+      ]
+    },
+    {
+      "t": 46.12438573290225,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        0.028987139409602302,
+        -0.8454413490727072,
+        179.323010318803
+      ],
+      "angular_rates_deg_s": [
+        -9.56436255986669,
+        -46.58430119626398,
+        0.1607898567772404
+      ],
+      "height_m": 2.5815155213803935,
+      "camera_down_m": 2.431531870157756,
+      "relative_ned_m": [
+        -0.03131430593702788,
+        -0.004164602824200498,
+        2.5815155213803935
+      ],
+      "image_center_error_norm": [
+        0.0014105319976807085,
+        -0.02304585774739587
+      ]
+    },
+    {
+      "t": 46.16346984873882,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -0.45240750479443226,
+        -3.16571754822004,
+        179.33163001753556
+      ],
+      "angular_rates_deg_s": [
+        -9.61703697874583,
+        -46.201281263082585,
+        0.2177442029243983
+      ],
+      "height_m": 2.5713030197045885,
+      "camera_down_m": 2.4215365906887882,
+      "relative_ned_m": [
+        -0.02046452891433659,
+        -0.0072866780135877555,
+        2.5713030197045885
+      ],
+      "image_center_error_norm": [
+        -0.0023214181264241684,
+        -0.054580332438151025
+      ]
+    },
+    {
+      "t": 46.20513339407672,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -0.93195679396832,
+        -5.446536705027561,
+        179.35496194374034
+      ],
+      "angular_rates_deg_s": [
+        -9.586322471821928,
+        -45.2820675743931,
+        -0.15924771478848523
+      ],
+      "height_m": 2.562763878682082,
+      "camera_down_m": 2.4134608517158385,
+      "relative_ned_m": [
+        -0.010567529028228495,
+        -0.00913042104654365,
+        2.562763878682082
+      ],
+      "image_center_error_norm": [
+        -0.006156524022420229,
+        -0.0858806355794271
+      ]
+    },
+    {
+      "t": 46.23671857887803,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -1.3937881455483716,
+        -7.617645948291752,
+        179.4040983246294
+      ],
+      "angular_rates_deg_s": [
+        -8.919302419177763,
+        -42.36501330819113,
+        0.2687339262962839
+      ],
+      "height_m": 2.555907478318881,
+      "camera_down_m": 2.4072752525974783,
+      "relative_ned_m": [
+        -0.004377953807810864,
+        -0.010777634310270151,
+        2.555907478318881
+      ],
+      "image_center_error_norm": [
+        -0.009959046045939113,
+        -0.11706631978352866
+      ]
+    },
+    {
+      "t": 46.26853042302394,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -1.3937881455483716,
+        -7.617645948291752,
+        179.4040983246294
+      ],
+      "angular_rates_deg_s": [
+        -8.919302419177763,
+        -42.36501330819113,
+        0.2687339262962839
+      ],
+      "height_m": 2.541973282848558,
+      "camera_down_m": 2.393341057127156,
+      "relative_ned_m": [
+        -0.09196672087959845,
+        0.008754627360324396,
+        2.541973282848558
+      ],
+      "image_center_error_norm": [
+        -0.013756672541300474,
+        -0.14752625783284506
+      ]
+    },
+    {
+      "t": 46.3086932470389,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -1.8040335329265498,
+        -9.529764236625992,
+        179.45884912101621
+      ],
+      "angular_rates_deg_s": [
+        -7.660331215509747,
+        -36.453378713612956,
+        0.003577565041845409
+      ],
+      "height_m": 2.533597734738912,
+      "camera_down_m": 2.3857410973909587,
+      "relative_ned_m": [
+        -0.08766064090608444,
+        0.008527310989773329,
+        2.533597734738912
+      ],
+      "image_center_error_norm": [
+        -0.01721517244974774,
+        -0.1763958994547526
+      ]
+    },
+    {
+      "t": 46.32947677460722,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -2.144462967764679,
+        -11.089680405313938,
+        179.5117830870838
+      ],
+      "angular_rates_deg_s": [
+        -6.228535308386076,
+        -29.056218955692035,
+        0.0045716310404533295
+      ],
+      "height_m": 2.524630564039853,
+      "camera_down_m": 2.3775345554740337,
+      "relative_ned_m": [
+        -0.0932088494562921,
+        0.008900040382010685,
+        2.524630564039853
+      ],
+      "image_center_error_norm": [
+        -0.020803213119506836,
+        -0.2034148724873861
+      ]
+    },
+    {
+      "t": 46.36063978252029,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -2.144462967764679,
+        -11.089680405313938,
+        179.5117830870838
+      ],
+      "angular_rates_deg_s": [
+        -6.228535308386076,
+        -29.056218955692035,
+        0.0045716310404533295
+      ],
+      "height_m": 2.5121931973327136,
+      "camera_down_m": 2.3650971887668946,
+      "relative_ned_m": [
+        -0.1581196920110821,
+        0.023482245671895094,
+        2.5121931973327136
+      ],
+      "image_center_error_norm": [
+        -0.023955154418945357,
+        -0.22761318842569989
+      ]
+    },
+    {
+      "t": 46.41218606418017,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -2.4084333440429817,
+        -12.25960131013062,
+        179.56541373244676
+      ],
+      "angular_rates_deg_s": [
+        -4.71865411734988,
+        -21.22000097754435,
+        0.20376287239444832
+      ],
+      "height_m": 2.4902249128365757,
+      "camera_down_m": 2.343775062288275,
+      "relative_ned_m": [
+        -0.20815373733158293,
+        0.034991945762535684,
+        2.4902249128365757
+      ],
+      "image_center_error_norm": [
+        -0.029385312398274743,
+        -0.2666542243957519
+      ]
+    },
+    {
+      "t": 46.45234732479886,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -2.5939449104385246,
+        -13.055224433336019,
+        179.6045370560126
+      ],
+      "angular_rates_deg_s": [
+        -3.2953912509336707,
+        -13.911279362770397,
+        0.21948447375993674
+      ],
+      "height_m": 2.4806420845182235,
+      "camera_down_m": 2.334668889131312,
+      "relative_ned_m": [
+        -0.20946258213394753,
+        0.03511573572403161,
+        2.4806420845182235
+      ],
+      "image_center_error_norm": [
+        -0.031261984507242824,
+        -0.28106207529703775
+      ]
+    },
+    {
+      "t": 46.51345572511643,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -2.7165852258543346,
+        -13.525558089772266,
+        179.6257926047097
+      ],
+      "angular_rates_deg_s": [
+        -2.0398197739250294,
+        -7.705661473483829,
+        0.02830974005742108
+      ],
+      "height_m": 2.458885061972496,
+      "camera_down_m": 2.3132091036806517,
+      "relative_ned_m": [
+        -0.23485754752882315,
+        0.04113365147608991,
+        2.458885061972496
+      ],
+      "image_center_error_norm": [
+        -0.03409778277079267,
+        -0.3001088619232178
+      ]
+    },
+    {
+      "t": 46.564305833775634,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -2.792144833877835,
+        -13.735237213328842,
+        179.644848832494
+      ],
+      "angular_rates_deg_s": [
+        -1.1935041606385604,
+        -3.0649897603221,
+        0.4879766220317728
+      ],
+      "height_m": 2.4515554484967135,
+      "camera_down_m": 2.306017940392751,
+      "relative_ned_m": [
+        -0.2370250843245073,
+        0.04125938741423621,
+        2.4515554484967135
+      ],
+      "image_center_error_norm": [
+        -0.0348754723866781,
+        -0.3050012429555257
+      ]
+    },
+    {
+      "t": 46.60665105033542,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -2.821330659088123,
+        -13.729558764807622,
+        179.64460294568389
+      ],
+      "angular_rates_deg_s": [
+        -0.3684266203698496,
+        1.6574629027016594,
+        0.026107050740838248
+      ],
+      "height_m": 2.4341815347782516,
+      "camera_down_m": 2.2886441364239136,
+      "relative_ned_m": [
+        -0.23900905802984207,
+        0.0418980931573181,
+        2.4341815347782516
+      ],
+      "image_center_error_norm": [
+        -0.03561104138692217,
+        -0.30706448554992677
+      ]
+    },
+    {
+      "t": 46.65782543619851,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -2.769498914797835,
+        -13.391664183925213,
+        179.63178951080096
+      ],
+      "angular_rates_deg_s": [
+        1.3140695926505677,
+        8.747550482308622,
+        0.2321488984611833
+      ],
+      "height_m": 2.420970295855283,
+      "camera_down_m": 2.2752192943419494,
+      "relative_ned_m": [
+        -0.241873374949504,
+        0.0433885012698062,
+        2.420970295855283
+      ],
+      "image_center_error_norm": [
+        -0.03538516362508137,
+        -0.3028171253204346
+      ]
+    },
+    {
+      "t": 46.70909987408243,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -2.629869144151853,
+        -12.66029862665765,
+        179.594469357176
+      ],
+      "angular_rates_deg_s": [
+        3.1040097772767368,
+        16.918863517552655,
+        -0.34614600968873904
+      ],
+      "height_m": 2.398638184442608,
+      "camera_down_m": 2.2524393286947175,
+      "relative_ned_m": [
+        -0.22139161854383183,
+        0.03969473643207437,
+        2.398638184442608
+      ],
+      "image_center_error_norm": [
+        -0.0330724080403646,
+        -0.2828977330525716
+      ]
+    },
+    {
+      "t": 46.7609510147403,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -2.404422528896303,
+        -11.532424366371567,
+        179.54772354249644
+      ],
+      "angular_rates_deg_s": [
+        4.908986303195571,
+        24.72638445590253,
+        0.004145838114811793
+      ],
+      "height_m": 2.387622482647001,
+      "camera_down_m": 2.2407801188893988,
+      "relative_ned_m": [
+        -0.22824799962870712,
+        0.04163623083455974,
+        2.387622482647001
+      ],
+      "image_center_error_norm": [
+        -0.031232309341430675,
+        -0.2670989418029785
+      ]
+    },
+    {
+      "t": 46.81273856134194,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -2.1016739670486646,
+        -10.04299831123909,
+        179.48953033076793
+      ],
+      "angular_rates_deg_s": [
+        6.467166750060689,
+        31.649061217466425,
+        0.15983024187928005
+      ],
+      "height_m": 2.370437699740357,
+      "camera_down_m": 2.222835481327935,
+      "relative_ned_m": [
+        -0.18374363857157433,
+        0.03135572899940897,
+        2.370437699740357
+      ],
+      "image_center_error_norm": [
+        -0.02583117485046388,
+        -0.22543623606363933
+      ]
+    },
+    {
+      "t": 46.864760281598464,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -1.7375668276790401,
+        -8.256173013039565,
+        179.4293563641801
+      ],
+      "angular_rates_deg_s": [
+        7.602774918921342,
+        37.221658882023505,
+        -0.030622329385585668
+      ],
+      "height_m": 2.358130626029377,
+      "camera_down_m": 2.2097534938966605,
+      "relative_ned_m": [
+        -0.19240823720985134,
+        0.0345390480818074,
+        2.358130626029377
+      ],
+      "image_center_error_norm": [
+        -0.022728729248046864,
+        -0.20014720916748047
+      ]
+    },
+    {
+      "t": 46.90576305428526,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -1.329722358515827,
+        -6.236957785406348,
+        179.3715729638018
+      ],
+      "angular_rates_deg_s": [
+        8.437664799665143,
+        41.463817658532136,
+        -0.017160003186117396
+      ],
+      "height_m": 2.3400747303747726,
+      "camera_down_m": 2.191002721364661,
+      "relative_ned_m": [
+        -0.1280386833154608,
+        0.020391744559811215,
+        2.3400747303747726
+      ],
+      "image_center_error_norm": [
+        -0.015840641657511423,
+        -0.14374450683593748
+      ]
+    },
+    {
+      "t": 46.95728477902791,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -0.89465878509732,
+        -4.057366300966647,
+        179.32527794160745
+      ],
+      "angular_rates_deg_s": [
+        8.978633711176725,
+        44.22484991352351,
+        -0.020236736602943686
+      ],
+      "height_m": 2.328904441558727,
+      "camera_down_m": 2.1792986256788307,
+      "relative_ned_m": [
+        -0.13634324790962746,
+        0.0220279627976196,
+        2.328904441558727
+      ],
+      "image_center_error_norm": [
+        -0.012315050760905,
+        -0.11345090230305988
+      ]
+    },
+    {
+      "t": 47.0090250517396,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -0.4371316533135665,
+        -1.7850907503154598,
+        179.3002384681102
+      ],
+      "angular_rates_deg_s": [
+        9.494079059533615,
+        45.76588743934554,
+        -0.0012113247111525055
+      ],
+      "height_m": 2.309109507050304,
+      "camera_down_m": 2.159186665462157,
+      "relative_ned_m": [
+        -0.060782505081839244,
+        0.005635477815924859,
+        2.309109507050304
+      ],
+      "image_center_error_norm": [
+        -0.004982535044352199,
+        -0.05010958353678385
+      ]
+    },
+    {
+      "t": 47.06158571310934,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        0.03357893751739502,
+        0.5313263385899628,
+        179.28571748593475
+      ],
+      "angular_rates_deg_s": [
+        9.674689751756262,
+        46.4017609756008,
+        0.010544664820162537
+      ],
+      "height_m": 2.2984707607252393,
+      "camera_down_m": 2.148477236125886,
+      "relative_ned_m": [
+        -0.06751500916598493,
+        0.007981350422662747,
+        2.2984707607252393
+      ],
+      "image_center_error_norm": [
+        -0.0012643973032633316,
+        -0.01754891713460288
+      ]
+    },
+    {
+      "t": 47.11364527840014,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        0.5085875716259325,
+        2.8465270134928886,
+        179.29417326012722
+      ],
+      "angular_rates_deg_s": [
+        9.642582740015325,
+        46.20752747107856,
+        0.09351109273022642
+      ],
+      "height_m": 2.2808793735784474,
+      "camera_down_m": 2.131070354765151,
+      "relative_ned_m": [
+        0.01217086378272357,
+        -0.010123066142253827,
+        2.2808793735784474
+      ],
+      "image_center_error_norm": [
+        0.006688753763834598,
+        0.0479919179280599
+      ]
+    },
+    {
+      "t": 47.155488387353756,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        0.9866955308023889,
+        5.131194981897711,
+        179.32791439462707
+      ],
+      "angular_rates_deg_s": [
+        9.463691547916227,
+        45.323099935831955,
+        0.12227486027457485
+      ],
+      "height_m": 2.271546150568483,
+      "camera_down_m": 2.1221694254953274,
+      "relative_ned_m": [
+        0.005867987091839527,
+        -0.007610480619697511,
+        2.271546150568483
+      ],
+      "image_center_error_norm": [
+        0.010475333531697606,
+        0.08084325154622396
+      ]
+    },
+    {
+      "t": 47.207825141954594,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        1.4520753790996737,
+        7.328950927548238,
+        179.37237892612387
+      ],
+      "angular_rates_deg_s": [
+        8.904165012429722,
+        43.06213656582848,
+        0.03859353033790748
+      ],
+      "height_m": 2.2513552348911277,
+      "camera_down_m": 2.1026284939920212,
+      "relative_ned_m": [
+        0.08148246691330563,
+        -0.02535326673443561,
+        2.2513552348911277
+      ],
+      "image_center_error_norm": [
+        0.018216323852539018,
+        0.1452429707845052
+      ]
+    },
+    {
+      "t": 47.25899665537856,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        1.870180073056715,
+        9.286364469137064,
+        179.42488942046293
+      ],
+      "angular_rates_deg_s": [
+        7.613003127203436,
+        37.48832995778831,
+        -0.18825827627745326
+      ],
+      "height_m": 2.241288206775237,
+      "camera_down_m": 2.093332937005999,
+      "relative_ned_m": [
+        0.08002586580473264,
+        -0.025222873853484776,
+        2.241288206775237
+      ],
+      "image_center_error_norm": [
+        0.022371546427408906,
+        0.17581242879231773
+      ]
+    },
+    {
+      "t": 47.31038470053461,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.2207073022524737,
+        10.895380306447294,
+        179.48048716030684
+      ],
+      "angular_rates_deg_s": [
+        6.178589976967181,
+        30.08852691665859,
+        -0.043909601972092614
+      ],
+      "height_m": 2.222851389090959,
+      "camera_down_m": 2.075665918379353,
+      "relative_ned_m": [
+        0.1448071866103715,
+        -0.039585383308345115,
+        2.222851389090959
+      ],
+      "image_center_error_norm": [
+        0.029704173405965095,
+        0.22983530680338538
+      ]
+    },
+    {
+      "t": 47.36216105098949,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.49434730540481,
+        12.123011187108705,
+        179.53680890020274
+      ],
+      "angular_rates_deg_s": [
+        4.623400726071705,
+        22.44733816007145,
+        0.08354493959667868
+      ],
+      "height_m": 2.2144101995061587,
+      "camera_down_m": 2.0678943064170903,
+      "relative_ned_m": [
+        0.1483699010461867,
+        -0.040232040105292174,
+        2.2144101995061587
+      ],
+      "image_center_error_norm": [
+        0.03276672363281252,
+        0.2521105194091797
+      ]
+    },
+    {
+      "t": 47.40369750362197,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.6917276061437194,
+        12.975154979469606,
+        179.58322686580215
+      ],
+      "angular_rates_deg_s": [
+        3.2825637287855636,
+        15.138762540591006,
+        0.22002694019042385
+      ],
+      "height_m": 2.1924284745498204,
+      "camera_down_m": 2.046419621332351,
+      "relative_ned_m": [
+        0.19161407163689842,
+        -0.0499555407903913,
+        2.1924284745498204
+      ],
+      "image_center_error_norm": [
+        0.03758497238159175,
+        0.28668093363444
+      ]
+    },
+    {
+      "t": 47.46638939638991,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.818491648270925,
+        13.496091799919185,
+        179.597884451761
+      ],
+      "angular_rates_deg_s": [
+        2.1469493700659754,
+        8.792154178909744,
+        -0.19337583553372498
+      ],
+      "height_m": 2.181611151342928,
+      "camera_down_m": 2.0359297165153913,
+      "relative_ned_m": [
+        0.19731445979578038,
+        -0.05128540014891249,
+        2.181611151342928
+      ],
+      "image_center_error_norm": [
+        0.039326047897338845,
+        0.2987964884440104
+      ]
+    },
+    {
+      "t": 47.50811236229143,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.905301218187671,
+        13.746088676372699,
+        179.61657184933017
+      ],
+      "angular_rates_deg_s": [
+        1.3974548899156105,
+        3.697424723217084,
+        0.006029029324711411
+      ],
+      "height_m": 2.162691985801498,
+      "camera_down_m": 2.017175518929799,
+      "relative_ned_m": [
+        0.21617047477834578,
+        -0.05539903027912785,
+        2.162691985801498
+      ],
+      "image_center_error_norm": [
+        0.041640535990397076,
+        0.31331621805826826
+      ]
+    },
+    {
+      "t": 47.55977471925299,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.9480902189036855,
+        13.801380765251245,
+        179.6157658870081
+      ],
+      "angular_rates_deg_s": [
+        0.7541508548953151,
+        0.1847032028351013,
+        0.01881065446922585
+      ],
+      "height_m": 2.151350946807877,
+      "camera_down_m": 2.0058744544283797,
+      "relative_ned_m": [
+        0.21924552788992602,
+        -0.05580607623682213,
+        2.151350946807877
+      ],
+      "image_center_error_norm": [
+        0.042193158467610625,
+        0.31622917175292964
+      ]
+    },
+    {
+      "t": 47.58073380587811,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.9390280519789593,
+        13.622167700487513,
+        179.60991924507857
+      ],
+      "angular_rates_deg_s": [
+        -0.4395835311430424,
+        -5.162498165750703,
+        -0.04225753329132925
+      ],
+      "height_m": 2.140650695150684,
+      "camera_down_m": 1.9950619528728695,
+      "relative_ned_m": [
+        0.2244598881266398,
+        -0.05730241479859652,
+        2.140650695150684
+      ],
+      "image_center_error_norm": [
+        0.04267320632934568,
+        0.3163068644205729
+      ]
+    },
+    {
+      "t": 47.61240743575479,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.9390280519789593,
+        13.622167700487513,
+        179.60991924507857
+      ],
+      "angular_rates_deg_s": [
+        -0.4395835311430424,
+        -5.162498165750703,
+        -0.04225753329132925
+      ],
+      "height_m": 2.1299585969585237,
+      "camera_down_m": 1.984369854680709,
+      "relative_ned_m": [
+        0.21696211871620635,
+        -0.056561263121472305,
+        2.1299585969585237
+      ],
+      "image_center_error_norm": [
+        0.04250189463297527,
+        0.31348350524902346
+      ]
+    },
+    {
+      "t": 47.66452361988091,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.8439511784021474,
+        13.108094366380149,
+        179.58580867730842
+      ],
+      "angular_rates_deg_s": [
+        -2.1023085343112413,
+        -12.254178993703277,
+        0.06578447340308857
+      ],
+      "height_m": 2.119865205435529,
+      "camera_down_m": 1.973953545383894,
+      "relative_ned_m": [
+        0.22176587159240196,
+        -0.057133546145250805,
+        2.119865205435529
+      ],
+      "image_center_error_norm": [
+        0.041837787628173806,
+        0.3073340098063151
+      ]
+    },
+    {
+      "t": 47.6855250064019,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.659589858551517,
+        12.214993344661268,
+        179.5432429384009
+      ],
+      "angular_rates_deg_s": [
+        -3.8340011858606586,
+        -19.994525021566076,
+        -0.05588403415987575
+      ],
+      "height_m": 2.108567832369563,
+      "camera_down_m": 1.96212166282551,
+      "relative_ned_m": [
+        0.23093498163703613,
+        -0.059311043016202505,
+        2.108567832369563
+      ],
+      "image_center_error_norm": [
+        0.040568208694457986,
+        0.29702384948730465
+      ]
+    },
+    {
+      "t": 47.716990056721244,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.659589858551517,
+        12.214993344661268,
+        179.5432429384009
+      ],
+      "angular_rates_deg_s": [
+        -3.8340011858606586,
+        -19.994525021566076,
+        -0.05588403415987575
+      ],
+      "height_m": 2.097685291686264,
+      "camera_down_m": 1.9512391221422112,
+      "relative_ned_m": [
+        0.1990079263615384,
+        -0.05274015828158733,
+        2.097685291686264
+      ],
+      "image_center_error_norm": [
+        0.03871184984842935,
+        0.28241643269856764
+      ]
+    },
+    {
+      "t": 47.75882422717409,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.397767363323772,
+        10.947532215854926,
+        179.4899947836315
+      ],
+      "angular_rates_deg_s": [
+        -5.2379546806064194,
+        -27.304753546825665,
+        0.1320144565669618
+      ],
+      "height_m": 2.0866437321191666,
+      "camera_down_m": 1.9395024475656555,
+      "relative_ned_m": [
+        0.20529554938073435,
+        -0.05443758733377614,
+        2.0866437321191666
+      ],
+      "image_center_error_norm": [
+        0.03635859489440918,
+        0.26419250488281243
+      ]
+    },
+    {
+      "t": 47.77994821780124,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.0697797583890556,
+        9.35321579941221,
+        179.43203379833474
+      ],
+      "angular_rates_deg_s": [
+        -6.575198144615488,
+        -33.53483205107734,
+        0.17908826706903513
+      ],
+      "height_m": 2.074649067827087,
+      "camera_down_m": 1.9267398502357733,
+      "relative_ned_m": [
+        0.21501415420944286,
+        -0.05640829890565596,
+        2.074649067827087
+      ],
+      "image_center_error_norm": [
+        0.03359491030375161,
+        0.24252309163411456
+      ]
+    },
+    {
+      "t": 47.81123102678953,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        2.0697797583890556,
+        9.35321579941221,
+        179.43203379833474
+      ],
+      "angular_rates_deg_s": [
+        -6.575198144615488,
+        -33.53483205107734,
+        0.17908826706903513
+      ],
+      "height_m": 2.068660116601888,
+      "camera_down_m": 1.9207508990105742,
+      "relative_ned_m": [
+        0.16021984361942082,
+        -0.04460057068346822,
+        2.068660116601888
+      ],
+      "image_center_error_norm": [
+        0.030440982182820653,
+        0.21777648925781246
+      ]
+    },
+    {
+      "t": 47.863230710425505,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        1.6885183854755321,
+        7.492818264794246,
+        179.36718798235466
+      ],
+      "angular_rates_deg_s": [
+        -7.641440619812784,
+        -38.49550282260922,
+        -0.05226044538241209
+      ],
+      "height_m": 2.058083311637215,
+      "camera_down_m": 1.9094287055905825,
+      "relative_ned_m": [
+        0.16531877266642986,
+        -0.04624175842495527,
+        2.058083311637215
+      ],
+      "image_center_error_norm": [
+        0.026817846298217818,
+        0.19001477559407554
+      ]
+    },
+    {
+      "t": 47.88451333845609,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        1.2700309874815585,
+        5.430494725101316,
+        179.31288797845306
+      ],
+      "angular_rates_deg_s": [
+        -8.395208343784343,
+        -42.15424391568829,
+        0.07664007858315197
+      ],
+      "height_m": 2.0451712239370856,
+      "camera_down_m": 1.8958811472435801,
+      "relative_ned_m": [
+        0.1727345490884786,
+        -0.04770046235045988,
+        2.0451712239370856
+      ],
+      "image_center_error_norm": [
+        0.022894986470540335,
+        0.16071250915527346
+      ]
+    },
+    {
+      "t": 47.91634875099023,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        1.2700309874815585,
+        5.430494725101316,
+        179.31288797845306
+      ],
+      "angular_rates_deg_s": [
+        -8.395208343784343,
+        -42.15424391568829,
+        0.07664007858315197
+      ],
+      "height_m": 2.038835519112253,
+      "camera_down_m": 1.8895454424187474,
+      "relative_ned_m": [
+        0.10183322624473481,
+        -0.032616894914865344,
+        2.038835519112253
+      ],
+      "image_center_error_norm": [
+        0.019194968541463187,
+        0.12932245890299476
+      ]
+    },
+    {
+      "t": 47.95797591464388,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        0.8235351181354781,
+        3.2266746386848766,
+        179.28043091951716
+      ],
+      "angular_rates_deg_s": [
+        -8.936453024183665,
+        -44.59782263843581,
+        0.24502009646738143
+      ],
+      "height_m": 2.0282763679466704,
+      "camera_down_m": 1.878529637556297,
+      "relative_ned_m": [
+        0.1056272759153152,
+        -0.03378533228118007,
+        2.0282763679466704
+      ],
+      "image_center_error_norm": [
+        0.015389537811279275,
+        0.09662221272786464
+      ]
+    },
+    {
+      "t": 47.98990818376347,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        0.35682583754927377,
+        0.9461754335512882,
+        179.25156654008467
+      ],
+      "angular_rates_deg_s": [
+        -9.46025596276371,
+        -45.781716402747044,
+        -0.0011142746599575
+      ],
+      "height_m": 2.0165244909327678,
+      "camera_down_m": 1.8665478520696228,
+      "relative_ned_m": [
+        0.10924090498179666,
+        -0.03464226546664564,
+        2.0165244909327678
+      ],
+      "image_center_error_norm": [
+        0.011510594685872455,
+        0.06306345621744791
+      ]
+    },
+    {
+      "t": 48.01110609453396,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        0.35682583754927377,
+        0.9461754335512882,
+        179.25156654008467
+      ],
+      "angular_rates_deg_s": [
+        -9.46025596276371,
+        -45.781716402747044,
+        -0.0011142746599575
+      ],
+      "height_m": 2.0094240008535986,
+      "camera_down_m": 1.8594473619904535,
+      "relative_ned_m": [
+        0.03148517931283715,
+        -0.01707289171568869,
+        2.0094240008535986
+      ],
+      "image_center_error_norm": [
+        0.007581996917724654,
+        0.028843409220377536
+      ]
+    },
+    {
+      "t": 48.05303730018644,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -0.11466768372562026,
+        -1.3535354928919592,
+        179.24401235086265
+      ],
+      "angular_rates_deg_s": [
+        -9.550043922045406,
+        -45.945517999422286,
+        -0.14953538589192544
+      ],
+      "height_m": 1.9985092963845177,
+      "camera_down_m": 1.8485514505189096,
+      "relative_ned_m": [
+        0.03287675120439712,
+        -0.0171609131030757,
+        1.9985092963845177
+      ],
+      "image_center_error_norm": [
+        0.0034295399983723662,
+        -0.005769182840983045
+      ]
+    },
+    {
+      "t": 48.08437888931549,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -0.5891938356724264,
+        -3.641511940897713,
+        179.25861529530812
+      ],
+      "angular_rates_deg_s": [
+        -9.600843453997376,
+        -45.56013482078807,
+        -0.07076023953301641
+      ],
+      "height_m": 1.9886882653413878,
+      "camera_down_m": 1.838999034315315,
+      "relative_ned_m": [
+        0.03405092533915065,
+        -0.017906903314237447,
+        1.9886882653413878
+      ],
+      "image_center_error_norm": [
+        -0.00035614967346186965,
+        -0.04082221984863277
+      ]
+    },
+    {
+      "t": 48.116122059519085,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -0.5891938356724264,
+        -3.641511940897713,
+        179.25861529530812
+      ],
+      "angular_rates_deg_s": [
+        -9.600843453997376,
+        -45.56013482078807,
+        -0.07076023953301641
+      ],
+      "height_m": 1.9796265842359069,
+      "camera_down_m": 1.8299373532098342,
+      "relative_ned_m": [
+        -0.04396340466265006,
+        -0.0006993556642302841,
+        1.9796265842359069
+      ],
+      "image_center_error_norm": [
+        -0.004598569869995128,
+        -0.07603978474934897
+      ]
+    },
+    {
+      "t": 48.15781070661876,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -1.0681089311097078,
+        -5.894842574503695,
+        179.29108601462238
+      ],
+      "angular_rates_deg_s": [
+        -9.482296129441696,
+        -44.71574585445608,
+        -0.10305213328900699
+      ],
+      "height_m": 1.9589895658405028,
+      "camera_down_m": 1.8098086817455308,
+      "relative_ned_m": [
+        -0.11842740514627553,
+        0.01557940504521671,
+        1.9589895658405028
+      ],
+      "image_center_error_norm": [
+        -0.012755076090494755,
+        -0.14620426813761395
+      ]
+    },
+    {
+      "t": 48.20866827789324,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -1.517300484022122,
+        -8.009524636826649,
+        179.34254465982926
+      ],
+      "angular_rates_deg_s": [
+        -8.622606685595224,
+        -41.06633138468866,
+        0.10983198983453057
+      ],
+      "height_m": 1.951707734588319,
+      "camera_down_m": 1.8032230773266305,
+      "relative_ned_m": [
+        -0.11797950659566236,
+        0.015337159364547506,
+        1.951707734588319
+      ],
+      "image_center_error_norm": [
+        -0.016935189565022823,
+        -0.18062206904093425
+      ]
+    },
+    {
+      "t": 48.26065435234714,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -1.907087000236879,
+        -9.840211702328704,
+        179.39866149405006
+      ],
+      "angular_rates_deg_s": [
+        -7.308806138364932,
+        -34.650311225567144,
+        0.17995694173345647
+      ],
+      "height_m": 1.9288948726065174,
+      "camera_down_m": 1.7811835044623043,
+      "relative_ned_m": [
+        -0.182517460978664,
+        0.030281905377261276,
+        1.9288948726065174
+      ],
+      "image_center_error_norm": [
+        -0.025263532002766875,
+        -0.24373351732889814
+      ]
+    },
+    {
+      "t": 48.313742639207355,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -2.2184885579892772,
+        -11.302020741325881,
+        179.4477432334258
+      ],
+      "angular_rates_deg_s": [
+        -5.680581247787687,
+        -27.133710242082913,
+        0.03375567533227571
+      ],
+      "height_m": 1.9200259236335118,
+      "camera_down_m": 1.7730450097387833,
+      "relative_ned_m": [
+        -0.18629198073096553,
+        0.03071901749564554,
+        1.9200259236335118
+      ],
+      "image_center_error_norm": [
+        -0.028930584589640318,
+        -0.2712116813659668
+      ]
+    },
+    {
+      "t": 48.365686213174975,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -2.4593968005350315,
+        -12.377443417654497,
+        179.49663372750473
+      ],
+      "angular_rates_deg_s": [
+        -4.161908322629216,
+        -19.408071319050443,
+        -0.0239339366769701
+      ],
+      "height_m": 1.8983989887453678,
+      "camera_down_m": 1.752020433814951,
+      "relative_ned_m": [
+        -0.2319934441636119,
+        0.04077688948571828,
+        1.8983989887453678
+      ],
+      "image_center_error_norm": [
+        -0.03485817909240718,
+        -0.3158239118258158
+      ]
+    },
+    {
+      "t": 48.5724822836194,
+      "mode": 9,
+      "state": "TRACKING",
+      "reason": "LAND confirmed by FC heartbeat",
+      "attitude_deg": [
+        -2.7963264037537643,
+        -13.661068189131674,
+        179.56803652508805
+      ],
+      "angular_rates_deg_s": [
+        0.026793998350633605,
+        1.0615604872429583,
+        0.0696744262179695
+      ],
+      "height_m": 1.8983989887453678,
+      "camera_down_m": 1.752020433814951,
+      "relative_ned_m": [
+        -0.2319934441636119,
+        0.04077688948571828,
+        1.8983989887453678
+      ],
+      "image_center_error_norm": [
+        -0.03485817909240718,
+        -0.3158239118258158
+      ]
+    },
+    {
+      "t": 48.75222998362587,
+      "mode": 9,
+      "state": "ALIGN_REQUESTED",
+      "reason": "terminal height reached; requesting GUIDED centring",
+      "attitude_deg": [
+        -2.431475840981666,
+        -11.6422247799214,
+        179.48892927412095
+      ],
+      "angular_rates_deg_s": [
+        4.079419701136149,
+        20.59732848940743,
+        -0.11311273513217132
+      ],
+      "height_m": 1.773692609928578,
+      "camera_down_m": 1.6269108608052134,
+      "relative_ned_m": [
+        -0.21207174069000667,
+        0.03858658856337191,
+        1.773692609928578
+      ],
+      "image_center_error_norm": [
+        -0.03489629427591956,
+        -0.3033244268099467
+      ]
+    },
+    {
+      "t": 48.76339939320703,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        -2.431475840981666,
+        -11.6422247799214,
+        179.48892927412095
+      ],
+      "angular_rates_deg_s": [
+        4.079419701136149,
+        20.59732848940743,
+        -0.11311273513217132
+      ],
+      "height_m": 1.773692609928578,
+      "camera_down_m": 1.6269108608052134,
+      "relative_ned_m": [
+        -0.21207174069000667,
+        0.03858658856337191,
+        1.773692609928578
+      ],
+      "image_center_error_norm": [
+        -0.03489629427591956,
+        -0.3033244268099467
+      ]
+    },
+    {
+      "t": 48.815578183084064,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        -2.1709280298077744,
+        -10.364348466404435,
+        179.44121357257924
+      ],
+      "angular_rates_deg_s": [
+        5.424587038356079,
+        27.439260462150724,
+        0.17302253881774812
+      ],
+      "height_m": 1.7611490508217085,
+      "camera_down_m": 1.6137024134211269,
+      "relative_ned_m": [
+        -0.20959638399182223,
+        0.037848104544608324,
+        1.7611490508217085
+      ],
+      "image_center_error_norm": [
+        -0.03192825317382808,
+        -0.28035993576049806
+      ]
+    },
+    {
+      "t": 48.85758980759403,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        -1.8209820070217018,
+        -8.768122158315053,
+        179.24699031334077
+      ],
+      "angular_rates_deg_s": [
+        6.836589484151876,
+        33.89067124645666,
+        -4.529573136782771
+      ],
+      "height_m": 1.7415181577031735,
+      "camera_down_m": 1.5933460219793625,
+      "relative_ned_m": [
+        -0.1546852513813678,
+        0.026564603631669827,
+        1.7415181577031735
+      ],
+      "image_center_error_norm": [
+        -0.02424694697062174,
+        -0.2241366163889567
+      ]
+    },
+    {
+      "t": 48.868400235747615,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        -1.8209820070217018,
+        -8.768122158315053,
+        179.24699031334077
+      ],
+      "angular_rates_deg_s": [
+        6.836589484151876,
+        33.89067124645666,
+        -4.529573136782771
+      ],
+      "height_m": 1.7415181577031735,
+      "camera_down_m": 1.5933460219793625,
+      "relative_ned_m": [
+        -0.1546852513813678,
+        0.026564603631669827,
+        1.7415181577031735
+      ],
+      "image_center_error_norm": [
+        -0.02424694697062174,
+        -0.2241366163889567
+      ]
+    },
+    {
+      "t": 48.91013019249327,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        -1.354638781886328,
+        -6.887567027909089,
+        178.60985660718364
+      ],
+      "angular_rates_deg_s": [
+        7.904092983024686,
+        39.32539812752245,
+        -14.275578601210428
+      ],
+      "height_m": 1.7299080735965113,
+      "camera_down_m": 1.5810321849660225,
+      "relative_ned_m": [
+        -0.1513055076548139,
+        0.028381318242463142,
+        1.7299080735965113
+      ],
+      "image_center_error_norm": [
+        -0.01889777183532715,
+        -0.19133888244628905
+      ]
+    },
+    {
+      "t": 48.92063223571205,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        -1.354638781886328,
+        -6.887567027909089,
+        178.60985660718364
+      ],
+      "angular_rates_deg_s": [
+        7.904092983024686,
+        39.32539812752245,
+        -14.275578601210428
+      ],
+      "height_m": 1.7299080735965113,
+      "camera_down_m": 1.5810321849660225,
+      "relative_ned_m": [
+        -0.1513055076548139,
+        0.028381318242463142,
+        1.7299080735965113
+      ],
+      "image_center_error_norm": [
+        -0.01889777183532715,
+        -0.19133888244628905
+      ]
+    },
+    {
+      "t": 48.962560156256636,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        -0.8409080244545228,
+        -4.8533561199531094,
+        177.47577199739473
+      ],
+      "angular_rates_deg_s": [
+        7.9560920669496396,
+        41.530941342600435,
+        -24.63035882636132
+      ],
+      "height_m": 1.7116210195377761,
+      "camera_down_m": 1.5621749410948231,
+      "relative_ned_m": [
+        -0.08059061564115708,
+        0.011527201524979398,
+        1.7116210195377761
+      ],
+      "image_center_error_norm": [
+        -0.009066565831502282,
+        -0.12084874471028645
+      ]
+    },
+    {
+      "t": 48.97306806666878,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        -0.8409080244545228,
+        -4.8533561199531094,
+        177.47577199739473
+      ],
+      "angular_rates_deg_s": [
+        7.9560920669496396,
+        41.530941342600435,
+        -24.63035882636132
+      ],
+      "height_m": 1.7116210195377761,
+      "camera_down_m": 1.5621749410948231,
+      "relative_ned_m": [
+        -0.08059061564115708,
+        0.011527201524979398,
+        1.7116210195377761
+      ],
+      "image_center_error_norm": [
+        -0.009066565831502282,
+        -0.12084874471028645
+      ]
+    },
+    {
+      "t": 49.014578491621144,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        -0.3677983763683406,
+        -2.8326049535302866,
+        175.84037882328354
+      ],
+      "angular_rates_deg_s": [
+        7.052506704854789,
+        40.236487306194206,
+        -34.901248960578826
+      ],
+      "height_m": 1.7027581331876125,
+      "camera_down_m": 1.5529444934021355,
+      "relative_ned_m": [
+        -0.07166217452031393,
+        0.012200664692373377,
+        1.7027581331876125
+      ],
+      "image_center_error_norm": [
+        -0.004625018437703465,
+        -0.0841217041015625
+      ]
+    },
+    {
+      "t": 49.02531691974058,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        -0.3677983763683406,
+        -2.8326049535302866,
+        175.84037882328354
+      ],
+      "angular_rates_deg_s": [
+        7.052506704854789,
+        40.236487306194206,
+        -34.901248960578826
+      ],
+      "height_m": 1.7027581331876125,
+      "camera_down_m": 1.5529444934021355,
+      "relative_ned_m": [
+        -0.07166217452031393,
+        0.012200664692373377,
+        1.7027581331876125
+      ],
+      "image_center_error_norm": [
+        -0.004625018437703465,
+        -0.0841217041015625
+      ]
+    },
+    {
+      "t": 49.06709659122382,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        -0.00478121871351321,
+        -0.960316166289036,
+        173.99068163377405
+      ],
+      "angular_rates_deg_s": [
+        5.563039241700468,
+        36.399638785223296,
+        -36.31246508084642
+      ],
+      "height_m": 1.688183943750818,
+      "camera_down_m": 1.5382050128067353,
+      "relative_ned_m": [
+        0.006817387778123546,
+        -0.00831463433370902,
+        1.688183943750818
+      ],
+      "image_center_error_norm": [
+        0.0028255939483642356,
+        -0.012035814921061205
+      ]
+    },
+    {
+      "t": 49.07766493631779,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        -0.00478121871351321,
+        -0.960316166289036,
+        173.99068163377405
+      ],
+      "angular_rates_deg_s": [
+        5.563039241700468,
+        36.399638785223296,
+        -36.31246508084642
+      ],
+      "height_m": 1.688183943750818,
+      "camera_down_m": 1.5382050128067353,
+      "relative_ned_m": [
+        0.006817387778123546,
+        -0.00831463433370902,
+        1.688183943750818
+      ],
+      "image_center_error_norm": [
+        0.0028255939483642356,
+        -0.012035814921061205
+      ]
+    },
+    {
+      "t": 49.10913210918246,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.2111281241766096,
+        0.6759346234497967,
+        172.42603555908588
+      ],
+      "angular_rates_deg_s": [
+        3.7291402797412148,
+        31.226313488977656,
+        -29.127918866504242
+      ],
+      "height_m": 1.6816436846457865,
+      "camera_down_m": 1.5316551410232413,
+      "relative_ned_m": [
+        0.022295169208388657,
+        -0.011434033904760924,
+        1.6816436846457865
+      ],
+      "image_center_error_norm": [
+        0.004942353566487645,
+        0.022534802754720085
+      ]
+    },
+    {
+      "t": 49.1295506726754,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.316991907505495,
+        2.032395144853814,
+        171.28897298681883
+      ],
+      "angular_rates_deg_s": [
+        2.2958173984512227,
+        25.37010758706143,
+        -20.29246811844579
+      ],
+      "height_m": 1.6816436846457865,
+      "camera_down_m": 1.5316551410232413,
+      "relative_ned_m": [
+        0.022295169208388657,
+        -0.011434033904760924,
+        1.6816436846457865
+      ],
+      "image_center_error_norm": [
+        0.004942353566487645,
+        0.022534802754720085
+      ]
+    },
+    {
+      "t": 49.1598441461904,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.316991907505495,
+        2.032395144853814,
+        171.28897298681883
+      ],
+      "angular_rates_deg_s": [
+        2.2958173984512227,
+        25.37010758706143,
+        -20.29246811844579
+      ],
+      "height_m": 1.6706391149650452,
+      "camera_down_m": 1.5207357689451269,
+      "relative_ned_m": [
+        0.0985298219714528,
+        -0.028866025202443926,
+        1.6706391149650452
+      ],
+      "image_center_error_norm": [
+        0.006983168919881155,
+        0.08663277943929037
+      ]
+    },
+    {
+      "t": 49.17940414350127,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.3493853869851763,
+        3.1021908125233977,
+        170.63055641120795
+      ],
+      "angular_rates_deg_s": [
+        0.9340840777296616,
+        19.778144628660073,
+        -10.543298568885122
+      ],
+      "height_m": 1.6706391149650452,
+      "camera_down_m": 1.5207357689451269,
+      "relative_ned_m": [
+        0.0985298219714528,
+        -0.028866025202443926,
+        1.6706391149650452
+      ],
+      "image_center_error_norm": [
+        0.006983168919881155,
+        0.08663277943929037
+      ]
+    },
+    {
+      "t": 49.21057539736015,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.3493853869851763,
+        3.1021908125233977,
+        170.63055641120795
+      ],
+      "angular_rates_deg_s": [
+        0.9340840777296616,
+        19.778144628660073,
+        -10.543298568885122
+      ],
+      "height_m": 1.6672452444747632,
+      "camera_down_m": 1.517467838962804,
+      "relative_ned_m": [
+        0.11953449341956619,
+        -0.03416114526233567,
+        1.6672452444747632
+      ],
+      "image_center_error_norm": [
+        0.007326475779215524,
+        0.11568373362223305
+      ]
+    },
+    {
+      "t": 49.23104767857323,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.34571546764719024,
+        3.9075529317115874,
+        170.4596514177959
+      ],
+      "angular_rates_deg_s": [
+        -0.10216782389468868,
+        14.738593709951008,
+        -0.8527678475354566
+      ],
+      "height_m": 1.6672452444747632,
+      "camera_down_m": 1.517467838962804,
+      "relative_ned_m": [
+        0.11953449341956619,
+        -0.03416114526233567,
+        1.6672452444747632
+      ],
+      "image_center_error_norm": [
+        0.007326475779215524,
+        0.11568373362223305
+      ]
+    },
+    {
+      "t": 49.24213368113134,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.34571546764719024,
+        3.9075529317115874,
+        170.4596514177959
+      ],
+      "angular_rates_deg_s": [
+        -0.10216782389468868,
+        14.738593709951008,
+        -0.8527678475354566
+      ],
+      "height_m": 1.6632814119973003,
+      "camera_down_m": 1.513632840590474,
+      "relative_ned_m": [
+        0.1447994246769535,
+        -0.03952225739967158,
+        1.6632814119973003
+      ],
+      "image_center_error_norm": [
+        0.007500982284545876,
+        0.14277598063151042
+      ]
+    },
+    {
+      "t": 49.26230613746421,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.34571546764719024,
+        3.9075529317115874,
+        170.4596514177959
+      ],
+      "angular_rates_deg_s": [
+        -0.10216782389468868,
+        14.738593709951008,
+        -0.8527678475354566
+      ],
+      "height_m": 1.6579687349122751,
+      "camera_down_m": 1.5083201635054488,
+      "relative_ned_m": [
+        0.18821004056702906,
+        -0.04804909693587435,
+        1.6579687349122751
+      ],
+      "image_center_error_norm": [
+        0.007439057032267216,
+        0.16772900899251297
+      ]
+    },
+    {
+      "t": 49.28207249606596,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.3302356443061497,
+        4.485381812852789,
+        170.49814636395809
+      ],
+      "angular_rates_deg_s": [
+        -0.40682442309935385,
+        10.41003816308359,
+        0.38372184184031466
+      ],
+      "height_m": 1.6579687349122751,
+      "camera_down_m": 1.5083201635054488,
+      "relative_ned_m": [
+        0.18821004056702906,
+        -0.04804909693587435,
+        1.6579687349122751
+      ],
+      "image_center_error_norm": [
+        0.007439057032267216,
+        0.16772900899251297
+      ]
+    },
+    {
+      "t": 49.31292836828693,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.3302356443061497,
+        4.485381812852789,
+        170.49814636395809
+      ],
+      "angular_rates_deg_s": [
+        -0.40682442309935385,
+        10.41003816308359,
+        0.38372184184031466
+      ],
+      "height_m": 1.6562986587527815,
+      "camera_down_m": 1.5067605447844272,
+      "relative_ned_m": [
+        0.21213538433216056,
+        -0.05324842192147869,
+        1.6562986587527815
+      ],
+      "image_center_error_norm": [
+        0.00760927200317385,
+        0.19080495198567704
+      ]
+    },
+    {
+      "t": 49.33345636551592,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.30362287942225286,
+        4.8795776430636115,
+        170.38234733676967
+      ],
+      "angular_rates_deg_s": [
+        -0.23939895750216672,
+        6.938102743804367,
+        -2.865570007785707
+      ],
+      "height_m": 1.6562986587527815,
+      "camera_down_m": 1.5067605447844272,
+      "relative_ned_m": [
+        0.21213538433216056,
+        -0.05324842192147869,
+        1.6562986587527815
+      ],
+      "image_center_error_norm": [
+        0.00760927200317385,
+        0.19080495198567704
+      ]
+    },
+    {
+      "t": 49.35189834413499,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.30362287942225286,
+        4.8795776430636115,
+        170.38234733676967
+      ],
+      "angular_rates_deg_s": [
+        -0.23939895750216672,
+        6.938102743804367,
+        -2.865570007785707
+      ],
+      "height_m": 1.655426869584803,
+      "camera_down_m": 1.5059726162733955,
+      "relative_ned_m": [
+        0.2376586400002599,
+        -0.059544159335261665,
+        1.655426869584803
+      ],
+      "image_center_error_norm": [
+        0.007828172047932958,
+        0.21218935648600268
+      ]
+    },
+    {
+      "t": 49.38514976942008,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.2804576525219199,
+        5.130773644603287,
+        170.2763154800944
+      ],
+      "angular_rates_deg_s": [
+        -0.14035246335710777,
+        4.3494917842208,
+        -1.8399272442320245
+      ],
+      "height_m": 1.655426869584803,
+      "camera_down_m": 1.5059726162733955,
+      "relative_ned_m": [
+        0.2376586400002599,
+        -0.059544159335261665,
+        1.655426869584803
+      ],
+      "image_center_error_norm": [
+        0.007828172047932958,
+        0.21218935648600268
+      ]
+    },
+    {
+      "t": 49.406030521892895,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.2804576525219199,
+        5.130773644603287,
+        170.2763154800944
+      ],
+      "angular_rates_deg_s": [
+        -0.14035246335710777,
+        4.3494917842208,
+        -1.8399272442320245
+      ],
+      "height_m": 1.6517631483773823,
+      "camera_down_m": 1.502365961710101,
+      "relative_ned_m": [
+        0.2643987491830448,
+        -0.06577904163356768,
+        1.6517631483773823
+      ],
+      "image_center_error_norm": [
+        0.007909901936848929,
+        0.23171414693196613
+      ]
+    },
+    {
+      "t": 49.43672514314753,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.2641750685099913,
+        5.277680341479683,
+        170.20685245623537
+      ],
+      "angular_rates_deg_s": [
+        -0.13781326049187617,
+        2.4379862919211575,
+        -1.1468186437227597
+      ],
+      "height_m": 1.648363879329949,
+      "camera_down_m": 1.4990013761160441,
+      "relative_ned_m": [
+        0.31962334951754,
+        -0.07619596634377561,
+        1.648363879329949
+      ],
+      "image_center_error_norm": [
+        0.007806793848673443,
+        0.26658065795898445
+      ]
+    },
+    {
+      "t": 49.46829539972477,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.2641750685099913,
+        5.277680341479683,
+        170.20685245623537
+      ],
+      "angular_rates_deg_s": [
+        -0.13781326049187617,
+        2.4379862919211575,
+        -1.1468186437227597
+      ],
+      "height_m": 1.6482418975406181,
+      "camera_down_m": 1.4988793943267134,
+      "relative_ned_m": [
+        0.34606467817298864,
+        -0.08055568227561734,
+        1.6482418975406181
+      ],
+      "image_center_error_norm": [
+        0.007782046000162746,
+        0.2819997914632162
+      ]
+    },
+    {
+      "t": 49.48889407610111,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.25971858351996957,
+        5.341861494676177,
+        170.1832063413288
+      ],
+      "angular_rates_deg_s": [
+        -0.010232690593736915,
+        0.8873676115191842,
+        -0.17644678478902526
+      ],
+      "height_m": 1.6482418975406181,
+      "camera_down_m": 1.4988793943267134,
+      "relative_ned_m": [
+        0.34606467817298864,
+        -0.08055568227561734,
+        1.6482418975406181
+      ],
+      "image_center_error_norm": [
+        0.007782046000162746,
+        0.2819997914632162
+      ]
+    },
+    {
+      "t": 49.54022308185896,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.26314640466839034,
+        5.354941306936751,
+        170.1901048323905
+      ],
+      "angular_rates_deg_s": [
+        0.09605409755622647,
+        -0.009741797427568694,
+        0.3126956384762776
+      ],
+      "height_m": 1.6482418975406181,
+      "camera_down_m": 1.4988793943267134,
+      "relative_ned_m": [
+        0.34606467817298864,
+        -0.08055568227561734,
+        1.6482418975406181
+      ],
+      "image_center_error_norm": [
+        0.007782046000162746,
+        0.2819997914632162
+      ]
+    },
+    {
+      "t": 49.59086297050396,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.27107876225486105,
+        5.336635546187471,
+        170.23415955253708
+      ],
+      "angular_rates_deg_s": [
+        0.11833350761814693,
+        -0.5164996520883047,
+        1.1072200884010819
+      ],
+      "height_m": 1.6482418975406181,
+      "camera_down_m": 1.4988793943267134,
+      "relative_ned_m": [
+        0.34606467817298864,
+        -0.08055568227561734,
+        1.6482418975406181
+      ],
+      "image_center_error_norm": [
+        0.007782046000162746,
+        0.2819997914632162
+      ]
+    },
+    {
+      "t": 49.640127989894246,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "attitude_deg": [
+        0.28571428350103806,
+        5.293043144470333,
+        170.30237948196717
+      ],
+      "angular_rates_deg_s": [
+        0.09451611104389017,
+        -0.9914986478927887,
+        1.6574844604862273
+      ],
+      "height_m": 1.6482418975406181,
+      "camera_down_m": 1.4988793943267134,
+      "relative_ned_m": [
+        0.34606467817298864,
+        -0.08055568227561734,
+        1.6482418975406181
+      ],
+      "image_center_error_norm": [
+        0.007782046000162746,
+        0.2819997914632162
+      ]
+    },
+    {
+      "t": 49.83799129508079,
+      "mode": 4,
+      "state": "ALIGN",
+      "reason": "waiting for a fresh measured image before GUIDED control",
+      "attitude_deg": [
+        0.28571428350103806,
+        5.293043144470333,
+        170.30237948196717
+      ],
+      "angular_rates_deg_s": [
+        0.09451611104389017,
+        -0.9914986478927887,
+        1.6574844604862273
+      ],
+      "height_m": 1.6482418975406181,
+      "camera_down_m": 1.4988793943267134,
+      "relative_ned_m": [
+        0.34606467817298864,
+        -0.08055568227561734,
+        1.6482418975406181
+      ],
+      "image_center_error_norm": [
+        0.007782046000162746,
+        0.2819997914632162
+      ]
+    },
+    {
+      "t": 49.90034986719753,
+      "mode": 4,
+      "state": "HOLD_REQUESTED",
+      "reason": "terminal camera observation lost; requesting latched BRAKE",
+      "attitude_deg": [
+        0.28571428350103806,
+        5.293043144470333,
+        170.30237948196717
+      ],
+      "angular_rates_deg_s": [
+        0.09451611104389017,
+        -0.9914986478927887,
+        1.6574844604862273
+      ],
+      "height_m": 1.6482418975406181,
+      "camera_down_m": 1.4988793943267134,
+      "relative_ned_m": [
+        0.34606467817298864,
+        -0.08055568227561734,
+        1.6482418975406181
+      ],
+      "image_center_error_norm": [
+        0.007782046000162746,
+        0.2819997914632162
+      ]
+    }
+  ],
+  "note": "Actual AVI frames; unchanged capture order reconstructed using the original >=0.1 s SIM recording condition. AVI is 960x600 with HUD added after detection, so it cannot reproduce original 1920x1200 sensor detections."
+}

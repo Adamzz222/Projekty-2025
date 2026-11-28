@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+  <title>Calibration chessboard, 9 by 6 inner corners, squares 22 mm</title>
+  <defs>
+    <pattern id="tiles" patternUnits="userSpaceOnUse" x="38" y="28" width="44" height="44">
+      <rect width="22" height="22" fill="black"/>
+      <rect x="22" y="22" width="22" height="22" fill="black"/>
+    </pattern>
+  </defs>
+  <rect width="297" height="210" fill="white"/>
+  <rect x="38" y="28" width="220" height="154" fill="url(#tiles)"/>
+  <text x="38" y="198" font-family="sans-serif" font-size="3.8">Gepard / 9 x 6 inner corners / square 22 mm / print A4 landscape 100%</text>
+</svg>

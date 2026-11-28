@@ -1,0 +1,68 @@
+{
+  "sessions": [
+    {
+      "session": "20261018_183833_landing_ea69b4",
+      "scope": "Recorded Gazebo camera; offline analysis, no controls",
+      "published_exposures_before_contact_or_end": 1823,
+      "bridge_confirmed_exposures": 1823,
+      "source_sha256": {
+        "landing-vision.csv": "e2f90f6dd7a0d11ff4836370ca388bb3370cd896762a44fb570b8a89b9580d31",
+        "landing-trajectory.csv": "372a64bb43e997d73356efac70526039d8ad7230bebe9eb96c4b1eb09630014d",
+        "landing_1792341598487181047.jsonl": "8904b862f5e56b5d66b0f2fafa65362a7822e294d011d6b4134d615faba3172e"
+      },
+      "last_published_time_s": 82.112,
+      "last_marker_id": 1,
+      "last_marker_edge_px": 206.6444370429254,
+      "last_reprojection_error_px": 0.40225854862269583,
+      "last_camera_down_m": 0.15821655241499386,
+      "last_exposure_confirmed_by_bridge": true,
+      "longest_gap_between_published_exposures_s": 0.49500000000000455,
+      "last_exposure_to_contact_s": 0.48500000000001364,
+      "terminal_segment": "Estimator prediction after last observed exposure; not continuous visual observation to contact",
+      "height_over_deck_at_last_exposure_m": 0.30873535551049947,
+      "xy_error_at_last_exposure_m": 0.05328211118670993
+    },
+    {
+      "session": "20261018_234255_landing_21c45e",
+      "scope": "Recorded Gazebo camera; offline analysis, no controls",
+      "published_exposures_before_contact_or_end": 2327,
+      "bridge_confirmed_exposures": 2327,
+      "source_sha256": {
+        "landing-vision.csv": "7bf308f94adb6fbc94fbef56714542827166f39ecf12d5a25f00f0d432eb6af2",
+        "landing-trajectory.csv": "d4f6f43e4875438fd160034fddd754e71a636d813debd79119c08f2051398cd6",
+        "landing_1792359857847024699.jsonl": "a277617cf56c6055551a5f89a6aec6686c44a96a85729f8afe90d2f2bc051a6c"
+      },
+      "last_published_time_s": 100.362,
+      "last_marker_id": 1,
+      "last_marker_edge_px": 214.063634987534,
+      "last_reprojection_error_px": 0.07217617117847505,
+      "last_camera_down_m": 0.19008718471131808,
+      "last_exposure_confirmed_by_bridge": true,
+      "longest_gap_between_published_exposures_s": 0.6599999999999966,
+      "last_exposure_to_contact_s": 0.6049999999999898,
+      "terminal_segment": "Estimator prediction after last observed exposure; not continuous visual observation to contact",
+      "height_over_deck_at_last_exposure_m": 0.3289241548020747,
+      "xy_error_at_last_exposure_m": 0.0473494657987945
+    },
+    {
+      "session": "20261018_234730_landing_4528cd",
+      "scope": "Recorded Gazebo camera; offline analysis, no controls",
+      "published_exposures_before_contact_or_end": 186,
+      "bridge_confirmed_exposures": 186,
+      "source_sha256": {
+        "landing-vision.csv": "d895808abf4f3abe72799d1fb6f197a5a4aea07fb43814f2f16ea87b71698263",
+        "landing-trajectory.csv": "0cb837533d560088cd03cc415590a81809d496d110b8cd53333c47eb390b89fa",
+        "landing_1792360132165466291.jsonl": "26d4f8fc7d6b66f801d21509e653040245536c5a0e1cc917a2f510679c4e4bfd"
+      },
+      "last_published_time_s": 7.975999999999999,
+      "last_marker_id": 0,
+      "last_marker_edge_px": 22.762935618338645,
+      "last_reprojection_error_px": 0.22131033269647024,
+      "last_camera_down_m": 28.86721711540171,
+      "last_exposure_confirmed_by_bridge": true,
+      "longest_gap_between_published_exposures_s": 0.09900000000000375,
+      "height_over_deck_at_last_exposure_m": 28.935265168666675,
+      "xy_error_at_last_exposure_m": 0.6501369484756493
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scope": "Read-only diagnosis of recorded simulations. No source, parameter, detector or controller changes.",
+  "clean": {
+    "session": "20261024_221152_centered_visible_506670",
+    "classification": "FOV exhausted during final descent before COMMIT; clean marker, not damage decoding",
+    "last_published_t_s": 58.087,
+    "last_camera_down_m": 0.7431587718938741,
+    "last_image_margin_fraction": 0.005014647642771403,
+    "last_reprojection_error_px": 0.6728138479738287,
+    "last_frame_age_s": 0.061747083,
+    "first_pose_rejected_t_s": 58.12,
+    "persistent_marker_lost_t_s": 58.153,
+    "hold_requested_t_s_approx": 58.574779,
+    "hold_reason": "terminal camera observation lost; requesting latched BRAKE",
+    "fc_mode_at_hold_request": 4,
+    "brake_confirmed_trajectory_t_s": 58.621,
+    "details": "Marker is rotated approximately 45 degrees in the image. Its vertical diagonal fills almost the entire sensor at about 0.74 m camera distance. The complete code disappears before the 0.65 m COMMIT threshold. The original CSV and actual AVI show this; no late-frame or telemetry-stale HOLD reason was logged.",
+    "images": ["clean_before_loss.png", "clean_lost.png"]
+  },
+  "moving_worn": {
+    "session": "20261024_221946_centered_visible_2904c6",
+    "classification": "Loss at the upper FOV boundary during LAND; no evidence of damage-bit rejection at the decisive loss",
+    "last_published_before_hold_t_s": 78.217,
+    "last_camera_down_m": 1.5755919962986182,
+    "last_image_margin_fraction": 0.019440795580546063,
+    "last_reprojection_error_px": 0.21513324695020639,
+    "last_frame_age_s": 0.068737664,
+    "marker_lost_interval_t_s": [78.25, 78.646],
+    "hold_requested_t_s_approx": 78.707368,
+    "hold_reason": "previously acquired marker lost; requesting latched BRAKE",
+    "fc_mode_at_hold_request": 9,
+    "brake_confirmed_trajectory_t_s": 78.72,
+    "reappearance_interval_t_s": [78.712, 79.438],
+    "details": "1022 consecutive accepted observations between 35.185 and 78.217 s precede the loss. The code moves to the upper image edge with pitch about -11.85 degrees. HOLD is requested while FC is still LAND, before GUIDED ever confirms. Real reappearance shortly afterwards cannot undo the latched HOLD. No stale-frame or late-inference statuses occurred. The AVI contains a HUD drawn after detection, so its upper 80 pixels obscure the sensor image; the precise upper margin is supplied by the original 1920x1200 detector CSV.",
+    "images": ["moving_worn_before_loss.png", "moving_worn_lost.png"]
+  }
+}

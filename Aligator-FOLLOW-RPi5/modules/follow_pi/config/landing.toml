@@ -1,0 +1,109 @@
+# Opt-in RTL supervisor: early braking at 3 m, centering at 1.5 m, final LAND.
+# Only the low, stable final commit permits expected full-marker clipping.
+# Without any acquired marker, RTL keeps its normal descent and landing.
+# Configure the FC separately and reboot after enabling PLND. This bridge
+# never arms, enters RTL or writes parameters, but this profile changes modes.
+# The vision producer and bridge MUST share one host monotonic clock domain.
+# Mapę kalibracji, strojenia i kontraktu FC opisuje KALIBRACJA.md.
+[bridge]
+# Osobna odnoga routera dla mostka lądowania. Port JSON jest pod bind_port.
+endpoint = "udpin:127.0.0.1:14552"
+# Prędkość połączenia szeregowego. Endpoint UDP korzysta z konfiguracji routera.
+baud = 115200
+# Adresy MAVLink dopasuj do sieci. To tożsamości protokołu, a nie pomiary optyki.
+source_system = 43
+source_component = 191
+fc_system = 1
+fc_component = 1
+bind_host = "127.0.0.1"
+bind_port = 14601
+target_id = "landing-pad"
+# Odrzucenie zbyt starego obrazu [s], za dalekiego celu [m] i błędu reprojekcji [px].
+# Własny detektor stosuje dodatkowo ostrzejszą bramkę reprojekcji 1,5 px.
+max_age_s = 0.25
+max_distance_m = 80.0
+max_reprojection_error_px = 2.5
+# Dopuszczalny wiek heartbeat i odpowiedzi parametrów FC, w sekundach.
+heartbeat_timeout_s = 2.5
+parameter_max_age_s = 15.0
+# Częstotliwość pętli [Hz] i maksymalne oczekiwanie na gotowość FC [s].
+poll_hz = 100.0
+startup_timeout_s = 30.0
+log_dir = "logs/landing"
+
+# Expectations only; the bridge never writes any parameter. These values must
+# match the camera mounting and the FC settings. PLND_LAG is a starting value,
+# not measured camera latency. Re-measure it on the assembled Raspberry Pi and lens.
+[expected_parameters]
+PLND_ENABLED = 1
+PLND_TYPE = 1
+PLND_EST_TYPE = 1
+PLND_OPTIONS = 5
+PLND_STRICT = 0
+PLND_YAW_ALIGN = 0
+# Zmierz położenie soczewki względem początku BODY_FRD, w metrach.
+# Te trzy wartości muszą odpowiadać offset_frd_m w zmierzonym pliku kamery.
+# Aktywny profil terminal wymaga montażu pod środkiem drona, dlatego X/Y = 0.
+# Z dopasuj do zmierzonego pionowego odsunięcia soczewki.
+PLND_CAM_POS_X = 0.0
+PLND_CAM_POS_Y = 0.0
+PLND_CAM_POS_Z = 0.15
+# ArduPilot defaults to lens-to-target; centimetre offsets below centre the CG.
+# Jednostką LAND_OFS jest centymetr. Przy kamerze na środku oba pola wynoszą 0.
+# Walidator tego modułu wiąże je z 100 × PLND_CAM_POS_X/Y.
+PLND_LAND_OFS_X = 0.0
+PLND_LAND_OFS_Y = 0.0
+# Próg poziomej odległości w natywnym podejściu FC, w metrach.
+PLND_XY_DIST_MAX = 0.5
+# ALT_MIN/MAX must stay zero without a separately validated rangefinder.
+# Nonzero values with no rangefinder disable target-loss retries in ArduPilot.
+PLND_ALT_MIN = 0
+PLND_ALT_MAX = 0
+PLND_RET_MAX = 0
+PLND_TIMEOUT = 0.5
+# Zmierz opóźnienie całego toru obraz → LANDING_TARGET w sekundach.
+# 0,1 s jest wartością startową tego profilu. Zapis ustawienia wykonuje operator FC.
+PLND_LAG = 0.1
+# Final native LAND at 0.4 m/s accommodates the larger outline of a rotated
+# 64 cm code. The last-image-to-contact limit remains 2 s in flight evaluation.
+# GUIDED setpoints stop if their stream dies. Verify this rate on the airframe.
+LAND_SPD_MS = 0.4
+GUID_TIMEOUT = 0.5
+# Bounds automatic position-control lean, including native LAND after clipping.
+# A moving deck otherwise makes native position hold request >15 degrees,
+# which prevents Copter's landing detector from completing even after contact.
+# Applies to all position-control modes while configured, not just final LAND.
+# The bridge only verifies this setting; configure it separately on the FC.
+PSC_ANGLE_MAX = 12
+
+# STRICT=0 deliberately permits normal landing if the code is never acquired.
+# Loss protection depends on this running supervisor; it is not an FC watchdog.
+[rtl_policy]
+enabled = true
+# Before first takeover, the whole code must fit within the central 50% of
+# image width and height. After acquisition this margin no longer filters it.
+acquisition_frame_fraction = 0.5
+# Od ostatniej zaakceptowanej ekspozycji [s], odstęp ponawiania trybu [s],
+# oraz czas na potwierdzenie zmiany trybu późniejszym heartbeat FC [s].
+target_loss_timeout_s = 0.5
+mode_retry_interval_s = 0.5
+mode_confirmation_timeout_s = 5.0
+
+[terminal]
+enabled = true
+# Wysokości w metrach od początku BODY_FRD do płaszczyzny planszy w osi NED dół.
+# Nie są wysokością GPS/AMSL ani odległością po promieniu optycznym.
+entry_height_m = 3.0
+alignment_height_m = 1.5
+# Progi końcowego LAND odnoszą się do pionowej składowej soczewka → plansza [m].
+# Aktualny obrys kodu dobiera próg między bazą 0,65 m a limitem 0,90 m.
+commit_camera_down_m = 0.65
+commit_max_camera_down_m = 0.9
+# Margines od brzegu jest ułamkiem pełnej szerokości/wysokości obrazu.
+commit_frame_margin_norm = 0.08
+# Bounded time for final contact AND FC ground-state confirmation. The flight
+# evaluator separately requires last used image -> physical contact <2 s.
+commit_loss_timeout_s = 5.0
+# Pozostałe strojenie tej sekcji dziedziczy TerminalConfig w
+# gepard_landing/terminal.py. Można dodać tu jego nazwane pola po ocenie prób.
+# Wartości, jednostki i zakresy walidatora są zebrane w KALIBRACJA.md.

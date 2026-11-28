@@ -1,0 +1,6 @@
+# Simulator-only: match the four Iris motor plugins' servo_min / servo_max.
+# Source: ArduPilot/ardupilot_gazebo config/gazebo-iris-gimbal.parm
+# https://github.com/ArduPilot/ardupilot_gazebo/blob/main/config/gazebo-iris-gimbal.parm
+# This subset configures motor scaling, not a gimbal or aircraft PID tuning.
+MOT_PWM_MIN 1100
+MOT_PWM_MAX 1900

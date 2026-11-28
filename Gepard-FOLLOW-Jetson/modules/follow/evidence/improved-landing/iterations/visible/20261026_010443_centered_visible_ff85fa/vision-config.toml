@@ -1,0 +1,40 @@
+# Landing camera profile: images only for relative ArUco pose estimation.
+# FOLLOW keeps its separate vision-sim.toml profile.
+[camera]
+width = 1920
+height = 1200
+# B0429 AR0234: nominal 90 degree horizontal FOV; ideal rectified pinhole.
+# This is not a measured lens calibration or RAW10/Jetson ISP emulation.
+model = "Arducam B0429 / AR0234"
+update_rate_hz = 30.0
+horizontal_fov_rad = 1.5707963267948966
+# Fixed landing camera points vertically down from a level vehicle.
+pitch_down_rad = 1.5707963267948966
+offset_frd_m = [0.0, 0.0, 0.15]
+max_frame_age_s = 0.25
+max_pose_gap_s = 0.15
+
+[image_effects]
+# Synthetic mild sensor degradation, applied before marker detection.
+enabled = true
+noise_stddev = 3.0
+blur_sigma_px = 0.35
+haze_strength = 0.10
+seed = 17
+
+[marker]
+dictionary = "DICT_5X5_1000"
+id = 0
+board_size_m = 0.8
+code_size_m = 0.64
+surface_height_m = 1.004
+
+[estimator]
+max_speed_mps = 13.0
+max_acceleration_mps2 = 4.0
+# Kept for shared configuration loading; relative landing PnP uses no GPS.
+
+[origin]
+latitude_deg = 50.0
+longitude_deg = 19.0
+ground_altitude_msl_m = 200.0

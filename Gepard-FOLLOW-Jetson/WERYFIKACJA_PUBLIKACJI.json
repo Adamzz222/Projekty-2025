@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "date": "2026-11-28",
+  "environment": "Linux x86_64 / WSL",
+  "python": "3.12.3",
+  "opencv": "4.11.0",
+  "numpy": "2.5.4",
+  "commands": [
+    {
+      "command": "python main.py --config config/sim.toml --check",
+      "exit_code": 0
+    },
+    {
+      "command": "python landing_main.py --config config/landing.toml --check",
+      "exit_code": 0
+    },
+    {
+      "command": "python landing_main.py --config config/rtl-landing.toml --check",
+      "exit_code": 0
+    },
+    {
+      "command": "python landing_main.py --config config/centered-landing.toml --check",
+      "exit_code": 0
+    },
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "tests": 383,
+      "skipped": 0
+    }
+  ],
+  "host_geometry_sha256": {
+    "src/core/geom.cpp": "ba60f4f14a81c3651509227a9a4bee090c4887d71cc242c29c6c73efc7428644",
+    "src/core/geo.cpp": "6e6cdb7e3bcbd223816220184ab8aded7cb02f3aa8bb650579b8a4a8953ea16a",
+    "src/core/geo.hpp": "0a8cbbaae5250742d073b47650284e6ccdb48c82671068c48c594686d14cfac6",
+    "include/gepard/geom.hpp": "cfa21348e577d33cf3589d00a49814d53057f13a62a5cd6d5938431374b32737",
+    "include/gepard/types.hpp": "4d36a7aa7441bc52b5fcf634e60be7140f2cd5825d339dedc78d965885386374"
+  },
+  "physical_jetson_tested": false,
+  "new_gazebo_flights": false
+}

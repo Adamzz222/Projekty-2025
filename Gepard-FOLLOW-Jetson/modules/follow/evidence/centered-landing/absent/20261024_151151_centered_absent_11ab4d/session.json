@@ -1,0 +1,38 @@
+{
+  "passed": false,
+  "scenario": "absent",
+  "entry": "RTL",
+  "platform_speed_mps": 0.0,
+  "gps_bias_north_m": 7.0,
+  "height_m": 30,
+  "touchdown_tolerance_m": 0.2,
+  "source": "RGB ArUco PnP -> camera-relative BODY_FRD -> LAND approach -> GUIDED centering -> final LAND",
+  "physics": "Gazebo Harmonic; dynamic velocity-controlled collision deck, contact sensor",
+  "vision_fault": {
+    "reveal_at_s": null,
+    "drop_after_land_s": null,
+    "drop_after_guided_s": null,
+    "drop_duration_s": 0
+  },
+  "expect_hold": false,
+  "result_dir": "/mnt/c/Users/abosa/Documents/ChatGPT/Stalker/Gepard-main/modules/follow/test-results/20261024_151151_centered_absent_11ab4d",
+  "binary_sha256": "011627d41dd95640c3aca02d45283474be48721c8b1bb7a4b234d38b69063482",
+  "source_sha256": {
+    "gepard_landing/bridge.py": "18ca526c8924ce5a39ea2f320bc35e9277c1f8ae89bb6079ccf27fd66f3c4c19",
+    "gepard_landing/rtl_policy.py": "dec9f426ee1d9f89d0fd55bdd7dc66cdb82e4b2f92654e067f80bcc373e08a88",
+    "gepard_landing/terminal.py": "d42304fbaafddaa2702e175bebd6e103744a3b0b6c08820a408054ce07470deb",
+    "gepard_landing/vision.py": "e304ad65e828a6b4b31ef6ed46f04b7df6ff48baf9df5a10ae8edc4bbe2227a5",
+    "gepard_landing/__init__.py": "a4bc793a21e7f30aeec8fdef5030c5b4c1b6542f183d6a2409d89ca5bd611fea",
+    "tools/run_centered_landing.py": "7370be9e6b939b59b465a05b7570c262477eaaff6ca494860ee9d07dfd1fd03d",
+    "tools/gazebo_landing.py": "6ea2c8ef463e6b1eca2df158af57b6a1b0173edcba25c26ca2c76d37f8cbf891",
+    "tools/run_landing_vision.py": "ff2619286f8774418bd05149855862f48381689d00de21098a7e38d42c9749db",
+    "tools/centered_landing_metrics.py": "0f51ebb8beff79d89bfdf663a596c9fe3f5b582b7e1de6d70bb285ad175573c3",
+    "tools/landing_metrics.py": "f6f89c5a997d0bbc3767a743048c890888bc39ec96c25bc9eb1f95af96517456",
+    "tools/rtl_landing_metrics.py": "9ba5633aadb308d579f2f44caa66dd08d9c60f59fde2402c58c087af841a15a6",
+    "gepard_follow/mavlink_link.py": "18fbc08d82ca47d2311403ba96721af94914ab0ff09ab233ccddc1bc26e718db",
+    "tools/gazebo_fpv.py": "5f57a72e9d0cac2b31d395a722efe5a797f1c3f83295b3d47d4a09f5b2d38bbe",
+    "config/centered-landing-vision.toml": "f3985dadfeaff09f479ccf47660a9fd9a7521beff9c2bd2be2af98e3f38ab53b",
+    "config/centered-landing.toml": "f9b477b156de68f8a522970d76f0d3920d6a5232db5b394a46fed522572cf3bb",
+    "simulation/gazebo/centered-iris.parm": "4ab8dfd691fec6be7a4dfa977f0b9e2a0f1f3b55e92ec00758e1c70b8b647a96"
+  }
+}

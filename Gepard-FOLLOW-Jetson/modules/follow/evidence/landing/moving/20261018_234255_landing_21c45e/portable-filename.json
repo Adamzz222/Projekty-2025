@@ -1,0 +1,9 @@
+{
+  "original_name": "2026-10-18T23:44:25.103722662.png",
+  "portable_name": "2026-10-18T23-44-25.103722662.png",
+  "sha256": "9def3bc7a630c7aa2591bb9229c8477f8c344e654d7b03e184bf7e01f2f267bd",
+  "updated_date": "2026-11-06",
+  "image_content_changed": false,
+  "trial_result_changed": false,
+  "reason": "Colon in legacy capture timestamp prevents extraction on Windows."
+}

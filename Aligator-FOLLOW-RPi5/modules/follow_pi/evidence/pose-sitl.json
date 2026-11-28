@@ -1,0 +1,27 @@
+{
+  "scenario": "disarmed SITL on loopback, exposure timestamps from host monotonic clock",
+  "binary_sha256": "011627d41dd95640c3aca02d45283474be48721c8b1bb7a4b234d38b69063482",
+  "port": 37185,
+  "passed": true,
+  "armed_observed": false,
+  "first_pose_s": 10.09681484699999,
+  "samples_after_warmup": 30,
+  "bracketed_poses": 30,
+  "pose_wait_median_ms": 27.340182499999997,
+  "timesync_matches": 42,
+  "timesync_within_gate": 42,
+  "timesync_rtt_median_ms": 3.075506,
+  "timesync_rtt_max_ms": 17.800278,
+  "attitude_timestamp_median_gap_ms": 50.0,
+  "position_timestamp_median_gap_ms": 50.0,
+  "last_pose_error_from_sitl_home_m": 0.0,
+  "received": {
+    "HEARTBEAT": 13,
+    "TIMESYNC": 43,
+    "COMMAND_ACK": 4,
+    "STATUSTEXT": 13,
+    "PARAM_VALUE": 22,
+    "ATTITUDE": 183,
+    "GLOBAL_POSITION_INT": 183
+  }
+}

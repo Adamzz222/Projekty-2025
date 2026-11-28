@@ -1,0 +1,20 @@
+{
+  "profile": "clean",
+  "seed": 17,
+  "board_size_m": 0.8,
+  "marker_size_m": 0.64,
+  "marker_id": 0,
+  "dictionary": "DICT_5X5_1000",
+  "shape_count": 0,
+  "shapes_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "shapes": [],
+  "physics_modified": false,
+  "method": "Static deck-attached visual geometry; real Gazebo RGB before the unchanged detector",
+  "source_sha256": {
+    "tools/run_damaged_landing.py": "07c5ae9618e7abbe29b9a99f0b9e01a2d73d2770d322d7235d172c8873737a57",
+    "tools/landing_board_damage.py": "c7e3ee9d2abfa15d81d92f6ad27910d02dcef44086d1acdc761d5d365ccb962c"
+  },
+  "detector_and_controller_modified": false,
+  "reference_image_sha256": "661a1ee3f6b60aa7b74e6a717374e6bc75257121a1f3f9a958a93212a425de71",
+  "world_sha256": "a97ec29bdb96d86a38b9f9726db491a5a0058bdda223b6dd1b8e55e40687f9a8"
+}

@@ -1,0 +1,82 @@
+# Opt-in RTL supervisor: early braking at 3 m, centering at 1.5 m, final LAND.
+# Only the low, stable final commit permits expected full-marker clipping.
+# Without any acquired marker, RTL keeps its normal descent and landing.
+# Configure the FC separately and reboot after enabling PLND. This bridge
+# never arms, enters RTL or writes parameters, but this profile changes modes.
+# The vision producer and bridge MUST share one host monotonic clock domain.
+[bridge]
+endpoint = "tcp:127.0.0.1:37651"
+baud = 115200
+source_system = 43
+source_component = 191
+fc_system = 1
+fc_component = 1
+bind_host = "127.0.0.1"
+bind_port = 49290
+target_id = "landing-pad"
+max_age_s = 0.25
+max_distance_m = 80.0
+max_reprojection_error_px = 2.5
+heartbeat_timeout_s = 2.5
+parameter_max_age_s = 15.0
+poll_hz = 100.0
+startup_timeout_s = 30.0
+log_dir = "logs"
+
+# Expectations only; the bridge never writes any parameter. These values must
+# match the camera mounting and the FC settings. PLND_LAG is a starting value,
+# not measured camera latency. Re-measure it on the real Jetson pipeline.
+[expected_parameters]
+PLND_ENABLED = 1
+PLND_TYPE = 1
+PLND_EST_TYPE = 1
+PLND_OPTIONS = 5
+PLND_STRICT = 0
+PLND_YAW_ALIGN = 0
+PLND_CAM_POS_X = 0.0
+PLND_CAM_POS_Y = 0.0
+PLND_CAM_POS_Z = 0.15
+# ArduPilot defaults to lens-to-target; centimetre offsets below centre the CG.
+PLND_LAND_OFS_X = 0.0
+PLND_LAND_OFS_Y = 0.0
+PLND_XY_DIST_MAX = 0.5
+# ALT_MIN/MAX must stay zero without a separately validated rangefinder.
+# Nonzero values with no rangefinder disable target-loss retries in ArduPilot.
+PLND_ALT_MIN = 0
+PLND_ALT_MAX = 0
+PLND_RET_MAX = 0
+PLND_TIMEOUT = 0.5
+PLND_LAG = 0.1
+# Final native LAND at 0.4 m/s accommodates the larger outline of a rotated
+# 64 cm code. The last-image-to-contact limit remains 2 s in flight evaluation.
+# GUIDED setpoints stop if their stream dies. Verify this rate on the airframe.
+LAND_SPD_MS = 0.4
+GUID_TIMEOUT = 0.5
+# Bounds automatic position-control lean, including native LAND after clipping.
+# A moving deck otherwise makes native position hold request >15 degrees,
+# which prevents Copter's landing detector from completing even after contact.
+# Applies to all position-control modes while configured, not just final LAND.
+# The bridge only verifies this setting; configure it separately on the FC.
+PSC_ANGLE_MAX = 12
+
+# STRICT=0 deliberately permits normal landing if the code is never acquired.
+# Loss protection depends on this running supervisor; it is not an FC watchdog.
+[rtl_policy]
+enabled = true
+# Before first takeover, the whole code must fit within the central 50% of
+# image width and height. After acquisition this margin no longer filters it.
+acquisition_frame_fraction = 0.5
+target_loss_timeout_s = 0.5
+mode_retry_interval_s = 0.5
+mode_confirmation_timeout_s = 5.0
+
+[terminal]
+enabled = true
+entry_height_m = 3.0
+alignment_height_m = 1.5
+commit_camera_down_m = 0.65
+commit_max_camera_down_m = 0.9
+commit_frame_margin_norm = 0.08
+# Bounded time for final contact AND FC ground-state confirmation. The flight
+# evaluator separately requires last used image -> physical contact <2 s.
+commit_loss_timeout_s = 5.0

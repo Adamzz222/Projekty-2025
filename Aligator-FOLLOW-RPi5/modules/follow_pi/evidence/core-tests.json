@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-20",
+  "status": "PASS",
+  "command": "python -B -m unittest discover -s tests -v",
+  "working_directory": "modules/follow_pi",
+  "test_count": 224,
+  "failure_count": 0,
+  "error_count": 0,
+  "skipped_count": 0,
+  "elapsed_s": 7.879,
+  "environment": {
+    "system": "Linux under WSL",
+    "architecture": "x86_64",
+    "python": "3.12.3",
+    "opencv": "4.11.0",
+    "numpy": "2.5.4",
+    "pymavlink": "2.4.50"
+  },
+  "additional_checks": {
+    "follow_config": "PASS",
+    "landing_config": "PASS",
+    "install_shell_syntax": "PASS",
+    "synthetic_image_cases": {
+      "passed": 6,
+      "total": 6,
+      "details": "bench/results.json"
+    }
+  },
+  "native_pi_camera_tested": false,
+  "raspberry_pi_os_install_tested": false,
+  "arm_performance_tested": false,
+  "physical_flight_tested": false,
+  "opencv_legacy_api_runtime_tested": false,
+  "earlier_disarmed_sitl_evidence": "pose-sitl.json"
+}

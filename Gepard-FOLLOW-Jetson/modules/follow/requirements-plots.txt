@@ -1,0 +1,2 @@
+# Optional, only for regenerating the exported charts.
+matplotlib==3.11.2

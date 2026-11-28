@@ -1,0 +1,67 @@
+# Opt-in RTL supervisor with visual centering at 1.5 m and a bounded final LAND.
+# Only the low, stable final commit permits expected full-marker clipping.
+# Without any acquired marker, RTL keeps its normal descent and landing.
+# Configure the FC separately and reboot after enabling PLND. This bridge
+# never arms, enters RTL or writes parameters, but this profile changes modes.
+# The vision producer and bridge MUST share one host monotonic clock domain.
+[bridge]
+endpoint = "udpin:127.0.0.1:14600"
+baud = 115200
+source_system = 43
+source_component = 191
+fc_system = 1
+fc_component = 1
+bind_host = "127.0.0.1"
+bind_port = 14601
+target_id = "landing-pad"
+max_age_s = 0.25
+max_distance_m = 80.0
+max_reprojection_error_px = 2.5
+heartbeat_timeout_s = 2.5
+parameter_max_age_s = 15.0
+poll_hz = 100.0
+startup_timeout_s = 30.0
+log_dir = "logs/centered-landing"
+
+# Expectations only; the bridge never writes any parameter. These values must
+# match the camera mounting and the FC settings. PLND_LAG is a starting value,
+# not measured camera latency. Re-measure it on the real Jetson pipeline.
+[expected_parameters]
+PLND_ENABLED = 1
+PLND_TYPE = 1
+PLND_EST_TYPE = 1
+PLND_OPTIONS = 5
+PLND_STRICT = 0
+PLND_YAW_ALIGN = 0
+PLND_CAM_POS_X = 0.0
+PLND_CAM_POS_Y = 0.0
+PLND_CAM_POS_Z = 0.15
+# ArduPilot defaults to lens-to-target; centimetre offsets below centre the CG.
+PLND_LAND_OFS_X = 0.0
+PLND_LAND_OFS_Y = 0.0
+PLND_XY_DIST_MAX = 0.5
+# ALT_MIN/MAX must stay zero without a separately validated rangefinder.
+# Nonzero values with no rangefinder disable target-loss retries in ArduPilot.
+PLND_ALT_MIN = 0
+PLND_ALT_MAX = 0
+PLND_RET_MAX = 0
+PLND_TIMEOUT = 0.5
+PLND_LAG = 0.1
+# Fast final native LAND keeps the final propagation below the native 2s loss
+# horizon in the validated geometry. GUIDED setpoints stop if their stream dies.
+LAND_SPD_MS = 0.3
+GUID_TIMEOUT = 0.5
+
+# STRICT=0 deliberately permits normal landing if the code is never acquired.
+# Loss protection depends on this running supervisor; it is not an FC watchdog.
+[rtl_policy]
+enabled = true
+# Before first takeover, the whole code must fit within the central 50% of
+# image width and height. After acquisition this margin no longer filters it.
+acquisition_frame_fraction = 0.5
+target_loss_timeout_s = 0.5
+mode_retry_interval_s = 0.5
+mode_confirmation_timeout_s = 5.0
+
+[terminal]
+enabled = true

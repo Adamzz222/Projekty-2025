@@ -1,0 +1,720 @@
+[
+  {
+    "one_based_line": 1004,
+    "event": {
+      "monotonic_ns": 504428205293,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "command": "LANDING_TARGET",
+      "accepted_packets": 885,
+      "rejected_packets": 0,
+      "mode_command": null,
+      "velocity_command_ned_mps": null,
+      "velocity_command": null,
+      "rtl_policy": {
+        "state": "ALIGN",
+        "reason": "GUIDED confirmed; centring before descent",
+        "seen": true,
+        "last_capture_mono_ns": 504333258770,
+        "requested_mode": 4,
+        "confirmed_mode": 4,
+        "first_request_ns": 496464732358,
+        "last_request_ns": 496464732358,
+        "attempts": 1,
+        "last_request_sent": true,
+        "last_request_error": null,
+        "terminal_enabled": true,
+        "height_m": 2.4856701928356273,
+        "camera_down_m": 2.335671898968814,
+        "relative_ned_m": [
+          -0.02895097020402811,
+          -0.004127084393621071,
+          2.4856701928356273
+        ],
+        "platform_velocity_ned_mps": [
+          -0.00019835357139369892,
+          -0.01486836175736318,
+          -0.012403654745255354
+        ],
+        "relative_speed_mps": 0.04009827932253883,
+        "image_center_error_norm": [
+          0.0026016712188721147,
+          -0.007490628560384072
+        ],
+        "image_bounds_norm": [
+          0.4315512657165527,
+          0.3788265736897786,
+          0.5736520767211915,
+          0.6061921691894532
+        ],
+        "image_margin_norm": 0.3788265736897786,
+        "commit_threshold_m": 0.6738603969870296,
+        "tilt_deg": 0.2159054813152765,
+        "angular_rate_deg_s": 1.285674468558415,
+        "vertical_speed_mps": 0.15240365474525536,
+        "alignment_height_m": 1.5,
+        "stable_horizontal": true,
+        "stable_alignment": false,
+        "attitude_deg": [
+          0.2159054813152765,
+          0.16752262237008791,
+          -177.23089605527142
+        ],
+        "angular_rates_deg_s": [
+          0.5053614811818651,
+          1.285674468558415,
+          -0.07707180123357099
+        ],
+        "stable_for_s": 0.0,
+        "commit_stable_for_s": 0.0,
+        "velocity_ned_mps": [
+          -0.02990643604213044,
+          -0.01827807802629365,
+          0.15
+        ],
+        "commit_start_ns": null,
+        "commit_start_fc_boot_ms": null,
+        "last_visual_fc_boot_ms": 133294,
+        "commit_visual_age_s": null,
+        "observed_in_air": true,
+        "stability_gates": {
+          "center": true,
+          "xy": true,
+          "speed": true,
+          "attitude": true,
+          "rates": true,
+          "vertical": false,
+          "height": false
+        }
+      },
+      "acquisition_qualified": true,
+      "published": 827,
+      "source_error": null,
+      "observation": {
+        "session": "07a0a6e66c6b4707b154e425078a6287",
+        "seq": 884,
+        "target_id": "landing-pad",
+        "capture_mono_ns": 504333258770,
+        "received_mono_ns": 504427850112,
+        "position_body_m": [
+          0.02184877977005128,
+          0.01209050473366686,
+          2.335716787884472
+        ],
+        "reprojection_error_px": 0.013716124685168522,
+        "image_bounds_norm": [
+          0.4315512657165527,
+          0.3788265736897786,
+          0.5736520767211915,
+          0.6061921691894532
+        ],
+        "sample_time_ns": 133288000000
+      },
+      "fc_mode": 4,
+      "fc_attitude_boot_ms": 133294,
+      "fc_landed_state": 2,
+      "fc_landed_state_ns": 504256349354,
+      "armed": true
+    }
+  },
+  {
+    "one_based_line": 1005,
+    "event": {
+      "monotonic_ns": 504470823178,
+      "state": "ALIGN",
+      "reason": "GUIDED confirmed; centring before descent",
+      "command": null,
+      "accepted_packets": 885,
+      "rejected_packets": 0,
+      "mode_command": null,
+      "velocity_command_ned_mps": [
+        -0.023359129734616187,
+        -0.018170029272260038,
+        0.15
+      ],
+      "velocity_command": {
+        "sent": true,
+        "velocity_ned_mps": [
+          -0.023359129734616187,
+          -0.018170029272260038,
+          0.15
+        ]
+      },
+      "rtl_policy": {
+        "state": "ALIGN",
+        "reason": "GUIDED confirmed; centring before descent",
+        "seen": true,
+        "last_capture_mono_ns": 504333258770,
+        "requested_mode": 4,
+        "confirmed_mode": 4,
+        "first_request_ns": 496464732358,
+        "last_request_ns": 496464732358,
+        "attempts": 1,
+        "last_request_sent": true,
+        "last_request_error": null,
+        "terminal_enabled": true,
+        "height_m": 2.4856701928356273,
+        "camera_down_m": 2.335671898968814,
+        "relative_ned_m": [
+          -0.02895097020402811,
+          -0.004127084393621071,
+          2.4856701928356273
+        ],
+        "platform_velocity_ned_mps": [
+          -0.00019835357139369892,
+          -0.01486836175736318,
+          -0.012403654745255354
+        ],
+        "relative_speed_mps": 0.04009827932253883,
+        "image_center_error_norm": [
+          0.0026016712188721147,
+          -0.007490628560384072
+        ],
+        "image_bounds_norm": [
+          0.4315512657165527,
+          0.3788265736897786,
+          0.5736520767211915,
+          0.6061921691894532
+        ],
+        "image_margin_norm": 0.3788265736897786,
+        "commit_threshold_m": 0.6738603969870296,
+        "tilt_deg": 0.23167814901698133,
+        "angular_rate_deg_s": 1.2166753639544172,
+        "vertical_speed_mps": 0.15240365474525536,
+        "alignment_height_m": 1.5,
+        "stable_horizontal": true,
+        "stable_alignment": false,
+        "attitude_deg": [
+          0.23167814901698133,
+          0.22946884962474667,
+          -177.24062224464953
+        ],
+        "angular_rates_deg_s": [
+          0.40215305395474116,
+          1.2166753639544172,
+          -0.07974592701533677
+        ],
+        "stable_for_s": 0.0,
+        "commit_stable_for_s": 0.0,
+        "velocity_ned_mps": [
+          -0.023359129734616187,
+          -0.018170029272260038,
+          0.15
+        ],
+        "commit_start_ns": null,
+        "commit_start_fc_boot_ms": null,
+        "last_visual_fc_boot_ms": 133294,
+        "commit_visual_age_s": null,
+        "observed_in_air": true,
+        "stability_gates": {
+          "center": true,
+          "xy": true,
+          "speed": true,
+          "attitude": true,
+          "rates": true,
+          "vertical": false,
+          "height": false
+        }
+      },
+      "acquisition_qualified": true,
+      "published": 827,
+      "source_error": null,
+      "observation": {
+        "session": "07a0a6e66c6b4707b154e425078a6287",
+        "seq": 884,
+        "target_id": "landing-pad",
+        "capture_mono_ns": 504333258770,
+        "received_mono_ns": 504427850112,
+        "position_body_m": [
+          0.02184877977005128,
+          0.01209050473366686,
+          2.335716787884472
+        ],
+        "reprojection_error_px": 0.013716124685168522,
+        "image_bounds_norm": [
+          0.4315512657165527,
+          0.3788265736897786,
+          0.5736520767211915,
+          0.6061921691894532
+        ],
+        "sample_time_ns": 133288000000
+      },
+      "fc_mode": 4,
+      "fc_attitude_boot_ms": 133344,
+      "fc_landed_state": 2,
+      "fc_landed_state_ns": 504256349354,
+      "armed": true
+    }
+  },
+  {
+    "one_based_line": 1006,
+    "event": {
+      "monotonic_ns": 504695769470,
+      "state": "ALIGN",
+      "reason": "waiting for a fresh measured image before GUIDED control",
+      "command": null,
+      "accepted_packets": 885,
+      "rejected_packets": 2,
+      "mode_command": null,
+      "velocity_command_ned_mps": null,
+      "velocity_command": null,
+      "rtl_policy": {
+        "state": "ALIGN",
+        "reason": "waiting for a fresh measured image before GUIDED control",
+        "seen": true,
+        "last_capture_mono_ns": 504333258770,
+        "requested_mode": 4,
+        "confirmed_mode": 4,
+        "first_request_ns": 496464732358,
+        "last_request_ns": 496464732358,
+        "attempts": 1,
+        "last_request_sent": true,
+        "last_request_error": null,
+        "terminal_enabled": true,
+        "height_m": 2.4856701928356273,
+        "camera_down_m": 2.335671898968814,
+        "relative_ned_m": [
+          -0.02895097020402811,
+          -0.004127084393621071,
+          2.4856701928356273
+        ],
+        "platform_velocity_ned_mps": [
+          -0.00019835357139369892,
+          -0.01486836175736318,
+          -0.012403654745255354
+        ],
+        "relative_speed_mps": 0.04009827932253883,
+        "image_center_error_norm": [
+          0.0026016712188721147,
+          -0.007490628560384072
+        ],
+        "image_bounds_norm": [
+          0.4315512657165527,
+          0.3788265736897786,
+          0.5736520767211915,
+          0.6061921691894532
+        ],
+        "image_margin_norm": 0.3788265736897786,
+        "commit_threshold_m": 0.6738603969870296,
+        "tilt_deg": 0.23167814901698133,
+        "angular_rate_deg_s": 1.2166753639544172,
+        "vertical_speed_mps": 0.15240365474525536,
+        "alignment_height_m": 1.5,
+        "stable_horizontal": false,
+        "stable_alignment": false,
+        "attitude_deg": [
+          0.23167814901698133,
+          0.22946884962474667,
+          -177.24062224464953
+        ],
+        "angular_rates_deg_s": [
+          0.40215305395474116,
+          1.2166753639544172,
+          -0.07974592701533677
+        ],
+        "stable_for_s": 0.0,
+        "commit_stable_for_s": 0.0,
+        "velocity_ned_mps": null,
+        "commit_start_ns": null,
+        "commit_start_fc_boot_ms": null,
+        "last_visual_fc_boot_ms": 133294,
+        "commit_visual_age_s": null,
+        "observed_in_air": true,
+        "stability_gates": {
+          "center": true,
+          "xy": true,
+          "speed": true,
+          "attitude": true,
+          "rates": true,
+          "vertical": false,
+          "height": false
+        }
+      },
+      "acquisition_qualified": null,
+      "published": 827,
+      "source_error": "observation is expired or capture time is in the future",
+      "observation": null,
+      "fc_mode": 4,
+      "fc_attitude_boot_ms": 133544,
+      "fc_landed_state": 2,
+      "fc_landed_state_ns": 504695769470,
+      "armed": true
+    }
+  },
+  {
+    "one_based_line": 1007,
+    "event": {
+      "monotonic_ns": 504805624708,
+      "state": "ALIGN",
+      "reason": "waiting for a fresh measured image before GUIDED control",
+      "command": "LANDING_TARGET",
+      "accepted_packets": 886,
+      "rejected_packets": 2,
+      "mode_command": null,
+      "velocity_command_ned_mps": [
+        -0.002410686503995353,
+        -0.023113546230213534,
+        0.15
+      ],
+      "velocity_command": {
+        "sent": true,
+        "velocity_ned_mps": [
+          -0.002410686503995353,
+          -0.023113546230213534,
+          0.15
+        ]
+      },
+      "rtl_policy": {
+        "state": "ALIGN",
+        "reason": "waiting for a fresh measured image before GUIDED control",
+        "seen": true,
+        "last_capture_mono_ns": 504742504506,
+        "requested_mode": 4,
+        "confirmed_mode": 4,
+        "first_request_ns": 496464732358,
+        "last_request_ns": 496464732358,
+        "attempts": 1,
+        "last_request_sent": true,
+        "last_request_error": null,
+        "terminal_enabled": true,
+        "height_m": 2.4450211797781125,
+        "camera_down_m": 2.295025422485754,
+        "relative_ned_m": [
+          -0.014586832705679858,
+          -0.00582144754756911,
+          2.4450211797781125
+        ],
+        "platform_velocity_ned_mps": [
+          0.009258779660548534,
+          -0.018456388192158245,
+          -0.007258869458938674
+        ],
+        "relative_speed_mps": 0.029299469698918394,
+        "image_center_error_norm": [
+          0.0036338488260905244,
+          6.42522176106386e-05
+        ],
+        "image_bounds_norm": [
+          0.431437619527181,
+          0.384608891805013,
+          0.575830078125,
+          0.6155196126302084
+        ],
+        "image_margin_norm": 0.3844803873697916,
+        "commit_threshold_m": 0.65,
+        "tilt_deg": 0.35253645207007933,
+        "angular_rate_deg_s": 0.33110291824818266,
+        "vertical_speed_mps": 0.14725886945893868,
+        "alignment_height_m": 1.5,
+        "stable_horizontal": true,
+        "stable_alignment": false,
+        "attitude_deg": [
+          0.24784309902871235,
+          0.35253645207007933,
+          -177.2963839090335
+        ],
+        "angular_rates_deg_s": [
+          -0.33110291824818266,
+          -0.2181783068028776,
+          -0.11933633146673554
+        ],
+        "stable_for_s": 0.0,
+        "commit_stable_for_s": 0.0,
+        "velocity_ned_mps": [
+          -0.002410686503995353,
+          -0.023113546230213534,
+          0.15
+        ],
+        "commit_start_ns": null,
+        "commit_start_fc_boot_ms": null,
+        "last_visual_fc_boot_ms": 133644,
+        "commit_visual_age_s": null,
+        "observed_in_air": true,
+        "stability_gates": {
+          "center": true,
+          "xy": true,
+          "speed": true,
+          "attitude": true,
+          "rates": true,
+          "vertical": false,
+          "height": false
+        }
+      },
+      "acquisition_qualified": true,
+      "published": 828,
+      "source_error": null,
+      "observation": {
+        "session": "07a0a6e66c6b4707b154e425078a6287",
+        "seq": 887,
+        "target_id": "landing-pad",
+        "capture_mono_ns": 504742504506,
+        "received_mono_ns": 504805351259,
+        "position_body_m": [
+          -0.00019901942309289716,
+          0.01570340273304646,
+          2.295021185600926
+        ],
+        "reprojection_error_px": 0.04135734204253004,
+        "image_bounds_norm": [
+          0.431437619527181,
+          0.384608891805013,
+          0.575830078125,
+          0.6155196126302084
+        ],
+        "sample_time_ns": 133585000000
+      },
+      "fc_mode": 4,
+      "fc_attitude_boot_ms": 133644,
+      "fc_landed_state": 2,
+      "fc_landed_state_ns": 504743434976,
+      "armed": true
+    }
+  },
+  {
+    "one_based_line": 1008,
+    "event": {
+      "monotonic_ns": 504848413644,
+      "state": "ALIGN",
+      "reason": "waiting for a fresh measured image before GUIDED control",
+      "command": "LANDING_TARGET",
+      "accepted_packets": 887,
+      "rejected_packets": 2,
+      "mode_command": null,
+      "velocity_command_ned_mps": null,
+      "velocity_command": null,
+      "rtl_policy": {
+        "state": "ALIGN",
+        "reason": "waiting for a fresh measured image before GUIDED control",
+        "seen": true,
+        "last_capture_mono_ns": 504752117602,
+        "requested_mode": 4,
+        "confirmed_mode": 4,
+        "first_request_ns": 496464732358,
+        "last_request_ns": 496464732358,
+        "attempts": 1,
+        "last_request_sent": true,
+        "last_request_error": null,
+        "terminal_enabled": true,
+        "height_m": 2.4413056314470585,
+        "camera_down_m": 2.2913094844271042,
+        "relative_ned_m": [
+          -0.013148550504021347,
+          -0.006732340900656952,
+          2.4413056314470585
+        ],
+        "platform_velocity_ned_mps": [
+          0.010005608211670822,
+          -0.01997587088212131,
+          -0.005451611384545393
+        ],
+        "relative_speed_mps": 0.030005617913427762,
+        "image_center_error_norm": [
+          0.0036562124888102066,
+          0.00047173817952472774
+        ],
+        "image_bounds_norm": [
+          0.4313632011413574,
+          0.38462552388509114,
+          0.575949223836263,
+          0.6163179524739584
+        ],
+        "image_margin_norm": 0.3836820475260416,
+        "commit_threshold_m": 0.65,
+        "tilt_deg": 0.33529027777665005,
+        "angular_rate_deg_s": 0.3948774350652231,
+        "vertical_speed_mps": 0.1454516113845454,
+        "alignment_height_m": 1.5,
+        "stable_horizontal": true,
+        "stable_alignment": false,
+        "attitude_deg": [
+          0.2371278662422846,
+          0.33529027777665005,
+          -177.30422496620068
+        ],
+        "angular_rates_deg_s": [
+          -0.3948774350652231,
+          -0.3229325178969665,
+          -0.03263138217218798
+        ],
+        "stable_for_s": 0.0,
+        "commit_stable_for_s": 0.0,
+        "velocity_ned_mps": [
+          -0.002410686503995353,
+          -0.023113546230213534,
+          0.15
+        ],
+        "commit_start_ns": null,
+        "commit_start_fc_boot_ms": null,
+        "last_visual_fc_boot_ms": 133694,
+        "commit_visual_age_s": null,
+        "observed_in_air": true,
+        "stability_gates": {
+          "center": true,
+          "xy": true,
+          "speed": true,
+          "attitude": true,
+          "rates": true,
+          "vertical": false,
+          "height": false
+        }
+      },
+      "acquisition_qualified": true,
+      "published": 829,
+      "source_error": null,
+      "observation": {
+        "session": "07a0a6e66c6b4707b154e425078a6287",
+        "seq": 888,
+        "target_id": "landing-pad",
+        "capture_mono_ns": 504752117602,
+        "received_mono_ns": 504848200250,
+        "position_body_m": [
+          -0.0008358319023289204,
+          0.01621028797580451,
+          2.291296361132391
+        ],
+        "reprojection_error_px": 0.11922748193198604,
+        "image_bounds_norm": [
+          0.4313632011413574,
+          0.38462552388509114,
+          0.575949223836263,
+          0.6163179524739584
+        ],
+        "sample_time_ns": 133618000000
+      },
+      "fc_mode": 4,
+      "fc_attitude_boot_ms": 133694,
+      "fc_landed_state": 2,
+      "fc_landed_state_ns": 504743434976,
+      "armed": true
+    }
+  },
+  {
+    "one_based_line": 1009,
+    "event": {
+      "monotonic_ns": 504859741390,
+      "state": "ALIGN",
+      "reason": "waiting for a fresh measured image before GUIDED control",
+      "command": null,
+      "accepted_packets": 887,
+      "rejected_packets": 2,
+      "mode_command": null,
+      "velocity_command_ned_mps": [
+        -0.0005132321915462569,
+        -0.025361743602646872,
+        0.15
+      ],
+      "velocity_command": {
+        "sent": true,
+        "velocity_ned_mps": [
+          -0.0005132321915462569,
+          -0.025361743602646872,
+          0.15
+        ]
+      },
+      "rtl_policy": {
+        "state": "ALIGN",
+        "reason": "waiting for a fresh measured image before GUIDED control",
+        "seen": true,
+        "last_capture_mono_ns": 504752117602,
+        "requested_mode": 4,
+        "confirmed_mode": 4,
+        "first_request_ns": 496464732358,
+        "last_request_ns": 496464732358,
+        "attempts": 1,
+        "last_request_sent": true,
+        "last_request_error": null,
+        "terminal_enabled": true,
+        "height_m": 2.4413056314470585,
+        "camera_down_m": 2.2913094844271042,
+        "relative_ned_m": [
+          -0.013148550504021347,
+          -0.006732340900656952,
+          2.4413056314470585
+        ],
+        "platform_velocity_ned_mps": [
+          0.010005608211670822,
+          -0.01997587088212131,
+          -0.005451611384545393
+        ],
+        "relative_speed_mps": 0.030005617913427762,
+        "image_center_error_norm": [
+          0.0036562124888102066,
+          0.00047173817952472774
+        ],
+        "image_bounds_norm": [
+          0.4313632011413574,
+          0.38462552388509114,
+          0.575949223836263,
+          0.6163179524739584
+        ],
+        "image_margin_norm": 0.3836820475260416,
+        "commit_threshold_m": 0.65,
+        "tilt_deg": 0.33529027777665005,
+        "angular_rate_deg_s": 0.3948774350652231,
+        "vertical_speed_mps": 0.1454516113845454,
+        "alignment_height_m": 1.5,
+        "stable_horizontal": true,
+        "stable_alignment": false,
+        "attitude_deg": [
+          0.2371278662422846,
+          0.33529027777665005,
+          -177.30422496620068
+        ],
+        "angular_rates_deg_s": [
+          -0.3948774350652231,
+          -0.3229325178969665,
+          -0.03263138217218798
+        ],
+        "stable_for_s": 0.0,
+        "commit_stable_for_s": 0.0,
+        "velocity_ned_mps": [
+          -0.0005132321915462569,
+          -0.025361743602646872,
+          0.15
+        ],
+        "commit_start_ns": null,
+        "commit_start_fc_boot_ms": null,
+        "last_visual_fc_boot_ms": 133694,
+        "commit_visual_age_s": null,
+        "observed_in_air": true,
+        "stability_gates": {
+          "center": true,
+          "xy": true,
+          "speed": true,
+          "attitude": true,
+          "rates": true,
+          "vertical": false,
+          "height": false
+        }
+      },
+      "acquisition_qualified": true,
+      "published": 829,
+      "source_error": null,
+      "observation": {
+        "session": "07a0a6e66c6b4707b154e425078a6287",
+        "seq": 888,
+        "target_id": "landing-pad",
+        "capture_mono_ns": 504752117602,
+        "received_mono_ns": 504848200250,
+        "position_body_m": [
+          -0.0008358319023289204,
+          0.01621028797580451,
+          2.291296361132391
+        ],
+        "reprojection_error_px": 0.11922748193198604,
+        "image_bounds_norm": [
+          0.4313632011413574,
+          0.38462552388509114,
+          0.575949223836263,
+          0.6163179524739584
+        ],
+        "sample_time_ns": 133618000000
+      },
+      "fc_mode": 4,
+      "fc_attitude_boot_ms": 133694,
+      "fc_landed_state": 2,
+      "fc_landed_state_ns": 504743434976,
+      "armed": true
+    }
+  }
+]
